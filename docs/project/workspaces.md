@@ -6,6 +6,7 @@
 
 | 任务/状态 | 分支与责任 | 路径或来源 | 范围与下一步 |
 |---|---|---|---|
+| GitHub项目首页重写，已接收 | 本聊天；公开main/eecdca5；codex/docs-public-readme | 公开仓库 | 重写README中英文项目介绍、下载与文档入口，保留许可及真实版本状态；仅文档整理。 |
 | 源码脱敏、非商业许可与公开，已接收 | 本源码公开聊天；清理基线33e2016；codex/docs-public-source | E:/AC7_MultiSP-public；原始开发树E:/AC7_MultiSP保留 | 保留全部既有提交及133个标签，公开历史只替换两份回执中的4处Steam账号标识；新增根目录中英文许可并更新仓库入口。原仓库另名保持私有；旧树不向公开仓库直接推送或合并。只做静态内容与远端核对，不编译、测试、安装或操作游戏；接收与同步边界见[仓库说明](repository.md)。 |
 | 2.28.0发布材料，作者反馈测试没问题 | 本聊天；基线main/36558b1；codex/release-2.28.0；构建来源df49768 | C:/Users/83717/.codex/worktrees/release-2-28-0/AC7_MultiSP | 接收检查点修复3a652ca及主工作区八份最新玩家正文，保留中文原字节并同步英文；EXE、通用ZIP和网页材料见[交付](../../evidence/2.28.0-delivery-20261129.json)，作者整体反馈见[验收](../../evidence/2.28.0-user-acceptance-20261129.json)，具体测试范围未逐项提供；尚未确认上传。 |
 | 检查点重开SP补满，2.28.0已构建待验证 | 本聊天；基线main/36558b1；来源codex/fix-checkpoint-sp-refill/3a652ca | C:/Users/83717/.codex/worktrees/checkpoint-sp-refill/AC7_MultiSP | 保留旧方案、比例和映射，恢复各槽满载库存和原生装填模板；已由2.28.0发布分支接收构建，原生事件覆盖及重开时序仍待现场核对；已按文件差异接收至公开源码。 |

@@ -1,41 +1,69 @@
 # AC7MultiSP
 
-在《皇牌空战7》单人任务中使用1至3种特殊兵装，分别保留弹药和装填，提供选装/HUD、多SP模型及视角辅助功能。
+在《皇牌空战7：未知空域》的单人战役中，为一架飞机携带最多三种特殊兵装，并在任务中切换使用。
 
-## 源码公开与使用许可 / Source availability and license
+Carry up to three special weapons on one aircraft and switch between them during single-player missions in **ACE COMBAT™ 7: SKIES UNKNOWN**.
 
-公开作者有权公开的代码和其他原创成果，允许永久免费使用、学习、修改和非商业免费分享；禁止未经作者事先书面许可的商业使用、出售或变卖。分享时保留作者署名、来源及许可，修改版须注明改动。完整条款及与现有玩家说明的关系见[源码使用许可](LICENSE.txt)；第三方内容继续遵守各自许可。这是带非商业限制的源码公开项目。
+[中文](#中文) · [English](#english) · [下载 / Download](https://ac7multisp-updates.pages.dev/)
 
-The author's code and other original works that the author is entitled to publish are available for free use, study, modification and free noncommercial sharing. Commercial use, sale or resale requires the author's prior written permission. Retain attribution, source and license when sharing, and identify modified versions. See the [source license](LICENSE.txt) for the full terms and its relationship to existing player notices. Third-party content retains its own licenses. This project is source-available with a noncommercial restriction.
+---
 
-## 当前状态
+## 中文
 
-| 项目 | 状态与依据 |
-|---|---|
-| 正式版本 | **2.27.0，作者已确认发布成功**（2026-11-01），见[发布确认](evidence/2.27.0-publication-confirmation-20261101.json)。beta7运行源码转正式版，使用作者最新中文及同步英文，见[发布准备](evidence/2.27.0-release-preparation-20261031.json)和[交付](evidence/2.27.0-release-delivery-20261031.json)。本次依作者反馈登记，未独立下载或部署核验。 |
-| 2.28.0本地材料 | EXE、通用ZIP与网页材料已构建并签名；作者反馈测试没问题，具体场景未逐项提供。见[交付](evidence/2.28.0-delivery-20261129.json)与[反馈](evidence/2.28.0-user-acceptance-20261129.json)。尚未确认发布平台上传。 |
-| 上一正式版本 | **2.26.1**，已发布交付记录及旧包保持原样；2.26.0等更早版本见证据及归档入口。 |
-| 正式源码入口 | 公开仓库main；清理后的公开工作区E:/AC7_MultiSP-public。E:/AC7_MultiSP及其旧工作树保留私有历史、原料和正式产物，后续公开接收须按[仓库说明](docs/project/repository.md)操作 |
-| GitHub源码仓库 | [KareNorthter/AC7MultiSP](https://github.com/KareNorthter/AC7MultiSP)，公开；保留脱敏后的主线历史、正式标签及研究恢复锚。原仓库另名私有保存；[源码许可](LICENSE.txt)及[仓库说明](docs/project/repository.md)分别维护授权和同步边界 |
-| 发布历史 | [2.24.1发布回执](evidence/2.24.1-release.json)、[玩家主要更新](docs/user/更新日志.txt)；旧候选及验收记录各保留原阶段含义 |
-| 现成正式EXE与通用ZIP | 已交付正式[2.27.0 EXE](Release/2.27.0/AC7MultiSP_Installer.exe)，SHA256为bae31857…，及[通用ZIP](Release/2.27.0/AC7MultiSP-2.27.0-Universal.zip)，f13994a8…；最新八份正文同源，作者中文保持原字节，见[本次交付](evidence/2.27.0-release-delivery-20261031.json)。2.26.1及旧候选原包保持。 |
-| 实机验证边界 | 作者已确认2.26.2 beta7及本聊天交付的2.27.0 beta5功能正常；反馈不扩大为所有故障注入、异机恢复、异常边界或性能专项均已通过。beta6新增姿态天地显示及首次构建的X-02S EML常驻不在此前验收范围。 |
-| Mod机体实机反馈 | 作者于2026-10-28确认X-02R A/B、J-20A/B/S及RH-172六个机体入口功能正常，见[用户验收](evidence/mod-aircraft-user-acceptance-20261028.json)。正式版本不变；此前ZSD组合冲突不据此记为已修复。 |
-| 当前真实冲突测试环境 | 作者授权启用XFA-36A包、F-17V、Gleipnir，与B组X-02R/UI-4054混装，目录179条；已核对6个资源成员内容差异。作者确认F-17V、Gleipnir、X-02R A/B及UI-4054三SP正常，XFA-36激光收尾修复已编译，作者确认 OSL 正常。真实武器表冲突测试未触发错误，不能据此证明所有冲突可检测；作者已停止测试并恢复兼容表。见[作者反馈](evidence/real-conflict-user-feedback-20261028.json)和[检测/恢复流程](docs/engineering/aircraft-fault-testing.md#2026-10-28真实冲突测试组)。 |
-| 主页与发布流程 | 作者已确认发布完成；site/stable.json已原字节同步[2.27.0完整Pages包](Release/2.27.0/AC7MultiSP-Pages-homepage.zip)的清单，保留R2唯一入口及历史签名。[原交付](evidence/2.27.0-release-delivery-20261031.json)保留制作时待上传、远端未核事实；后续作者反馈见[发布确认](evidence/2.27.0-publication-confirmation-20261101.json)，本轮未独立联网核验部署。 |
-| 当前主线源码 | VERSION为**2.28.0**；包括此前2.27.1 beta8改动及检查点SP补满修订。构建来源为私有开发树df49768；公开仓库按文件差异接收，不带入私有历史。 |
-| 最近作者测试反馈 | 作者对2.28.0反馈“测试没问题”，未逐项提供测试范围；不将其扩大为所有机型、异常恢复或线上部署均已验证。见[反馈](evidence/2.28.0-user-acceptance-20261129.json)。 |
+### 功能
 
-旧研究曾使用2.25/2.26等编号，不代表当时正式发布；2.25.2以本次来源锚和用户发布确认为准。原构建元数据中的candidate仍保留当时事实，后续构建由整合任务统一处理。判断新旧看Git祖先关系、正式标签和回执，不按目录名排序。
+- **多特殊兵装：**同时携带一至三种特殊兵装，各自保留弹药和装填状态；配弹比例可以调整。
+- **多兵装模型：**为受支持的原版、DLC 和 Mod 机体显示混合挂载模型；任务和机库中的模型显示可分别关闭。
+- **操作与界面：**支持快捷选择武器、机炮联动射击，以及可选的武器 HUD、姿态指示器和视角辅助。
+- **任务与调试：**支持任务内调整兵装、换机和选择皮肤，以及从主菜单快速进入任务。
 
-## 阅读入口
+功能详情、支持的机体和已知问题见[功能说明](docs/user/功能说明.txt)。
 
-- **找资料：**[文档索引](docs/README.md)，按读者、主题、位置和内容检索。
-- **开始工作：**[开发规范](docs/project/workflow.md)、[工作区索引](docs/project/workspaces.md)。
-- **玩家阅读与审核：**[功能说明](docs/user/功能说明.txt)、[安装说明](docs/user/安装说明.txt)、[更新日志](docs/user/更新日志.txt)、[作者与授权](docs/user/作者与授权.txt)。四主题均有英文稿，具体路径见文档索引；EXE、ZIP和F6按[复用约定](docs/project/player-docs.md)共用。作者最新免费及禁止二次变卖条款已同步。
-- **理解实现：**[架构](docs/engineering/architecture.md)、[开发与恢复](docs/engineering/development.md)、[挂载设计](docs/engineering/multi-sp-mount-design.md)。
-- **避免重复踩坑：**[工程经验](docs/engineering/engineering-lessons.md)、[待续研究](docs/research/README.md)。
-- **追溯历史：**[开发版本旧记录](docs/archive/development-history.md)、[证据索引](evidence/README.md)、[归档与恢复](docs/archive/README.md)。
-- **找本机原料与现场：**[资产索引](docs/archive/local-assets.md)，逐项清单同时保留原路径和整理后的实际路径。
+### 下载与安装
 
-支持边界和默认设置只在用户说明维护；技术限制只在对应设计/工程正文维护，不在各入口复制。
+适用于 **Steam 版《皇牌空战7》单人战役**。请从[项目主页](https://ac7multisp-updates.pages.dev/)或 [Nexus Mods](https://www.nexusmods.com/acecombat7skiesunknown/mods/3797)获取安装文件，再按[安装说明](docs/user/安装说明.txt)选择 EXE、Vortex 或手动安装。Vortex 和手动安装需要先安装《皇牌空战7》专用 UE4SS；与鼠标飞控共存时，还需按说明检查加载顺序。
+
+安装后，按 **F6** 或长按手柄 **Start** 打开管理界面。更多默认按键见[功能说明](docs/user/功能说明.txt)。
+
+### 版本与文档
+
+当前仓库源码版本为 **2.28.0**。作者已反馈该版本测试没问题；项目记录中最近确认发布的版本为 **2.27.0**，2.28.0 的发布平台状态尚未确认。可下载版本请以下载页面为准。
+
+- [更新日志](docs/user/更新日志.txt) · [作者与授权](docs/user/作者与授权.txt)
+- [文档索引](docs/README.md) · [项目架构](docs/engineering/architecture.md) · [开发与构建](docs/engineering/development.md)
+- 反馈：[Nexus Mods](https://www.nexusmods.com/acecombat7skiesunknown/mods/3797) · [电子邮件](mailto:karenorthterofchina@gmail.com)
+
+## English
+
+### Features
+
+- **Multiple special weapons:** Carry one to three SP weapon types, each with independent ammunition and reload state. Ammunition ratios are adjustable.
+- **Multi-weapon models:** Show mixed weapon loadouts on supported base-game, DLC and mod aircraft. Mission and hangar models can be disabled separately.
+- **Controls and HUD:** Select weapons with shortcuts, fire linked guns, and use optional weapon HUD, attitude and camera aids.
+- **Mission and debug tools:** Change weapons, aircraft and skins during a mission, or launch a quick mission from the main menu.
+
+See [Features](docs/user/Features.txt) for details, supported aircraft and known issues.
+
+### Download and installation
+
+Designed for the **Steam version of ACE COMBAT 7 in single-player campaign mode**. Download from the [project homepage](https://ac7multisp-updates.pages.dev/) or [Nexus Mods](https://www.nexusmods.com/acecombat7skiesunknown/mods/3797), then follow the [installation guide](docs/user/Installation.txt) for EXE, Vortex or manual installation. Vortex and manual installation require the AC7-specific UE4SS; if you also use mouse flight controls, check the load order as described in the guide.
+
+After installation, press **F6** or hold **Start** on a controller to open the management interface. Default controls are listed in [Features](docs/user/Features.txt).
+
+### Version and documentation
+
+The current repository source version is **2.28.0**. The author has reported that it tested successfully; the most recently confirmed published release in the project records is **2.27.0**, and publication of 2.28.0 has not been confirmed. Check the download pages for the available release.
+
+- [Changelog](docs/user/Changelog.txt) · [Author and license](docs/user/Author-and-License.txt)
+- [Documentation index](docs/README.md) · [Architecture](docs/engineering/architecture.md) · [Development and build](docs/engineering/development.md) (Chinese)
+- Feedback: [Nexus Mods](https://www.nexusmods.com/acecombat7skiesunknown/mods/3797) · [Email](mailto:karenorthterofchina@gmail.com)
+
+## 许可与声明 / License and notice
+
+作者原创成果遵循[源码公开与非商业使用许可](LICENSE.txt)：允许免费使用、学习、修改和非商业免费分享，商业使用、出售或变卖须事先取得作者书面许可。第三方组件遵循各自许可。
+
+The author's original work is available under the [source-available noncommercial license](LICENSE.txt). Free use, study, modification and noncommercial sharing are permitted; commercial use, sale or resale requires prior written permission. Third-party components retain their own licenses.
+
+AC7MultiSP 是非官方粉丝项目，与万代南梦宫娱乐无关联，也未获得其认可。使用本 Mod 需要正版游戏；DLC 内容需要拥有相应 DLC。使用风险由使用者承担。
+
+AC7MultiSP is an unofficial fan project and is not affiliated with or endorsed by Bandai Namco Entertainment. A legitimate copy of the game is required; DLC content requires ownership of the corresponding DLC. Use is at your own risk.
