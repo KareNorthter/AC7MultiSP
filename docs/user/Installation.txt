@@ -14,8 +14,25 @@ II. Vortex installation
 1. Manage Ace Combat 7 in Vortex and enable its game support extension. Also install the AC7-specific UE4SS: https://www.nexusmods.com/acecombat7skiesunknown/mods/2474
 2. Download the universal ZIP from Nexus using "Mod Manager Download", or import a downloaded ZIP with "Install From File".
 3. After installation, confirm that the mod type is "Engine Injector". If another type is shown, change it to this type first.
-4. Enable and deploy the mod, then launch the game through Steam.
+4. Enable and deploy the mod. Complete the mouse flight control setup below if applicable, then launch the game through Steam.
 
 III. Manual installation
 1. Install the AC7-specific UE4SS.
 2. Merge and copy the ue4ss and Game folders from the ZIP into the game folder. Do not copy the ZIP's outer folder. Other documentation and management files do not need to be copied.
+
+
+Using mouse flight control (Vortex and manual installation)
+
+If AC7MouseAim mouse flight control is installed, after deploying in Vortex or copying the files manually and before starting the game:
+
+1. Open ue4ss\Mods\mods.txt in the game folder.
+2. Place DualSP : 1 as the first active entry, before AC7MouseAim : 1. For example:
+
+   DualSP : 1
+   AC7MouseAim : 1
+
+3. If a DualSP entry already exists, move and update it instead of adding a duplicate. Keep other mod entries and settings unchanged.
+4. Save the file, then launch the game through Steam.
+
+An incorrect order may prevent the F6 management panel from opening or cause multi-SP features to stop working. Check the order again after redeploying in Vortex or reinstalling mouse flight control.
+

@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "80c505c0ef0f6e1cad0e51058fb413bbe760488ba97344fa2b3206f884f1ca25",
+  "rows": [
+    {
+      "code": "su30mkm",
+      "pod_bounds": [
+        [
+          3.943366765975952,
+          9.54517936706543,
+          -16.64270782470703
+        ],
+        [
+          31.68137550354004,
+          14.068078994750977,
+          -9.037307739257812
+        ]
+      ],
+      "pod_vertices": 27075,
+      "pod_triangles": 10232,
+      "old_aam_pod_contacts": {
+        "5": [
+          7
+        ],
+        "7": [
+          7
+        ]
+      },
+      "combinations": [
+        {
+          "mask": 4,
+          "missile_positions": [],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 5,
+          "missile_positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 6,
+          "missile_positions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 7,
+          "missile_positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        }
+      ]
+    },
+    {
+      "code": "su30mkm_s01",
+      "pod_bounds": [
+        [
+          3.943366765975952,
+          9.54517936706543,
+          -16.64270782470703
+        ],
+        [
+          31.68137550354004,
+          14.068078994750977,
+          -9.037307739257812
+        ]
+      ],
+      "pod_vertices": 27075,
+      "pod_triangles": 10232,
+      "old_aam_pod_contacts": {
+        "5": [
+          7
+        ],
+        "7": [
+          7
+        ]
+      },
+      "combinations": [
+        {
+          "mask": 4,
+          "missile_positions": [],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 5,
+          "missile_positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 6,
+          "missile_positions": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        },
+        {
+          "mask": 7,
+          "missile_positions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "pod_contacts": [],
+          "full_gpb_rack_preserved": true
+        }
+      ]
+    }
+  ],
+  "scope": "完整GPB原架中|Y|<20且无跨界三角面的中央吊舱；LOD0参考姿态；不代替动态净空或实机验证",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

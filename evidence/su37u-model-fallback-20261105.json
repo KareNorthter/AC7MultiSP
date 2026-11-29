@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "date": "2026-11-05",
+  "status": "log_and_static_source_analysis_only",
+  "branch": "codex/research-mod-external-layouts",
+  "head_observed": "fb00eee2c80200caf67b53fc226c8ae405883b52",
+  "main_observed": "c7136bc803f42877a11fdb00eab97bb439defae1",
+  "observed": {
+    "version": "2.27.1 beta4",
+    "pid": 28916,
+    "scene": "flight",
+    "aircraft": "su37u",
+    "configs": [
+      0,
+      1,
+      2
+    ],
+    "request": 152,
+    "kinds_mask": 7,
+    "failure_utc": "2026-11-05T13:04:58.792Z",
+    "native_log_line": 5113,
+    "error": "扩展挂载：原生弹体资源改变 [aircraft=su37u, pool=SWP2], native_index=0, socket=sp21",
+    "resource_load": "三份挂架资源均valid=true并记录MOUNT_ASSET_READY",
+    "followup": "原生setup完成；后续两次switch models=false且ok=true，不代表全部兵装功能验收"
+  },
+  "sources": [
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\install-receipt.json",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\initial\\install-receipt.json",
+      "bytes": 67852,
+      "sha256": "758bbf55e89a194d26ab9ba0c9aeb7022506d9e4c61bb2c2132726e800d25bfc",
+      "modified_ns": 1793882304197157400
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\mod.3.log",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\initial\\mod.3.log",
+      "bytes": 999716,
+      "sha256": "a1b3d0d903215229234cec2cf37bfe706091bbc9de42c313e1e8c559839193d3",
+      "modified_ns": 1793883917986395900
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\native.log",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\initial\\native.log",
+      "bytes": 938812,
+      "sha256": "03bc2758b16c9a7adab92f638e5b383fd3f4173dfcb7bfd30403054acf35ff90",
+      "modified_ns": 1793884069498035300
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\VERSION",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\initial\\VERSION",
+      "bytes": 13,
+      "sha256": "3e858dcbd584e386b5cd785a6c8ff3c03fa88c644e0c48c734c88cf1b4079d5a",
+      "modified_ns": 1793882303923411500
+    }
+  ],
+  "static_blueprint": {
+    "package": "/Game/Blueprint/Weapons/Player/Base/plwp_hgp_x0",
+    "json": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\inspection\\assets\\4ec71b3b5ddd13fc\\decoded\\plwp_hgp_x0.json",
+    "json_sha256": "a7b15808610df5aee268f9a84e7ca310a20856c45c7c883d8a4bf91a17b24e01",
+    "projectile_mesh": "w_hgp_bullet_SM",
+    "projectile_package": "/Game/Vehicles/Weapons/w_hgp_bullet/w_hgp_bullet_SM",
+    "hangar_mesh_override": "w_mgp_r0_SM",
+    "hangar_mesh_package": "/Game/Vehicles/Weapons/w_mgp_r0/w_mgp_r0_SM",
+    "hangar_rack_mesh": "WeaponRack_w_mgp_r0"
+  },
+  "analysis": {
+    "confirmed": "持久池SWP2/sp21的网格未满足生成表所要求的w_hgp_bullet_SM；资源加载成功，错误发生在模型绑定校验",
+    "source_gap": "mod_next_layouts.profiles从投射物Static Mesh提取网格，未区分WeaponHangarSettings.HangarMeshOverride；运行时用该投射物名约束持久显示池",
+    "inference": "HGP投射物网格与展示覆盖网格混淆是优先修订方向",
+    "unknown": "旧错误日志未输出actual_mesh，不能确认现场持久组件是w_mgp_r0_SM、空网格还是其他资源；不能直接删守卫或放行任意网格",
+    "scope": "本次直接证明三SP任务失败；该池在混挂绑定时统一检查，其他组合是否同样失败未实测"
+  },
+  "proposed_next_step": "补充实际/期望网格及包路径诊断；按准确兵装类区分投射物与持久展示资源，再决定限定修订，不把HangarMeshOverride未经核对套到所有武器",
+  "boundaries": {
+    "code_changed": false,
+    "compiled": false,
+    "tests_written": false,
+    "tests_run": false,
+    "installed": false,
+    "game_operated": false,
+    "process_access": false,
+    "game_functions_called": false,
+    "raw_logs_committed": false,
+    "runtime_fix_verified": false
+  }
+}

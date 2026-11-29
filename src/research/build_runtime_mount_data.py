@@ -125,7 +125,7 @@ def apply_layout_review(planes, assets, source, targets):
         raise ValueError('五机复核缺少已登记的挂载修订')
 
 
-def build(include_remaining=True):
+def build(include_remaining=True, include_mods=True, include_j15t=True, include_feedback=True, include_next=True):
     samples = {}
     for batch in range(1,4):
         for sample in json.loads((ROOT/f'evidence/mount-expansion-batch{batch}.json').read_text(encoding='utf-8'))['aircraft']:
@@ -325,7 +325,47 @@ def build(include_remaining=True):
         else:
             from su57tg_static_mount_candidate import prepare_su57tg_candidate
         data['planes'].append(prepare_su57tg_candidate(ROOT))
+    if include_remaining and include_mods:
+        if __package__:
+            from .mod_external_runtime_data import append_mod_external
+        else:
+            from mod_external_runtime_data import append_mod_external
+        append_mod_external(data, ROOT)
+        if include_j15t:
+            if __package__:
+                from .j15t_runtime_data import append_j15t
+            else:
+                from j15t_runtime_data import append_j15t
+            append_j15t(data, ROOT)
+            if include_feedback:
+                if __package__:
+                    from .mount_feedback_data import apply_feedback
+                else:
+                    from mount_feedback_data import apply_feedback
+                apply_feedback(data, ROOT)
+                if include_next:
+                    if __package__:
+                        from .mod_next_runtime_data import append_next
+                    else:
+                        from mod_next_runtime_data import append_next
+                    append_next(data,ROOT)
     return data
+
+
+def lua_asset_text(data):
+    """同机体多套精确皮肤配装合并预加载清单，组合掩码取并集。"""
+    aircraft = {}
+    for plane in data['planes']:
+        if plane.get('models_disabled',False):continue
+        entries = aircraft.setdefault(plane.get('asset_code',plane['code']),{})
+        for mask,plan in enumerate(plane['plans'][1:],1):
+            for pool,index in enumerate(plan['variants'],1):
+                if index>=0:entries[index,pool]=entries.get((index,pool),0)|(1<<mask)
+    lua = '-- 独立挂架资源清单；由同一份七组合数据生成。\nreturn {\n'
+    for code,entries in aircraft.items():
+        rows=['{'+str(i)+',"'+data['assets'][i]+'",'+str(pool)+','+str(entries[i,pool])+'}' for i,pool in sorted(entries)]
+        lua += '    '+code+'={' + ','.join(rows) + '},\n'
+    return lua+'}\n'
 
 
 if __name__=='__main__':
@@ -334,18 +374,8 @@ if __name__=='__main__':
     header = '// 由 build_runtime_mount_data.py 从七组合研究表生成，禁止手工改选位。\n#pragma once\n'
     header += 'const Json& mountExpansionData() { static const Json data=Json::parse(R"MSP('+encoded+')MSP");return data; }\n'
     (ROOT/'src/mount_expansion_data.hpp').write_bytes(header.encode('utf-8'))
-    lua = '-- 独立挂架资源清单；由同一份七组合数据生成。\nreturn {\n'
-    for plane in data['planes']:
-        entries = sorted({(i, pool + 1) for p in plane['plans'][1:]
-                          for pool, i in enumerate(p['variants']) if i >= 0})
-        def entry(i, pool):
-            # 第四项按组合mask登记使用范围，单挂无需加载派生资源。
-            masks = sum(1 << mask for mask, plan in enumerate(plane['plans'])
-                        if mask and plan['variants'][pool-1] == i)
-            return '{'+str(i)+',"'+data['assets'][i]+'",'+str(pool)+','+str(masks)+'}'
-        lua += '    '+plane['code']+'={' + ','.join(entry(i, pool) for i, pool in entries) + '},\n'
-    lua += '}\n'
-    (ROOT/'dist/DualSP/Scripts/mount_assets.lua').write_bytes(lua.encode('utf-8'))
-    native = sum(p.get('native_only',False) for plane in data['planes'] for p in plane['plans'][1:])
-    print('已生成静态机体',len(data['planes']),'组合决策',len(data['planes'])*7,
+    (ROOT/'dist/DualSP/Scripts/mount_assets.lua').write_bytes(lua_asset_text(data).encode('utf-8'))
+    active = [plane for plane in data['planes'] if not plane.get('models_disabled',False)]
+    native = sum(p.get('native_only',False) for plane in active for p in plane['plans'][1:])
+    print('已生成静态布局记录',len(data['planes']),'生效',len(active),'组合决策',len(active)*7,
           '其中原生退让',native,'独立挂架资源',len(data['assets']))

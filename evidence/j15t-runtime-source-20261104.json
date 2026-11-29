@@ -1,0 +1,1737 @@
+{
+  "schema": 1,
+  "status": "runtime_source_candidate_not_compiled",
+  "baseline_assets": [
+    "MSP_f02a_lasm_inner",
+    "MSP_f02a_hvaa_outer",
+    "MSP_f02a_rocket_outer",
+    "MSP_f02a_hvaa_inner",
+    "MSP_f02a_lasm_inner_neg",
+    "MSP_f02a_hvaa_inner_pos",
+    "MSP_f16c_missile_outer",
+    "MSP_f16c_sasm_outer",
+    "MSP_mr2k_aam_rear",
+    "MSP_mr2k_gpb_neg_aux",
+    "MSP_mr2k_lasm_pos",
+    "MSP_rflm_hcaa_belly",
+    "MSP_rflm_hcaa_outer",
+    "MSP_rflm_laam_belly",
+    "MSP_rflm_hcaa_belly_neg",
+    "MSP_rflm_laam_belly_pos",
+    "MSP_su35_lasm_belly",
+    "MSP_su37_4aam_inner",
+    "MSP_f04e_ugb_neg",
+    "MSP_f04e_lagm_pos",
+    "MSP_f14atg_laam_belly",
+    "MSP_f14atg_saam_neg",
+    "MSP_f14atg_hpaa_pos",
+    "MSP_j39e_missile_outer",
+    "MSP_j39e_aam_outer",
+    "MSP_j39e_sasm_outer_neg",
+    "MSP_j39e_6aam_outer_pos",
+    "MSP_su30_hpaa_tips",
+    "MSP_su30_4agm_outer",
+    "MSP_su30_4aam_inner_belly",
+    "MSP_su34_sffs_outer",
+    "MSP_su34_hcaa_inner",
+    "MSP_su34_4agm_belly",
+    "MSP_m29a_hpaa_outer_neg",
+    "MSP_m29a_lagm_outer_pos",
+    "MSP_m29a_4aam_inner",
+    "MSP_f16x_4agm_outer",
+    "MSP_m35d_6aam_outer_neg",
+    "MSP_m35d_4agm_middle_pos",
+    "MSP_su37_hpaa_tips",
+    "MSP_su30_4agm_wings",
+    "MSP_su34_4agm_inner_belly",
+    "MSP_su34_hcaa_outer",
+    "MSP_m29a_hpaa_outer",
+    "MSP_m29a_lagm_inner",
+    "MSP_m29a_lagm_outer",
+    "MSP_su30_4agm_belly",
+    "MSP_su30_4aam_wings",
+    "MSP_m29a_4aam_outer",
+    "MSP_m29a_4aam_outer_pos",
+    "MSP_m35d_6aam_outer_pair",
+    "MSP_m35d_4agm_middle_pair",
+    "MSP_m35d_4agm_inner_pair",
+    "MSP_fa27_mstm_neg",
+    "MSP_f14a_laam_belly",
+    "MSP_f14a_laam_wings",
+    "MSP_f14a_laam_front",
+    "MSP_f14a_sffs_belly",
+    "MSP_f14a_sffs_rear",
+    "MSP_f18e_hcaa_tips",
+    "MSP_f18e_agm_inner",
+    "MSP_f18e_lagm_outer",
+    "MSP_f18etg_hcaa_tips",
+    "MSP_f18etg_hvaa_neg",
+    "MSP_f18etg_gpb_pos_sensor",
+    "MSP_f14d_laam_wing_rear",
+    "MSP_f14d_laam_belly",
+    "MSP_f14d_laam_rear",
+    "MSP_f14d_gpb_front",
+    "MSP_f18f_lasm_inner",
+    "MSP_su33_hvaa_outer",
+    "MSP_f18x_lacm_outer",
+    "MSP_f18x_agm_inner_tips_sensor",
+    "MSP_m31b_saam_rear_lower_r3",
+    "MSP_f18e_agm_outer_r1",
+    "MSP_f18e_lagm_inner_r1",
+    "MSP_f18etg_gpb_inner_whole_r2",
+    "MSP_a10a_ugb_inner_r1",
+    "MSP_a10a_rkt_outer_mid_r1",
+    "MSP_a10a_rkt_outer_r1",
+    "MSP_a10a_agm_mid_r1",
+    "MSP_f02x_lasm_inner_r1",
+    "MSP_f02x_aam_outer_inner_r1",
+    "MSP_f02x_ecm_center_r1",
+    "MSP_f104_saam_left_r1",
+    "MSP_f104_grkt_right_r1",
+    "MSP_f104_grkt_left_r1",
+    "MSP_f104_hpaa_right_r1",
+    "MSP_m21b_rkt_left_r1",
+    "MSP_m21b_saam_right_r1",
+    "MSP_m21b_mgp_left_r1",
+    "MSP_m21b_rkt_right_r1",
+    "MSP_mod_f14b_laam_wing_rear_r1",
+    "MSP_mod_f14b_laam_belly_r1",
+    "MSP_mod_f14b_laam_rear_r1",
+    "MSP_mod_f14b_gpb_front_r1",
+    "MSP_mod_f14b_gpb_belly_r1",
+    "MSP_mod_rflc_qaam_outer_belly_r1",
+    "MSP_mod_su27m_xlaa_wing_rear_r1",
+    "MSP_mod_su27m_lgpb_front_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_rear_r1",
+    "MSP_mod_su27mks_saam_outer_r1",
+    "MSP_mod_su27mks_odmm_inner_mid_center_r1",
+    "MSP_mod_su27mks_saam_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_mid_center_r1",
+    "MSP_mod_su27mks_xlmm_inner_r1",
+    "MSP_mod_f15cx_aam_outer_r1",
+    "MSP_mod_f15d_ugb_belly_r1",
+    "MSP_mod_su27ub_ugb_inner_r1",
+    "MSP_mod_su27ub_qaam_outer_r1",
+    "MSP_mod_su27ub_saam_inner_r1",
+    "MSP_mod_su27ub_saam_outer_r1",
+    "MSP_mod_su27ub_qaam_outer_left_r1",
+    "MSP_mod_su27ub_saam_outer_right_r1",
+    "MSP_mod_su35sx_aam_outer_r1",
+    "MSP_mod_su35sx_aam_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_center_r1",
+    "MSP_mod_su35sx_lasm_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_r1",
+    "MSP_mod_su27m_xlaa_wing_r4",
+    "MSP_mod_su27m_hcaa_rear_r4",
+    "MSP_mod_su27m_hcaa_no_front_r4",
+    "MSP_mod_su27mks_saam_inner_mid_center_r4",
+    "MSP_mod_su27mks_odmm_outer_r4",
+    "MSP_mod_su27mks_saam_mid_center_r4",
+    "MSP_mod_su27mks_saam_center_r5",
+    "MSP_mod_su27mks_odmm_outer_mid_r5",
+    "MSP_mod_su27mks_saam_inner_center_r5",
+    "MSP_mod_su27mks_xlmm_inner_mid_r5",
+    "MSP_mod_su27mks_odmm_outer_center_r5"
+  ],
+  "baseline_planes_sha256": "c50696fa122f6b614de4e625b1786294862259d751c544a1063573b61e79f75b",
+  "appended_assets": [
+    "MSP_mod_j15t_aam_outer_belly_r1",
+    "MSP_mod_j15t_aam_belly_r1",
+    "MSP_mod_j15t_lasm_inner_r1",
+    "MSP_mod_j15t_type2_laam_inner_r1"
+  ],
+  "planes": [
+    {
+      "code": "j15t",
+      "source_code": "j15t",
+      "native_code": "j15t",
+      "asset_code": "j15t",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_j15t_C",
+          "package": "/Game/Blueprint/Player/Pawn/AcePlayerPawn_j15t"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s00_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s00"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s01_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s01"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s02_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s02"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s03_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s03"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s04_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s04"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s05_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s05"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s08_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s08"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s10_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s10"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s11_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s11"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s12_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s12"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_4aam_c1_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_c1",
+          "rack": "j15t_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP1_SM",
+          "mesh": "w_laam_c0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_laam_c0/w_laam_c0_SM",
+          "sockets": [
+            "sp11",
+            "sp13",
+            "sp12",
+            "sp14",
+            "sp15",
+            "sp16"
+          ],
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_lasm_yj91_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_yj91",
+          "rack": "j15t_SWP2_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP2_SM",
+          "mesh": "w_lasm_yj91_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_yj91/w_lasm_yj91_SM",
+          "sockets": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_eml_pjc0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_eml_pjc0",
+          "rack": "j15t_SWP3",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP3",
+          "mesh": null,
+          "mesh_package": null,
+          "sockets": [
+            "sp31",
+            "sp32"
+          ],
+          "window": 2,
+          "fixed": true,
+          "launcher": false,
+          "skeletal": true,
+          "static_emitter": true,
+          "skeletal_mount": false,
+          "bones": [
+            {
+              "name": "j15t_SWP3_Armature",
+              "parent": -1
+            },
+            {
+              "name": "Body",
+              "parent": 0
+            },
+            {
+              "name": "SWPCover_05",
+              "parent": 1
+            },
+            {
+              "name": "SWPCover_02",
+              "parent": 2
+            },
+            {
+              "name": "SWPCover_01",
+              "parent": 2
+            },
+            {
+              "name": "sp32",
+              "parent": 2
+            },
+            {
+              "name": "sp31",
+              "parent": 2
+            },
+            {
+              "name": "SWPCover_03",
+              "parent": 1
+            }
+          ],
+          "skeleton_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP3_Skeleton",
+          "skeleton": "j15t_SWP3_Skeleton"
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            132,
+            134,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            []
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [],
+            []
+          ],
+          "racks": 5,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 6,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 7,
+          "variants": [
+            132,
+            134,
+            -1
+          ]
+        }
+      ],
+      "mod_external": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 127720
+      },
+      "static_pose": {
+        "pool": 2,
+        "code": "j15t",
+        "node": "AnimGraphNode_FlightEngineBlend_5B9ACEA94E388AF48DE2F581772EBF2B",
+        "length": 3.3333332538604736,
+        "sequence": "j15t_SWP3_Anim",
+        "sequence_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP3_Anim",
+        "animation": "j15t_SWP3_AnimBP_C",
+        "animation_package": "/Game/Blueprint/Player/Body/j15t_SWP3_AnimBP",
+        "skeleton": "j15t_SWP3_Skeleton",
+        "skeleton_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP3_Skeleton",
+        "bones": [
+          {
+            "name": "j15t_SWP3_Armature",
+            "parent": -1
+          },
+          {
+            "name": "Body",
+            "parent": 0
+          },
+          {
+            "name": "SWPCover_05",
+            "parent": 1
+          },
+          {
+            "name": "SWPCover_02",
+            "parent": 2
+          },
+          {
+            "name": "SWPCover_01",
+            "parent": 2
+          },
+          {
+            "name": "sp32",
+            "parent": 2
+          },
+          {
+            "name": "sp31",
+            "parent": 2
+          },
+          {
+            "name": "SWPCover_03",
+            "parent": 1
+          }
+        ],
+        "emitter_bones": [
+          "sp31",
+          "sp32"
+        ]
+      },
+      "fixed_eml_pose": {
+        "sample_index": 100,
+        "summary": {
+          "frames": 101,
+          "asset_length": 3.3333332538604736,
+          "track_count": 8,
+          "compressed_stream_bytes": 4992,
+          "compressed_raw_data_size": 6208,
+          "non_bone_curve_count": 0,
+          "non_bone_curve_payload_sha256": "d4f625795bf49318d1f5d3dd70b0805bc7714f46107226edf7ae3cb5a6067cad",
+          "non_bone_curve_values_interpreted": false,
+          "compressed_stream_sha256": "0610119c66bcfaec9106ae8f9795a939371f19d9a7f657479c64b2447f1d39de",
+          "all_track_bytes_accounted_for": true,
+          "format": "ConstantKeyLerp / None / Float96NoW / no scale tracks"
+        },
+        "pose": [
+          {
+            "name": "j15t_SWP3_Armature",
+            "parent": -1,
+            "component_position": [
+              0.0,
+              0.0,
+              4.0
+            ],
+            "component_rotation": [
+              6.657902673623539e-08,
+              0.0,
+              0.0,
+              0.9999999999999978
+            ]
+          },
+          {
+            "name": "Body",
+            "parent": 0,
+            "component_position": [
+              0.0,
+              0.0,
+              4.0
+            ],
+            "component_rotation": [
+              9.660654853860203e-08,
+              -5.960463522506587e-08,
+              -9.008259069180224e-08,
+              0.9999999999999896
+            ]
+          },
+          {
+            "name": "SWPCover_05",
+            "parent": 1,
+            "component_position": [
+              24.946702859535286,
+              -1.5613359727601253e-06,
+              -11.181122666991154
+            ],
+            "component_rotation": [
+              -2.1551172583482286e-08,
+              -0.7071066324178502,
+              -2.155117432133717e-08,
+              0.7071069299552132
+            ]
+          },
+          {
+            "name": "SWPCover_02",
+            "parent": 2,
+            "component_position": [
+              44.52015654093584,
+              1.198851638309395e-07,
+              -11.708236234556834
+            ],
+            "component_rotation": [
+              6.27425333056084e-08,
+              -0.7071066324178497,
+              2.0595656454947187e-08,
+              0.7071069299552113
+            ]
+          },
+          {
+            "name": "SWPCover_01",
+            "parent": 2,
+            "component_position": [
+              44.52015698487539,
+              -2.683049852837799e-06,
+              -10.65319968975712
+            ],
+            "component_rotation": [
+              6.27425333056084e-08,
+              -0.7071066324178497,
+              2.0595656454947187e-08,
+              0.7071069299552113
+            ]
+          },
+          {
+            "name": "sp32",
+            "parent": 2,
+            "component_position": [
+              24.946710488931163,
+              8.929084680630579e-06,
+              -11.18112314440564
+            ],
+            "component_rotation": [
+              1.0885432751011478e-07,
+              2.468904205381483e-08,
+              -5.917349907134727e-09,
+              0.9999999999999939
+            ]
+          },
+          {
+            "name": "sp31",
+            "parent": 2,
+            "component_position": [
+              24.946710488931163,
+              8.929084680630579e-06,
+              -11.18112314440564
+            ],
+            "component_rotation": [
+              1.0885432751011478e-07,
+              2.468904205381483e-08,
+              -5.917349907134727e-09,
+              0.9999999999999939
+            ]
+          },
+          {
+            "name": "SWPCover_03",
+            "parent": 1,
+            "component_position": [
+              4.3897880267510265,
+              1.6802464438825046e-06,
+              -14.959510279919314
+            ],
+            "component_rotation": [
+              -0.4528509585426463,
+              -0.4528508626738068,
+              0.5430709715134745,
+              0.5430709211714494
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "code": "j15t_type2",
+      "source_code": "j15t_s06",
+      "native_code": "j15t",
+      "asset_code": "j15t",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_j15t_s06_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s06"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s07_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s07"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s09_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s09"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_hcaa_c0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_hcaa_c0",
+          "rack": "j15t_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP1_SM",
+          "mesh": "w_laam_c0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_laam_c0/w_laam_c0_SM",
+          "sockets": [
+            "sp11",
+            "sp13",
+            "sp12",
+            "sp14",
+            "sp15",
+            "sp16"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_laam_c2_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_laam_c2",
+          "rack": "j15t_SWP_LAAM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LAAM_SM",
+          "mesh": "w_laam_c2_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_laam_c2/w_laam_c2_SM",
+          "sockets": [
+            "sp41",
+            "sp42",
+            "sp43",
+            "sp44"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_lasm_yj91_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_yj91",
+          "rack": "j15t_SWP_LASM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LASM",
+          "mesh": "w_lasm_yj91_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_yj91/w_lasm_yj91_SM",
+          "sockets": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": true,
+          "static_emitter": false,
+          "skeletal_mount": true,
+          "bones": [
+            {
+              "name": "j15t_SWP_LASM_Armature",
+              "parent": -1
+            },
+            {
+              "name": "j15t_SWP_LASM",
+              "parent": 0
+            },
+            {
+              "name": "Body",
+              "parent": 0
+            },
+            {
+              "name": "sp21",
+              "parent": 2
+            },
+            {
+              "name": "sp22",
+              "parent": 2
+            },
+            {
+              "name": "sp23",
+              "parent": 2
+            },
+            {
+              "name": "sp24",
+              "parent": 2
+            }
+          ],
+          "skeleton_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LASM_Skeleton",
+          "skeleton": "j15t_SWP_LASM_Skeleton",
+          "socket_transforms": [
+            {
+              "SocketName": "sp21",
+              "RelativeLocation": {
+                "X": 9.257156372070343,
+                "Y": -45.306037399742564,
+                "Z": -3.7781422862207346
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp22",
+              "RelativeLocation": {
+                "X": 9.257156372070364,
+                "Y": 45.306000258948444,
+                "Z": -3.778130220498179
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp23",
+              "RelativeLocation": {
+                "X": 17.913259506225657,
+                "Y": -32.78750181286417,
+                "Z": -3.5743585376728966
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp24",
+              "RelativeLocation": {
+                "X": 17.91325950622567,
+                "Y": 32.787502764772256,
+                "Z": -3.574349805832931
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            }
+          ]
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            132,
+            135,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 3,
+          "variants": [
+            132,
+            135,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 3,
+          "variants": [
+            133,
+            -1,
+            -1
+          ]
+        }
+      ],
+      "mod_external": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 127720
+      },
+      "carrier_bridge": {
+        "from_pool": 1,
+        "to_pool": 2,
+        "triangle_sha256": "c1722f0aa67804d134bfbb6c06ee5aa194e98c5423f4b1facf50571774b0ed6c",
+        "triangle_count": 1088,
+        "quantization": 0.001,
+        "meaning": "仅复用几何一致的可见载体；LASM弹体和真实发射仍用自身骨挂点"
+      }
+    }
+  ],
+  "resource_reports": [
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "j15t_SWP1_SM",
+      "json_sha256": "bed799b8259fafde8797015c8e374f46fcb8a9d0c714273814a335c7f9f73eb1",
+      "extras_sha256": "cec9268e4b0a439277265baaaf0d2f55f1f597bbecbc8b49c820e420d8b30d56",
+      "structure": {
+        "socket_count": 6,
+        "original_lod_bounds_overflow": [
+          0
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 1228,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 448,
+                "min": 0,
+                "max": 1227,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -32.53923034667969,
+                40.36460494995117
+              ],
+              [
+                -45.94374465942383,
+                45.94374465942383
+              ],
+              [
+                -3.3296217918395996,
+                2.9470410346984863
+              ]
+            ],
+            "buffers": {
+              "main": 448,
+              "reversed": 448,
+              "depth": 448,
+              "reversed_depth": 448,
+              "adjacency": 448
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_j15t_aam_outer_belly_r1",
+        "aircraft": "j15t",
+        "source_asset": "j15t_SWP1_SM",
+        "source_extras_sha256": "cec9268e4b0a439277265baaaf0d2f55f1f597bbecbc8b49c820e420d8b30d56",
+        "keep_boxes": [
+          [
+            -1000,
+            -1000,
+            -1000,
+            1000,
+            -40,
+            1000
+          ],
+          [
+            -1000,
+            40,
+            -1000,
+            1000,
+            1000,
+            1000
+          ],
+          [
+            -1000,
+            -10,
+            -1000,
+            1000,
+            10,
+            1000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_j15t_aam_outer_belly_r1",
+      "candidate_extras_sha256": "d8d2df3c9eb2842878c911909fc6ee35f12d684a9400e2bf1d1d5c8b7165de81",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 296,
+              "degenerated": 152
+            },
+            "reversed": {
+              "kept": 296,
+              "degenerated": 152
+            },
+            "depth": {
+              "kept": 296,
+              "degenerated": 152
+            },
+            "reversed_depth": {
+              "kept": 296,
+              "degenerated": 152
+            },
+            "adjacency": {
+              "kept": 296,
+              "degenerated": 152
+            }
+          }
+        }
+      ],
+      "changed_bytes": 3233,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "edf9603cf07412abd233a486c32b633c09ac6def6aaa6d20f74289adaf528996",
+        ".uexp": "fc7826e55c4a4a385db84615a689380aa81ab2b01c33cbf22882e17a8910f9d7"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "840da350afa7ba9d60794ebe804ba6520056250684121ef48cb80674427d2aff",
+        ".uexp": "372b46eb64e86d1c3572da784c311068575511787ed4f334b0fa6a2f14413a2a"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "j15t_SWP1_SM",
+      "json_sha256": "bed799b8259fafde8797015c8e374f46fcb8a9d0c714273814a335c7f9f73eb1",
+      "extras_sha256": "cec9268e4b0a439277265baaaf0d2f55f1f597bbecbc8b49c820e420d8b30d56",
+      "structure": {
+        "socket_count": 6,
+        "original_lod_bounds_overflow": [
+          0
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 1228,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 448,
+                "min": 0,
+                "max": 1227,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -32.53923034667969,
+                40.36460494995117
+              ],
+              [
+                -45.94374465942383,
+                45.94374465942383
+              ],
+              [
+                -3.3296217918395996,
+                2.9470410346984863
+              ]
+            ],
+            "buffers": {
+              "main": 448,
+              "reversed": 448,
+              "depth": 448,
+              "reversed_depth": 448,
+              "adjacency": 448
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_j15t_aam_belly_r1",
+        "aircraft": "j15t",
+        "source_asset": "j15t_SWP1_SM",
+        "source_extras_sha256": "cec9268e4b0a439277265baaaf0d2f55f1f597bbecbc8b49c820e420d8b30d56",
+        "keep_boxes": [
+          [
+            -1000,
+            -10,
+            -1000,
+            1000,
+            10,
+            1000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_j15t_aam_belly_r1",
+      "candidate_extras_sha256": "5f01d9806742217631d4a47c18a7e6a54464e7988e7b66f0074061390a13a0df",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 144,
+              "degenerated": 304
+            },
+            "reversed": {
+              "kept": 144,
+              "degenerated": 304
+            },
+            "depth": {
+              "kept": 144,
+              "degenerated": 304
+            },
+            "reversed_depth": {
+              "kept": 144,
+              "degenerated": 304
+            },
+            "adjacency": {
+              "kept": 144,
+              "degenerated": 304
+            }
+          }
+        }
+      ],
+      "changed_bytes": 6360,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "27ee6405c9cae2b68f487e62a35ebae3949d36b00f7996c125503f45a1cd1d50",
+        ".uexp": "eeab40e493032bf4503536326da4a3d1686b3bc6e93021db6f6f6e4757911179"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "5973dedd7ed4f7afb4c30e13deb3df49669d7fcb9f0ef24fe2612add9da8ab7a",
+        ".uexp": "0c9419b025a15962f6bd1065ba9bfa97ef157705693a7fb04a85b33371a85322"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "j15t_SWP2_SM",
+      "json_sha256": "19125026da4147f3d30c6be94b4b373fde542e9fd495523ad73ec4f11ec2848c",
+      "extras_sha256": "1a22a1fc3ed9235b45b74dbb3770bf5a57e6849c9f88c7bce13ada71ed95a302",
+      "structure": {
+        "socket_count": 4,
+        "original_lod_bounds_overflow": [
+          0
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 2666,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 1088,
+                "min": 0,
+                "max": 2665,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -19.802637100219727,
+                25.45357894897461
+              ],
+              [
+                -46.29610061645508,
+                46.29610061645508
+              ],
+              [
+                -2.1013050079345703,
+                2.9470410346984863
+              ]
+            ],
+            "buffers": {
+              "main": 1088,
+              "reversed": 1088,
+              "depth": 1088,
+              "reversed_depth": 1088,
+              "adjacency": 1088
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_j15t_lasm_inner_r1",
+        "aircraft": "j15t",
+        "source_asset": "j15t_SWP2_SM",
+        "source_extras_sha256": "1a22a1fc3ed9235b45b74dbb3770bf5a57e6849c9f88c7bce13ada71ed95a302",
+        "keep_boxes": [
+          [
+            -1000,
+            -40,
+            -1000,
+            1000,
+            40,
+            1000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_j15t_lasm_inner_r1",
+      "candidate_extras_sha256": "70eea6617326e17220a49af3a2c4df83a9a8ffebb7e2e88cd2e0f54fc3790e11",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "reversed": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "depth": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "reversed_depth": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "adjacency": {
+              "kept": 544,
+              "degenerated": 544
+            }
+          }
+        }
+      ],
+      "changed_bytes": 12838,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "976d137b3cdf0c195bba5b920d11327bacaf0d8edcccfbee7cb72bfc315ecda3",
+        ".uexp": "1bc46737eb0b5f586806f1072074ca8cad40a00f5275e93c37066f3543484f02"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "16b36f9fdac8f2fc46ba9d08f552d208eafd0b2fb136e3f697c06fd0e9d863be",
+        ".uexp": "3084847df2cd9241fa2c9c7f05339d95d9cf4bdf07be33989d117a28fb3210f2"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "j15t_SWP_LAAM_SM",
+      "json_sha256": "81017e77cf7831f7e667d31f977405a5acfef9f288d1f9f6f294d22a0eb129eb",
+      "extras_sha256": "fe0faaa2f012eb3f472ef28e2a43a7e979ca588fa117fa92adcdea3f217212b8",
+      "structure": {
+        "socket_count": 4,
+        "original_lod_bounds_overflow": [
+          0
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 2666,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 1088,
+                "min": 0,
+                "max": 2665,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -19.802637100219727,
+                25.45357894897461
+              ],
+              [
+                -46.29610061645508,
+                46.29610061645508
+              ],
+              [
+                -2.1013050079345703,
+                2.9470410346984863
+              ]
+            ],
+            "buffers": {
+              "main": 1088,
+              "reversed": 1088,
+              "depth": 1088,
+              "reversed_depth": 1088,
+              "adjacency": 1088
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_j15t_type2_laam_inner_r1",
+        "aircraft": "j15t_type2",
+        "source_asset": "j15t_SWP_LAAM_SM",
+        "source_extras_sha256": "fe0faaa2f012eb3f472ef28e2a43a7e979ca588fa117fa92adcdea3f217212b8",
+        "keep_boxes": [
+          [
+            -1000,
+            -40,
+            -1000,
+            1000,
+            40,
+            1000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_j15t_type2_laam_inner_r1",
+      "candidate_extras_sha256": "242ee29d37bca3e2ac01e54dcfd7eec0f2e5586e00438e39c3b821cef4937883",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "reversed": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "depth": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "reversed_depth": {
+              "kept": 544,
+              "degenerated": 544
+            },
+            "adjacency": {
+              "kept": 544,
+              "degenerated": 544
+            }
+          }
+        }
+      ],
+      "changed_bytes": 12838,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "47c2054a3d27de468e04cb9d6647511b88026f1f5edf4c82d58a24d25c9fc435",
+        ".uexp": "5a204ca53cc8a3dac60f330fc07c0ed170f815ace2f2cbd2d943d86367dd6fc8"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "6c3a56574966a03e21a4288c0989644ed5a8fcb549070d3164825e5800d46e91",
+        ".uexp": "92799e8dc3d5acaf7e70d601314ca85aeff9a2e81c3bc36c75390baf64aa2b38"
+      }
+    }
+  ],
+  "resource_audits": [
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "socket_names": [
+        "sp11",
+        "sp13",
+        "sp12",
+        "sp14",
+        "sp15",
+        "sp16"
+      ],
+      "export_count": 9,
+      "import_count": 11,
+      "object_properties_checked": 7,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 1228,
+      "all_lod_main_triangles": 448,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "4943467d49ecced2310ffbcdf00c3d5f3f48d13d7f4fc1497050b62c37967fbb",
+      "asset": "MSP_mod_j15t_aam_outer_belly_r1",
+      "encoded_hashes": {
+        ".uasset": "840da350afa7ba9d60794ebe804ba6520056250684121ef48cb80674427d2aff",
+        ".uexp": "372b46eb64e86d1c3572da784c311068575511787ed4f334b0fa6a2f14413a2a"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "socket_names": [
+        "sp11",
+        "sp13",
+        "sp12",
+        "sp14",
+        "sp15",
+        "sp16"
+      ],
+      "export_count": 9,
+      "import_count": 11,
+      "object_properties_checked": 7,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 1228,
+      "all_lod_main_triangles": 448,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "95db0b01b8886a37bcf10c4405421d73bc64b8684208565c26ee206bbb9aeca5",
+      "asset": "MSP_mod_j15t_aam_belly_r1",
+      "encoded_hashes": {
+        ".uasset": "5973dedd7ed4f7afb4c30e13deb3df49669d7fcb9f0ef24fe2612add9da8ab7a",
+        ".uexp": "0c9419b025a15962f6bd1065ba9bfa97ef157705693a7fb04a85b33371a85322"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "socket_names": [
+        "sp21",
+        "sp22",
+        "sp23",
+        "sp24"
+      ],
+      "export_count": 7,
+      "import_count": 11,
+      "object_properties_checked": 5,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 2666,
+      "all_lod_main_triangles": 1088,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "984af83f8c8ade8f3beed9e0fde8bcc3fea6c65620f585090459f1b2d228c19e",
+      "asset": "MSP_mod_j15t_lasm_inner_r1",
+      "encoded_hashes": {
+        ".uasset": "16b36f9fdac8f2fc46ba9d08f552d208eafd0b2fb136e3f697c06fd0e9d863be",
+        ".uexp": "3084847df2cd9241fa2c9c7f05339d95d9cf4bdf07be33989d117a28fb3210f2"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "socket_names": [
+        "sp41",
+        "sp42",
+        "sp43",
+        "sp44"
+      ],
+      "export_count": 7,
+      "import_count": 11,
+      "object_properties_checked": 5,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 2666,
+      "all_lod_main_triangles": 1088,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "dfd366664e1459885ed549cd6b39c845ecf66afbe461e983260aee938f4ea672",
+      "asset": "MSP_mod_j15t_type2_laam_inner_r1",
+      "encoded_hashes": {
+        ".uasset": "6c3a56574966a03e21a4288c0989644ed5a8fcb549070d3164825e5800d46e91",
+        ".uexp": "92799e8dc3d5acaf7e70d601314ca85aeff9a2e81c3bc36c75390baf64aa2b38"
+      }
+    }
+  ],
+  "collision_preservation": [
+    {
+      "asset": "MSP_mod_j15t_aam_outer_belly_r1",
+      "source": "j15t_SWP1_SM",
+      "source_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP1_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        172,
+        208,
+        217,
+        250,
+        103,
+        89,
+        13,
+        66,
+        136,
+        184,
+        203,
+        242,
+        221,
+        3,
+        73,
+        109
+      ]
+    },
+    {
+      "asset": "MSP_mod_j15t_aam_belly_r1",
+      "source": "j15t_SWP1_SM",
+      "source_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP1_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        172,
+        208,
+        217,
+        250,
+        103,
+        89,
+        13,
+        66,
+        136,
+        184,
+        203,
+        242,
+        221,
+        3,
+        73,
+        109
+      ]
+    },
+    {
+      "asset": "MSP_mod_j15t_lasm_inner_r1",
+      "source": "j15t_SWP2_SM",
+      "source_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP2_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        77,
+        67,
+        200,
+        44,
+        61,
+        213,
+        19,
+        72,
+        128,
+        1,
+        175,
+        94,
+        182,
+        17,
+        52,
+        246
+      ]
+    },
+    {
+      "asset": "MSP_mod_j15t_type2_laam_inner_r1",
+      "source": "j15t_SWP_LAAM_SM",
+      "source_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LAAM_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        160,
+        69,
+        123,
+        162,
+        118,
+        211,
+        191,
+        77,
+        182,
+        143,
+        44,
+        2,
+        169,
+        124,
+        137,
+        23
+      ]
+    }
+  ],
+  "source_manifest_sha256": "81b6c407a115a348e10c7bc49bd8170ee685b998c10719796f58646dcdf28141",
+  "author_source": {
+    "url": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3738",
+    "checked": "2026-11-04",
+    "author": "Urvopteryx",
+    "page_version": "2.0.",
+    "page_updated": "2026-09-19",
+    "local_version": "本机原包未带可读版本号，按PAK/资源摘要限定，不直接推定等同网页最新版",
+    "standard": [
+      "XLAA (PL-15)",
+      "LASM (YJ-91)",
+      "2EML (PJC-X02)"
+    ],
+    "type2": [
+      "HCAA (PL-15)",
+      "LAAM (PL-17?)",
+      "LASM (YJ-91)"
+    ],
+    "type2_skin_numbers": [
+      7,
+      8,
+      10
+    ],
+    "type2_skin_indices": [
+      6,
+      7,
+      9
+    ],
+    "other_features": "Q4MSL可连续发射四次；识别黄/未知目标更快；2EML两发、高伤害、长冷却；XLAA/HCAA制导增强",
+    "long_press": "作者正文未说明，未知",
+    "player_names_verified": "仅核作者名称，未逐项核对本Mod选装/HUD/F6显示",
+    "eml_policy": "用户指定与Su-35SX相同，固定展开静态展示，保留原生双发和性能参数"
+  },
+  "resources": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\source",
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_verified": false
+}

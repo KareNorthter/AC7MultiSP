@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "99e4b650b46f08111352f66bfbcc86abecd354c4156d90ef4433864e5e00771f",
+  "rows": [
+    {
+      "code": "f15n2",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    },
+    {
+      "code": "f15n2_s01",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    },
+    {
+      "code": "f15n2_s08",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    },
+    {
+      "code": "fck1",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    },
+    {
+      "code": "fck1_s01",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    }
+  ],
+  "disabled_profiles": [
+    "f08e",
+    "f08e_s01"
+  ],
+  "boundary": "原包参考姿态及局部机构原序列末键；实际分区炮舱、跨兵装及借位接触；未证明动态离架、补装或性能",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

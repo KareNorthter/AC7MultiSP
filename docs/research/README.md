@@ -1,8 +1,16 @@
 # 研究与待继续成果
 
+F-22仅选QAAM＋XSDB仍显示翼下箱形吊舱，已从main/43ab4db另建修复分支；外部刚性骨隔离、双缓冲归还及待验证范围见[挂载设计](../engineering/multi-sp-mount-design.md#f-22未选8aam的翼下吊舱修订源码候选)。8e7d441已成套纳入[2.27.1 beta2构建](../../evidence/2.27.1-beta2-exe-delivery.json)，未测试或安装；不以既有beta1现场代替新修复验证。
+
+Double Trigger 合作模式下已采集F/A-18F与普通Su-57现场，并依作者授权完成首次稳定弱身份、同实例视觉故障保留及姿态诊断源码候选；机制见[挂载设计](../engineering/multi-sp-mount-design.md#合作会话的首次弱身份修订源码候选)，现场及归因边界见[兼容排查](double-trigger-compatibility.md)。fe9ccb1已由集成任务成套构建为[2.27.1 beta1候选EXE](../../evidence/2.27.1-beta1-exe-delivery.json)，未安装或实机验证。
+
 本页登记未采用、已撤回、局部采用及尚待接收的成果。**“分支提交已合main”不代表该工作树的未提交文件或ignored原料已合入。** 这里的保留也不等于准许恢复运行、构建、安装或继续调查；后续按用户指定研究，从[工作流程](../project/workflow.md)和当前main接续。
 
 当前产品机制见[架构](../engineering/architecture.md)和[挂载设计](../engineering/multi-sp-mount-design.md)，可复用教训见[工程经验](../engineering/engineering-lessons.md)。历史原文见[归档索引](../archive/README.md)及`archive/20261023/pre-governance-main`标签。本机来源位置只提供恢复线索，实际续研前仍须核对文件与摘要。
+
+X-49的OSL发射后切换报收尾接口不匹配；已登记与既有独立OSL契约一致的实际类，源码候选待验证，现场见[兼容性续研](mod-aircraft-compatibility.md#x-49-osl切换失败2026-11-06)。
+
+Arkbird最后涂装先后出现兵装类不一致与锁定音失配两种保护，输入对照及未解边界见[兼容性续研](mod-aircraft-compatibility.md#arkbird最后涂装的sp换装冲突2026-11-04)；作者换装输入快照已纳入[beta3构建](../../evidence/2.27.1-beta3-exe-delivery.json)，未实机验证，锁定音仍待研究。
 
 Arsenal Bird主武器UAV与三SP切换源码候选、锁定音待查和只读现场见[兼容性续研](mod-aircraft-compatibility.md#arsenal-bird主武器uav与切换2026-10-30)；候选未编译或实机验证。
 EA-18G Type B与ADFX-00 AC2的兵装显示名称源码候选待验证，作者资料、资源依据与限制见[兼容性续研](mod-aircraft-compatibility.md#ea-18g与adfx-00兵装名称2026-10-30)。
@@ -34,6 +42,10 @@ Mod机体兼容性已按用户指定从main新开`codex/research-mod-aircraft-co
 [唯一研究正文](mod-protection.md)基于main 7431855及2.25.3 alpha1原交付静态盘点，给出同源文字/图片、离线签名、安装与按需核验、符号精简及可选混淆的边界、成本和继续条件。研究锚5593ae3；用户已选择A，源码候选位于codex/feat-author-signing，现行设计见[交付方案](../project/delivery.md#a阶段作者签名)。源码6ce2881由集成交付线程接入alpha5，现有作者公钥已登记；制作与验证见alpha5交付回执。B未实施，研究旧扫描保持原阶段含义，不分配正式版本。
 
 ## 挂载、弹舱与动画
+
+Mod第二批及现场反馈已接入生成表，当前保留93个稳定记录槽、85套生效布局，完整236资源/472成员输入已准备。Su-37U持久占位、MKM吊舱避让、F-15M后腹HVAA与8AGM扩容、F-CK-1C混挂去油箱、F-8E模型接入撤除及两套Su-25TM静态复核统一见[挂载设计](../engineering/multi-sp-mount-design.md#第二批mod机体源码候选2026-11-05未编译)；旧47套/195类筛选与200资源阶段原件保留。SFFS动态离架偏移尚待现场，已加入限量取位诊断。J-15T第二套LASM于2026-11-06采到beta6复现，当前三项混挂改借等位静态组件，原更新租约实现保留；现场边界与候选统一见[续修](../engineering/multi-sp-mount-design.md#j-15t第二套lasm静态承载续修2026-11-06未编译)。2026-11-06多机飞行反馈续修与Block III封存统一见[当前续修](../engineering/multi-sp-mount-design.md#2026-11-06飞行反馈续修未编译)。最新F/A-18C三套特殊皮肤挂架去重及第12号三挂保持两枚UGB的决定见[挂架去重](../engineering/multi-sp-mount-design.md#fa-18c特殊皮肤挂架去重2026-11-06未编译)。该挂架修订已纳入 [2.27.1 beta8](../../evidence/2.27.1-beta8-exe-delivery.json)，实际外观和离架表现待验收。
+
+Mod首批按用户取消下载量条件、扩大容易适配机体并指定Su-35SX的EML静态展示，当前完成九机63项源码方案、40份派生挂架与炮体末键蒙皮核对。唯一正文见[Mod首批方案](../engineering/multi-sp-mount-design.md#mod外挂机体首批源码候选2026-11-03)。J-15T另按皮肤追加两套各七组合，第一套双EML固定展开，十四组合及4份新资源见同一正文的[J-15T段](../engineering/multi-sp-mount-design.md#j-15t两套兵装2026-11-04未编译)。F-15 ACTIVE当时因MGP共站未进首批；下一批按作者新条件重新评估。当前r5已按作者反馈微调Su-27M/MKS，接入同源生成表、运行身份守卫、任务/预览和构建资格；现场反馈修订后的完整输入139资源/278成员已准备。九机本体完整解析，63项原生参考姿态无跨兵装接触；名称、皮肤、长按效果及动态运行仍待后续核对。本次根据beta3现场优先修订J-15T第二套准入守卫，并调整EML禁机腹、Su-27M四枚XLAA和LGPB轮转，详见同一挂载正文的现场反馈段。本轮遵照用户要求未编译、测试或安装。
 
 YF-23、Su-47及Su-57 TGM从main/5f6ac87接续。作者实测确认TGM效果很好；Su-47和YF-23因效果问题及外观不对称，按作者决定撤除多SP模型接入，保留草案与源码差异。完整依据见[挂载设计](../engineering/multi-sp-mount-design.md#yf-23su-47su-57-tgm静态续研)和[反馈存档](../../evidence/three-bay-user-feedback-20261029.json)。
 

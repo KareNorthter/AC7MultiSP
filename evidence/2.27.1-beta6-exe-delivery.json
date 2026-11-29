@@ -1,0 +1,66 @@
+{
+  "version": "2.27.1 beta6",
+  "channel": "candidate",
+  "date": "2026-11-06",
+  "source_commit": "0a1248b4081cfbcd3c0c1fa0944eb0d3d317c453",
+  "source_intake": "evidence/2.27.1-beta6-source-integration.json",
+  "research_source": "80133154119bcbf72699df5a4db524a68b2ec56b",
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta6\\AC7MultiSP_Installer_2.27.1_beta6.exe",
+  "sha256": "568551129ab89b3d2bd84686504411ec596a92da2bafceff4bc793f02cde40c0",
+  "size": 261932544,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261106-2.27.1-beta6-build\\delivery-receipt.json",
+  "build_receipt_sha256": "28db22b8594752e917c0a233dc31d839b6ddbfb7a858bf2956dd9646daa5a571",
+  "author_signing": {
+    "release_id": "8f461030d3034ce6b0f9c4585cf9a89e",
+    "release_verified": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "frozen_sources_match": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_player_documents_unchanged_and_packaged_exact": true,
+    "installer_preserved": true,
+    "candidate_version_verified": true,
+    "mount_assets": 217,
+    "mount_members": 434,
+    "mount_pak_independently_read_back": true,
+    "all_beta5_mount_resources_unchanged": true,
+    "debug_aircraft_protocol_v3_export_verified": true,
+    "protected_core_unchanged": true,
+    "copied_exe_matches": true
+  },
+  "combined_table": {
+    "records": 93,
+    "active_layouts": 91,
+    "combination_decisions": 637,
+    "native_fallback_decisions": 4,
+    "assets": 217,
+    "members": 434,
+    "sha256": "04c4dd1bb42af99cd98acf7186348e1eefc9ae36870c591b633b6f12c8d8c91d"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "changes": [
+    "任务内换机增加真实皮肤编号选择，允许同机不同皮肤重开任务。",
+    "复用快速任务皮肤引用、冲突及DLC许可检查；禁用不可用皮肤。",
+    "换机子协议3及新UI能力标记成套；暂停交接和重开后核对目标皮肤。",
+    "清理同机换肤的旧临时配装，从新玩家实例读取实际SP；原世界允许时回滚原机体、SP、皮肤及徽章并回读。"
+  ],
+  "manual_checklist_added": false,
+  "tests_run": false,
+  "installed": false,
+  "game_operated": false,
+  "pushed": false,
+  "uploaded": false,
+  "limits": "跨机/同机换肤、皮肤改变SP、原生暂停交接和失败恢复仍待作者游戏验收；此前Su-25TM2 SFFS投放偏移未因本轮合并确证修复。 本轮完整构建与包内核对不代替游戏验收。"
+}

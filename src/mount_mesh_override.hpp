@@ -43,6 +43,8 @@ struct MountMeshSetter {
 };
 MountMeshSetter mountMeshSetter;
 bool mountMeshChanging=false; // 原生重建渲染状态时的同步回调不能再次替换网格。
+void mountRefreshChangedSockets(const MountMeshOverride&);
+bool mountChangedSocketsPending(const MountMeshOverride&);
 
 void mountBindMeshSetter(Addr component) {
     if(mountMeshSetter.function.address) {
@@ -96,7 +98,7 @@ void mountApplyMesh(MountMeshOverride item,bool replacement) {
     const Addr current=read<Addr>(item.component.address+0x728);
     require(current==item.original.address || current==item.replacement.address,"弹体换位：组件已被其他逻辑接管");
     const Addr target=replacement?item.replacement.address:item.original.address;
-    if(current==target)return;
+    if(current==target) {if(item.changedSockets && mountChangedSocketsPending(item))mountRefreshChangedSockets(item);return;}
     // 稳定网格仍核对三份对象身份及接管权；仅真正替换时再次解码资源类型名。
     require(mountName(read<Addr>(item.original.address+0x10))=="StaticMesh" &&
         mountName(read<Addr>(item.replacement.address+0x10))=="StaticMesh","弹体换位：资源类型不符");
@@ -118,6 +120,7 @@ void mountApplyMesh(MountMeshOverride item,bool replacement) {
         read<Addr>(item.component.address+0x728)==target,"弹体换位：原生SetStaticMesh拒绝替换");
     if(item.preserveCollision)require(collisionBefore==mountPreservedCollisionSettings(item.component.address),
         "静态挂架：原生换网格期间碰撞配置变化，已停止接管");
+    if(item.changedSockets)mountRefreshChangedSockets(item);
 }
 // 切换候选或重建模型池时，先归还新布局不再接管的组件；失败保留旧上下文重试。
 void mountRestoreUnusedMeshes(const FixedMountState& prior,const FixedMountState& next) {

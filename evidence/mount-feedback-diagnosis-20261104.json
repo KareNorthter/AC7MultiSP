@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "status": "diagnosed_and_source_fix_prepared_not_runtime_verified",
+  "installed_version": "2.27.1 beta3",
+  "pid": 31060,
+  "source_head": "1273f2f0627c20cb1da0f76cefc250620d6279b4",
+  "priority": "J-15T第二套任务中不能启用多SP模型",
+  "observed_failure": {
+    "preview_utc": "2026-11-04T14:48:46.569Z",
+    "task_utc": "2026-11-04T14:48:48.214Z",
+    "message": "J-15T载体：LASM挂点不在已核参考姿态",
+    "asset_load_succeeded": true
+  },
+  "disk_hints": {
+    "ui_state_reported": "F-22A",
+    "command_actor_no_longer_alive": true,
+    "decision": "以实时UObject表及NimbusPlayerController.Pawn双向归属核对，未采用旧磁盘玩家提示"
+  },
+  "live_capture": {
+    "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-live\\j15t-flight-paused-r1.json",
+    "sha256": "9bf307fb0f78dc9f80ebf0c5b9da675120d4996ec9ca3cb6661ebc28018a0a47",
+    "log_manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-live\\initial\\manifest.json",
+    "log_manifest_sha256": "d49743b815bf04694690b0cc542d0cd205f49911771681d92b0f51f6699ebeb9",
+    "plane_class": "AcePlayerPawn_j15t_s06_C",
+    "player_identity_method": "实时对象表+玩家控制器Pawn反向核对",
+    "master_pose": [
+      -1,
+      0
+    ],
+    "skeletal_mesh": "j15t_SWP_LASM",
+    "skeleton": "j15t_SWP_LASM_Skeleton",
+    "published_buffer_stable": true,
+    "bones": 7,
+    "pool_counts": [
+      6,
+      4,
+      4
+    ],
+    "component_reference_comparison": [
+      {
+        "bone": "sp21",
+        "position_distance": 5.082722437956277e-07,
+        "angle_radians": 0.0,
+        "scale": [
+          0.9999999403953552,
+          1.0,
+          0.9999999403953552
+        ]
+      },
+      {
+        "bone": "sp22",
+        "position_distance": 5.08271131184186e-07,
+        "angle_radians": 0.0,
+        "scale": [
+          0.9999999403953552,
+          1.0,
+          0.9999999403953552
+        ]
+      },
+      {
+        "bone": "sp23",
+        "position_distance": 4.817318737114701e-07,
+        "angle_radians": 0.0,
+        "scale": [
+          0.9999999403953552,
+          1.0,
+          0.9999999403953552
+        ]
+      },
+      {
+        "bone": "sp24",
+        "position_distance": 4.817315908202128e-07,
+        "angle_radians": 0.0,
+        "scale": [
+          0.9999999403953552,
+          1.0,
+          0.9999999403953552
+        ]
+      }
+    ],
+    "world_position": [
+      220726.390625,
+      123513.734375,
+      13784.890625
+    ],
+    "process_access": "0x410（查询与读取）",
+    "process_write": false,
+    "game_functions_called": false
+  },
+  "j15t_findings": {
+    "confirmed": "原生7骨发布数据与四处离线挂点吻合，旧取位参考守卫确实在任务与预览拒绝该机体",
+    "mechanism_inference": "旧守卫通过GetSocketTransform取得组件空间结果；任务大世界坐标的单精度转换可能引入误差，未调用游戏函数采集当次API返回值，故不将具体数值误差归因为实测事实",
+    "fix": "直接读取已发布组件骨数组，保持原位置/角度/缩放容差，增加MasterPose、数组、读索引和发布帧稳定性核对及失配数值诊断",
+    "runtime_verified_after_fix": false
+  },
+  "su27m_lgpb": {
+    "source_contract": {
+      "logical_sockets": 3,
+      "native_loaded_window": 2,
+      "layout_positions": 2
+    },
+    "old_mapping_per_three_slot_cycle": [
+      "前",
+      "后",
+      "前"
+    ],
+    "finding": "固定ordinal%2在三槽环绕时偏向前位，且旧空位回推会跟随已重分配的槽而错位",
+    "fix": "按当前待发槽持久序号锚定两点映射；投放取位与显隐都在游标变化后维护；补装空位使用装填槽映射；初始化/补给重置相位，普通切SP保留",
+    "live_su27m_capture": false,
+    "boundary": "用户要求后续静态修复，未再要求换机或采集Su-27M投弹现场"
+  },
+  "borrowed_xlaa_body_review": {
+    "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-live\\borrowed-xlaa-body-review.json",
+    "sha256": "83366f2443419b284aa23e077d1d7d1df43b66f5aed88b38e6dc30dd483cfe03",
+    "rows": [
+      {
+        "socket": "SP33",
+        "body_triangle_contacts": 0,
+        "envelope": null
+      },
+      {
+        "socket": "SP34",
+        "body_triangle_contacts": 0,
+        "envelope": null
+      }
+    ]
+  },
+  "user_layout_changes": {
+    "su27m_xlaa": 4,
+    "su27m_triple": [
+      4,
+      2,
+      4
+    ],
+    "j15t_with_eml": "移除机腹导弹，XLAA+EML为4枚翼下XLAA，三挂为外翼XLAA2+内翼LASM2+固定双EML"
+  },
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_input_injected": false,
+  "other_threads_contacted": false,
+  "pak_provider_verified": false,
+  "pak_provider_boundary": "未做运行期加载优先级或单变量停用对照；资源提供者不作确定归因，修订依据为当前真实类、骨架及发布姿态。"
+}

@@ -1,0 +1,2850 @@
+{
+  "schema": 1,
+  "status": "source_and_resources_candidate_not_compiled",
+  "baseline_assets": [
+    "MSP_f02a_lasm_inner",
+    "MSP_f02a_hvaa_outer",
+    "MSP_f02a_rocket_outer",
+    "MSP_f02a_hvaa_inner",
+    "MSP_f02a_lasm_inner_neg",
+    "MSP_f02a_hvaa_inner_pos",
+    "MSP_f16c_missile_outer",
+    "MSP_f16c_sasm_outer",
+    "MSP_mr2k_aam_rear",
+    "MSP_mr2k_gpb_neg_aux",
+    "MSP_mr2k_lasm_pos",
+    "MSP_rflm_hcaa_belly",
+    "MSP_rflm_hcaa_outer",
+    "MSP_rflm_laam_belly",
+    "MSP_rflm_hcaa_belly_neg",
+    "MSP_rflm_laam_belly_pos",
+    "MSP_su35_lasm_belly",
+    "MSP_su37_4aam_inner",
+    "MSP_f04e_ugb_neg",
+    "MSP_f04e_lagm_pos",
+    "MSP_f14atg_laam_belly",
+    "MSP_f14atg_saam_neg",
+    "MSP_f14atg_hpaa_pos",
+    "MSP_j39e_missile_outer",
+    "MSP_j39e_aam_outer",
+    "MSP_j39e_sasm_outer_neg",
+    "MSP_j39e_6aam_outer_pos",
+    "MSP_su30_hpaa_tips",
+    "MSP_su30_4agm_outer",
+    "MSP_su30_4aam_inner_belly",
+    "MSP_su34_sffs_outer",
+    "MSP_su34_hcaa_inner",
+    "MSP_su34_4agm_belly",
+    "MSP_m29a_hpaa_outer_neg",
+    "MSP_m29a_lagm_outer_pos",
+    "MSP_m29a_4aam_inner",
+    "MSP_f16x_4agm_outer",
+    "MSP_m35d_6aam_outer_neg",
+    "MSP_m35d_4agm_middle_pos",
+    "MSP_su37_hpaa_tips",
+    "MSP_su30_4agm_wings",
+    "MSP_su34_4agm_inner_belly",
+    "MSP_su34_hcaa_outer",
+    "MSP_m29a_hpaa_outer",
+    "MSP_m29a_lagm_inner",
+    "MSP_m29a_lagm_outer",
+    "MSP_su30_4agm_belly",
+    "MSP_su30_4aam_wings",
+    "MSP_m29a_4aam_outer",
+    "MSP_m29a_4aam_outer_pos",
+    "MSP_m35d_6aam_outer_pair",
+    "MSP_m35d_4agm_middle_pair",
+    "MSP_m35d_4agm_inner_pair",
+    "MSP_fa27_mstm_neg",
+    "MSP_f14a_laam_belly",
+    "MSP_f14a_laam_wings",
+    "MSP_f14a_laam_front",
+    "MSP_f14a_sffs_belly",
+    "MSP_f14a_sffs_rear",
+    "MSP_f18e_hcaa_tips",
+    "MSP_f18e_agm_inner",
+    "MSP_f18e_lagm_outer",
+    "MSP_f18etg_hcaa_tips",
+    "MSP_f18etg_hvaa_neg",
+    "MSP_f18etg_gpb_pos_sensor",
+    "MSP_f14d_laam_wing_rear",
+    "MSP_f14d_laam_belly",
+    "MSP_f14d_laam_rear",
+    "MSP_f14d_gpb_front",
+    "MSP_f18f_lasm_inner",
+    "MSP_su33_hvaa_outer",
+    "MSP_f18x_lacm_outer",
+    "MSP_f18x_agm_inner_tips_sensor",
+    "MSP_m31b_saam_rear_lower_r3",
+    "MSP_f18e_agm_outer_r1",
+    "MSP_f18e_lagm_inner_r1",
+    "MSP_f18etg_gpb_inner_whole_r2",
+    "MSP_a10a_ugb_inner_r1",
+    "MSP_a10a_rkt_outer_mid_r1",
+    "MSP_a10a_rkt_outer_r1",
+    "MSP_a10a_agm_mid_r1",
+    "MSP_f02x_lasm_inner_r1",
+    "MSP_f02x_aam_outer_inner_r1",
+    "MSP_f02x_ecm_center_r1",
+    "MSP_f104_saam_left_r1",
+    "MSP_f104_grkt_right_r1",
+    "MSP_f104_grkt_left_r1",
+    "MSP_f104_hpaa_right_r1",
+    "MSP_m21b_rkt_left_r1",
+    "MSP_m21b_saam_right_r1",
+    "MSP_m21b_mgp_left_r1",
+    "MSP_m21b_rkt_right_r1",
+    "MSP_mod_f14b_laam_wing_rear_r1",
+    "MSP_mod_f14b_laam_belly_r1",
+    "MSP_mod_f14b_laam_rear_r1",
+    "MSP_mod_f14b_gpb_front_r1",
+    "MSP_mod_f14b_gpb_belly_r1",
+    "MSP_mod_rflc_qaam_outer_belly_r1",
+    "MSP_mod_su27m_xlaa_wing_rear_r1",
+    "MSP_mod_su27m_lgpb_front_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_rear_r1",
+    "MSP_mod_su27mks_saam_outer_r1",
+    "MSP_mod_su27mks_odmm_inner_mid_center_r1",
+    "MSP_mod_su27mks_saam_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_mid_center_r1",
+    "MSP_mod_su27mks_xlmm_inner_r1",
+    "MSP_mod_f15cx_aam_outer_r1",
+    "MSP_mod_f15d_ugb_belly_r1",
+    "MSP_mod_su27ub_ugb_inner_r1",
+    "MSP_mod_su27ub_qaam_outer_r1",
+    "MSP_mod_su27ub_saam_inner_r1",
+    "MSP_mod_su27ub_saam_outer_r1",
+    "MSP_mod_su27ub_qaam_outer_left_r1",
+    "MSP_mod_su27ub_saam_outer_right_r1",
+    "MSP_mod_su35sx_aam_outer_r1",
+    "MSP_mod_su35sx_aam_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_center_r1",
+    "MSP_mod_su35sx_lasm_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_r1",
+    "MSP_mod_su27m_xlaa_wing_r4",
+    "MSP_mod_su27m_hcaa_rear_r4",
+    "MSP_mod_su27m_hcaa_no_front_r4",
+    "MSP_mod_su27mks_saam_inner_mid_center_r4",
+    "MSP_mod_su27mks_odmm_outer_r4",
+    "MSP_mod_su27mks_saam_mid_center_r4",
+    "MSP_mod_su27mks_saam_center_r5",
+    "MSP_mod_su27mks_odmm_outer_mid_r5",
+    "MSP_mod_su27mks_saam_inner_center_r5",
+    "MSP_mod_su27mks_xlmm_inner_mid_r5",
+    "MSP_mod_su27mks_odmm_outer_center_r5",
+    "MSP_mod_j15t_aam_outer_belly_r1",
+    "MSP_mod_j15t_aam_belly_r1",
+    "MSP_mod_j15t_lasm_inner_r1",
+    "MSP_mod_j15t_type2_laam_inner_r1",
+    "MSP_mod_su27m_hcaa_mid_rear_feedback_r1",
+    "MSP_mod_j15t_aam_wings_feedback_r1",
+    "MSP_mod_j15t_aam_outer_feedback_r1",
+    "MSP_mod_su34k_p0_08c4e631_n2",
+    "MSP_mod_su34k_p1_50091cba_n2",
+    "MSP_mod_su34k_p2_4330c2bb_n2",
+    "MSP_mod_su34k_p1_cd320c87_n2",
+    "MSP_mod_su34k_p0_210409e6_n2",
+    "MSP_mod_su34k_p1_96f746cd_n2",
+    "MSP_mod_su30mkm_p0_3a78bf04_n2",
+    "MSP_mod_su30mkm_p0_73fa2622_n2",
+    "MSP_mod_su33ubm_p0_35d3bd86_n2",
+    "MSP_mod_su33ubm_p1_379d621b_n2",
+    "MSP_mod_su33ubm_p1_d38072de_n2",
+    "MSP_mod_su33ubm_p1_139f1458_n2",
+    "MSP_mod_f15n2_p1_86a72e72_n2",
+    "MSP_mod_f15n2_s08_p1_8c2d2a37_n2",
+    "MSP_mod_f18c_p2_7249c941_n2",
+    "MSP_mod_f18c_s07_p1_c1418586_n2",
+    "MSP_mod_f18c_s08_p2_720eccac_n2",
+    "MSP_mod_a4nk_p0_7ca2f0fe_n2",
+    "MSP_mod_active_p0_0d32cc17_n2",
+    "MSP_mod_active_p2_59054a28_n2",
+    "MSP_mod_su37u_p0_8b0a0679_n2",
+    "MSP_mod_su37u_p1_b2ecab42_n2",
+    "MSP_mod_su37u_p2_83c7f528_n2",
+    "MSP_mod_su37u_p1_5e553aff_n2",
+    "MSP_mod_su37u_p2_3341dd70_n2",
+    "MSP_mod_su25b_p0_21e770a5_n2",
+    "MSP_mod_su25b_p1_05a6ba84_n2",
+    "MSP_mod_su25b_p1_7723b970_n2",
+    "MSP_mod_m31m_p1_34ba59b7_n2",
+    "MSP_mod_m31m_p2_a15435db_n2",
+    "MSP_mod_m31m_p2_14649bca_n2",
+    "MSP_mod_m31m_s08_p1_309b539f_n2",
+    "MSP_mod_m31m_s08_p2_46cfe0bc_n2",
+    "MSP_mod_m31m_s08_p2_621ab919_n2",
+    "MSP_mod_f18b3_s10_p1_266ef228_n2",
+    "MSP_mod_y141_p0_3f6e8d3d_n2",
+    "MSP_mod_y141_p1_4ce49e65_n2",
+    "MSP_mod_y141_p2_1d5d7fd2_n2",
+    "MSP_mod_y141_p1_ccf24472_n2",
+    "MSP_mod_f05e_p0_54aa7818_n2",
+    "MSP_mod_f05e_p1_74f4534d_n2",
+    "MSP_mod_f05e_p2_64367935_n2",
+    "MSP_mod_f05e_p1_b3c2ae99_n2",
+    "MSP_mod_f05e_p1_7a3d395b_n2",
+    "MSP_mod_f05e_p2_49d89079_n2",
+    "MSP_mod_f05e_s02_p1_54e7e8a6_n2",
+    "MSP_mod_f05e_s02_p2_9e495b45_n2",
+    "MSP_mod_f05e_s02_p1_ebe14013_n2",
+    "MSP_mod_f05e_s02_p1_b2d1e503_n2",
+    "MSP_mod_f05e_s02_p2_75669686_n2",
+    "MSP_mod_f20a_p1_eb952acf_n2",
+    "MSP_mod_f20a_p2_4f8803b0_n2",
+    "MSP_mod_f20a_p1_1f2256e8_n2",
+    "MSP_mod_f20a_p1_9477f099_n2",
+    "MSP_mod_f20a_p2_c7ed91dc_n2",
+    "MSP_mod_f20a_s01_p1_cb7bf903_n2",
+    "MSP_mod_f20a_s01_p2_3856e9a8_n2",
+    "MSP_mod_f20a_s01_p1_5c1193e2_n2",
+    "MSP_mod_f20a_s01_p1_ebaefd63_n2",
+    "MSP_mod_f20a_s01_p2_cf6b486f_n2",
+    "MSP_mod_active_lagm_inboard_pair_n3",
+    "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+    "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+    "MSP_mod_fck1_no_tank_p0_feedback1",
+    "MSP_mod_fck1_no_tank_p1_feedback1",
+    "MSP_mod_fck1_no_tank_p2_feedback1",
+    "MSP_mod_f15n2_agm_front_feedback1",
+    "MSP_mod_f15n2_s08_hvaa_no_wing_feedback1",
+    "MSP_mod_f15n2_s08_hcaa_wing_no_belly_feedback1",
+    "MSP_mod_f15n2_s08_agm_wing_front_feedback1",
+    "MSP_mod_f15n2_s08_agm_body_feedback1",
+    "MSP_mod_f15n2_s08_agm_front_feedback1",
+    "MSP_mod_su25a_rkt_inner_review1",
+    "MSP_mod_su25a_rkt_mid_review1",
+    "MSP_mod_su25b_mgp_inner_four_review1",
+    "MSP_mod_su25b_mgp_outer_four_review1",
+    "MSP_mod_su25b_rkt_outer_four_review1",
+    "MSP_mod_su25a_ugb_inner_pair_review1",
+    "MSP_mod_fck1_laam_no_fixed_qaam_flight2",
+    "MSP_mod_fck1_lacm_no_fixed_qaam_flight2",
+    "MSP_mod_su25b_mgp_outer_six_flight2",
+    "MSP_mod_su25b_rkt_outer_six_flight2",
+    "MSP_mod_su25b_rkt_mid_four_flight2",
+    "MSP_mod_f18c_s07_agm_inner_pair_flight2",
+    "MSP_mod_f18c_s08_saam_outer_pair_flight2",
+    "MSP_mod_f05e_qaam_outer_pair_flight2",
+    "MSP_mod_f05e_agm_inner_pair_flight2",
+    "MSP_mod_f05e_aam_inner_left_flight2",
+    "MSP_mod_f05e_agm_inner_right_flight2",
+    "MSP_mod_f05e_s02_agm_inner_pair_flight2",
+    "MSP_mod_f05e_s02_aam_inner_left_flight2",
+    "MSP_mod_f05e_s02_agm_inner_right_flight2",
+    "MSP_mod_active_mgp_left_native_flight2",
+    "MSP_mod_active_lagm_right_native_flight2"
+  ],
+  "baseline_sha256": "34121d229cc5fe28624c2170d08c0fe33347bd8f7bbd8b04afa619930b4e32cc",
+  "planes": [
+    {
+      "code": "f18c_s07",
+      "source_code": "f18c_s07",
+      "native_code": "f18c",
+      "asset_code": "f18c",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_f18c_s07_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_f18c_s07"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_8aam_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_8aam_a0",
+          "rack": "f18c_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP1_SM",
+          "mesh": "w_4aam_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_4aam_a0/w_4aam_a0_SM",
+          "window": 8,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp13",
+            "sp15",
+            "sp17",
+            "sp18",
+            "sp14",
+            "sp12",
+            "sp16"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": -35.49510192871094,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP13",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": -30.22760009765625,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP15",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": -25.283781051635742,
+                  "Z": -5.201714992523193
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP17",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": -19.374210357666016,
+                  "Z": -5.22963809967041
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP18",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": 19.37420082092285,
+                  "Z": -5.22963809967041
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP14",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": 30.22760009765625,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": 35.49510192871094,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP16",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": 25.28380012512207,
+                  "Z": -5.201714992523193
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_4agm_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_4agm_a0",
+          "rack": "f18c_SWP4AGM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWP4AGM_SM",
+          "mesh": "w_4agm_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_4agm_a0/w_4agm_a0_SM",
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp231",
+            "sp232",
+            "sp233",
+            "sp234"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP231",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 17.375,
+                  "Y": -32.21495819091797,
+                  "Z": -8.462227821350098
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": -2.9968011379241943,
+                  "Roll": -0.052415959537029266
+                }
+              }
+            },
+            {
+              "SocketName": "SP232",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 17.375,
+                  "Y": 32.17890167236328,
+                  "Z": -8.424416542053223
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": 2.9968008995056152,
+                  "Roll": -0.05241190269589424
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 1.0
+                }
+              }
+            },
+            {
+              "SocketName": "SP233",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 19.19107437133789,
+                  "Y": -22.912700653076172,
+                  "Z": -8.270487785339355
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": -2.9968011379241943,
+                  "Roll": -0.052415959537029266
+                }
+              }
+            },
+            {
+              "SocketName": "SP234",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 19.19107437133789,
+                  "Y": 22.873201370239258,
+                  "Z": -8.229153633117676
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": 2.9968011379241943,
+                  "Roll": -0.0524119958281517
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 1.0
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_lasm_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_a0",
+          "rack": "f18c_SWPLASM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPLASM_SM",
+          "mesh": "w_lasm_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_a0/w_lasm_a0_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp211",
+            "sp212"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP211",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": -32.18754196166992,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": -3.3678791522979736,
+                  "Roll": 0.025663848966360092
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            },
+            {
+              "SocketName": "SP212",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": 32.1875,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": 3.3678810596466064,
+                  "Roll": 0.025666657835245132
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            }
+          ],
+          "window_known": true
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            233,
+            154,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              3,
+              4
+            ],
+            [],
+            [
+              1,
+              0
+            ]
+          ],
+          "racks": 5,
+          "variants": [
+            233,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "racks": 6,
+          "variants": [
+            -1,
+            234,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            []
+          ],
+          "racks": 7,
+          "variants": [
+            233,
+            154,
+            235
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 2,
+              "pool": 0,
+              "socket": 2
+            },
+            {
+              "kind": 2,
+              "pool": 0,
+              "socket": 7
+            }
+          ],
+          "full_borrowed_kinds": 4
+        }
+      ],
+      "mod_external": true,
+      "next_batch": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 17991
+      }
+    },
+    {
+      "code": "f18c_s08",
+      "source_code": "f18c_s08",
+      "native_code": "f18c",
+      "asset_code": "f18c",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_f18c_s08_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_f18c_s08"
+        },
+        {
+          "name": "AcePlayerPawn_f18c_s09_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_f18c_s09"
+        },
+        {
+          "name": "AcePlayerPawn_f18c_s10_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_f18c_s10"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_lasm_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_a0",
+          "rack": "f18c_SWPLASM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPLASM_SM",
+          "mesh": "w_lasm_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_a0/w_lasm_a0_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp211",
+            "sp212"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP211",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": -32.18754196166992,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": -3.3678791522979736,
+                  "Roll": 0.025663848966360092
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            },
+            {
+              "SocketName": "SP212",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": 32.1875,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": 3.3678810596466064,
+                  "Roll": 0.025666657835245132
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_saam_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_saam_a0",
+          "rack": "f18c_SWP2_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP2_SM",
+          "mesh": "w_saam_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_saam_a0/w_saam_a0_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp21",
+            "sp23",
+            "sp26",
+            "sp25",
+            "sp24",
+            "sp22"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP21",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 17.12013816833496,
+                  "Y": -37.44589614868164,
+                  "Z": -5.726797580718994
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP23",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 19.75899314880371,
+                  "Y": -22.27574920654297,
+                  "Z": -6.774811267852783
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP26",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 7.516112327575684,
+                  "Y": 11.87760066986084,
+                  "Z": -8.780074119567871
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -2.879610265177162e-15,
+                  "Roll": -44.999996185302734
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 0.9999999403953552
+                }
+              }
+            },
+            {
+              "SocketName": "SP25",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 7.516112327575684,
+                  "Y": -11.877593994140625,
+                  "Z": -8.780074119567871
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -2.879610265177162e-15,
+                  "Roll": 44.999996185302734
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 0.9999999403953552
+                }
+              }
+            },
+            {
+              "SocketName": "SP24",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 19.75899314880371,
+                  "Y": 22.275699615478516,
+                  "Z": -6.774811267852783
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP22",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 17.12013816833496,
+                  "Y": 37.445899963378906,
+                  "Z": -5.726783752441406
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_sod_a1_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_sod_a1",
+          "rack": "f18c_SWPSOD_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPSOD_SM",
+          "mesh": "w_sod_a0_closed_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_sod_a0/w_sod_a0_closed_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp321",
+            "sp322",
+            "sp323",
+            "sp324"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP321",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.678712844848633,
+                  "Y": -32.178924560546875,
+                  "Z": -8.515273094177246
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": -2.9968011379241943,
+                  "Roll": -0.052415959537029266
+                }
+              }
+            },
+            {
+              "SocketName": "SP322",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.678712844848633,
+                  "Y": 32.17890167236328,
+                  "Z": -8.515273094177246
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": 2.9968008995056152,
+                  "Roll": -0.05241190269589424
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 1.0
+                }
+              }
+            },
+            {
+              "SocketName": "SP323",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.42795181274414,
+                  "Y": -22.8731746673584,
+                  "Z": -8.267062187194824
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": -2.9968011379241943,
+                  "Roll": -0.052415959537029266
+                }
+              }
+            },
+            {
+              "SocketName": "SP324",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.42795181274414,
+                  "Y": 22.873201370239258,
+                  "Z": -8.267062187194824
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.0013694763183594,
+                  "Yaw": 2.9968011379241943,
+                  "Roll": -0.0524119958281517
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 0.9999999403953552,
+                  "Z": 1.0
+                }
+              }
+            }
+          ],
+          "window_known": true
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            -1,
+            223,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              1,
+              0
+            ],
+            [],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 5,
+          "variants": [
+            -1,
+            -1,
+            155
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 6,
+          "variants": [
+            -1,
+            223,
+            155
+          ]
+        },
+        {
+          "selected": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 7,
+          "variants": [
+            -1,
+            223,
+            155
+          ]
+        }
+      ],
+      "mod_external": true,
+      "next_batch": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 17991
+      }
+    },
+    {
+      "code": "f18c_s11",
+      "source_code": "f18c_s11",
+      "native_code": "f18c",
+      "asset_code": "f18c",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_f18c_s11_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_f18c_s11"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_4aam_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0",
+          "rack": "f18c_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP1_SM",
+          "mesh": "w_4aam_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_4aam_a0/w_4aam_a0_SM",
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp13",
+            "sp15",
+            "sp17",
+            "sp18",
+            "sp14",
+            "sp12",
+            "sp16"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": -35.49510192871094,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP13",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": -30.22760009765625,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP15",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": -25.283781051635742,
+                  "Z": -5.201714992523193
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP17",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": -19.374210357666016,
+                  "Z": -5.22963809967041
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP18",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": 19.37420082092285,
+                  "Z": -5.22963809967041
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP14",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": 30.22760009765625,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 18.783761978149414,
+                  "Y": 35.49510192871094,
+                  "Z": -3.999223470687866
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            },
+            {
+              "SocketName": "SP16",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 21.139734268188477,
+                  "Y": 25.28380012512207,
+                  "Z": -5.201714992523193
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": "+0",
+                  "Yaw": -1.2722219721390989e-14,
+                  "Roll": 77.9999771118164
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_lasm_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_a0",
+          "rack": "f18c_SWPLASM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPLASM_SM",
+          "mesh": "w_lasm_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_a0/w_lasm_a0_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp211",
+            "sp212"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP211",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": -32.18754196166992,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": -3.3678791522979736,
+                  "Roll": 0.025663848966360092
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            },
+            {
+              "SocketName": "SP212",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 16.437559127807617,
+                  "Y": 32.1875,
+                  "Z": -7.660362720489502
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.999915599822998,
+                  "Yaw": 3.3678810596466064,
+                  "Roll": 0.025666657835245132
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_ugbm_a0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_ugbm_a0",
+          "rack": "f18c_SWPUGBM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPUGBM_SM",
+          "mesh": "w_ugbm_a0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_ugbm_a0/w_ugbm_a0_SM",
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp311",
+            "sp312",
+            "sp313",
+            "sp314"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP311",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 15.269095420837402,
+                  "Y": -35.12918472290039,
+                  "Z": -9.302217483520508
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.1301116943359375,
+                  "Yaw": -2.9283857345581055,
+                  "Roll": 5.204776287078857
+                }
+              }
+            },
+            {
+              "SocketName": "SP312",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 15.269095420837402,
+                  "Y": 35.12919998168945,
+                  "Z": -9.302217483520508
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.1301116943359375,
+                  "Yaw": 2.9283909797668457,
+                  "Roll": -5.2047882080078125
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 0.9999999403953552
+                }
+              }
+            },
+            {
+              "SocketName": "SP313",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 15.574959754943848,
+                  "Y": -29.180850982666016,
+                  "Z": -9.273368835449219
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.1301116943359375,
+                  "Yaw": -2.9283857345581055,
+                  "Roll": -5.21459436416626
+                }
+              }
+            },
+            {
+              "SocketName": "SP314",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 15.574959754943848,
+                  "Y": 29.18090057373047,
+                  "Z": -9.273368835449219
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -3.1301116943359375,
+                  "Yaw": 2.9283905029296875,
+                  "Roll": 5.214582443237305
+                }
+              }
+            }
+          ],
+          "window_known": true
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            233,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              3,
+              4
+            ],
+            [],
+            [
+              2,
+              3,
+              0,
+              1
+            ]
+          ],
+          "racks": 5,
+          "variants": [
+            233,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 7,
+          "variants": [
+            233,
+            235,
+            -1
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 1,
+              "pool": 0,
+              "socket": 3
+            },
+            {
+              "kind": 1,
+              "pool": 0,
+              "socket": 4
+            }
+          ],
+          "full_borrowed_kinds": 2
+        },
+        {
+          "selected": [
+            [
+              2,
+              7
+            ],
+            [],
+            [
+              0,
+              1
+            ]
+          ],
+          "racks": 7,
+          "variants": [
+            233,
+            235,
+            -1
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 1,
+              "pool": 0,
+              "socket": 3
+            },
+            {
+              "kind": 1,
+              "pool": 0,
+              "socket": 4
+            }
+          ],
+          "full_borrowed_kinds": 2
+        }
+      ],
+      "mod_external": true,
+      "next_batch": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 17991
+      }
+    }
+  ],
+  "appended_assets": [
+    "MSP_mod_f18c_s07_aam_inner_complete_rack3",
+    "MSP_mod_f18c_s07_agm_inner_no_pod_rack3",
+    "MSP_mod_f18c_s07_lasm_pod_only_rack3"
+  ],
+  "resource_reports": [
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "f18c_SWP1_SM",
+      "json_sha256": "ef65c4b43e1924b1a741298ae68c775f5df1a5043ecafed503360d98f68723bc",
+      "extras_sha256": "98c19c4542adc0d43a069a739c0b0406be98a3302dfac8053ed13dadf84cfb58",
+      "structure": {
+        "socket_count": 8,
+        "original_lod_bounds_overflow": [
+          9.5367431640625e-07
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 17938,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 6828,
+                "min": 0,
+                "max": 17937,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -1.7607873678207397,
+                31.045316696166992
+              ],
+              [
+                -34.79569625854492,
+                34.79569625854492
+              ],
+              [
+                -5.856842517852783,
+                0.6182143688201904
+              ]
+            ],
+            "buffers": {
+              "main": 6828,
+              "reversed": 6828,
+              "depth": 6828,
+              "reversed_depth": 6828,
+              "adjacency": 6828
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_f18c_s07_aam_inner_complete_rack3",
+        "aircraft": "f18c_s07",
+        "source_asset": "f18c_SWP1_SM",
+        "source_extras_sha256": "98c19c4542adc0d43a069a739c0b0406be98a3302dfac8053ed13dadf84cfb58",
+        "keep_boxes": [
+          [
+            -10000,
+            -27.729016304016113,
+            -10000,
+            10000,
+            27.729016304016113,
+            10000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_f18c_s07_aam_inner_complete_rack3",
+      "candidate_extras_sha256": "0ef9db72d58b406976addf0d6fafab770cbc3a88ac93bb78778145418e071f35",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 3252,
+              "degenerated": 3576
+            },
+            "reversed": {
+              "kept": 3252,
+              "degenerated": 3576
+            },
+            "depth": {
+              "kept": 3252,
+              "degenerated": 3576
+            },
+            "reversed_depth": {
+              "kept": 3252,
+              "degenerated": 3576
+            },
+            "adjacency": {
+              "kept": 3252,
+              "degenerated": 3576
+            }
+          }
+        }
+      ],
+      "changed_bytes": 82593,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "726c61759316987e63fab227dfd1b9d2ed1576aa4dd3c103669b31fb9ac79376",
+        ".uexp": "ee70d37e6a6b7eea70bc3a3425f9622facc91141a213354dda80fd09c91d7675"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "b257731a949f636ced2f65ec02aebdd7f3d800c460f9efcd2dd1cb906b9c1679",
+        ".uexp": "295298b97bafdb428129e10bd516aa7f7e85a1630e1ddd1fd5e5a865085dd06e"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "f18c_SWP4AGM_SM",
+      "json_sha256": "2e4d10f796856ba400e08d707cb98c36ae536ef251de447805031f1ef5596410",
+      "extras_sha256": "0a3ff2b154500817f57e60eb5a06c7f4d597e566cefceca18a4ca462c3b96fda",
+      "structure": {
+        "socket_count": 4,
+        "original_lod_bounds_overflow": [
+          2.682209014892578e-07
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 20547,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 4530,
+                "min": 0,
+                "max": 12604,
+                "collision": 1,
+                "shadow": 1
+              },
+              {
+                "material": 1,
+                "first": 13590,
+                "triangles": 3352,
+                "min": 12605,
+                "max": 20546,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -1.983368158340454,
+                27.751157760620117
+              ],
+              [
+                -33.90055465698242,
+                33.90055465698242
+              ],
+              [
+                -10.795623779296875,
+                0.24112346768379211
+              ]
+            ],
+            "buffers": {
+              "main": 7882,
+              "reversed": 7882,
+              "depth": 7882,
+              "reversed_depth": 7882,
+              "adjacency": 7882
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_f18c_s07_agm_inner_no_pod_rack3",
+        "aircraft": "f18c_s07",
+        "source_asset": "f18c_SWP4AGM_SM",
+        "source_extras_sha256": "0a3ff2b154500817f57e60eb5a06c7f4d597e566cefceca18a4ca462c3b96fda",
+        "keep_boxes": [
+          [
+            -10000,
+            -27.455236434936523,
+            -10000,
+            10000,
+            -17.774012088775635,
+            10000
+          ],
+          [
+            -10000,
+            5.7973551750183105,
+            -10000,
+            10000,
+            27.455238342285156,
+            10000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_f18c_s07_agm_inner_no_pod_rack3",
+      "candidate_extras_sha256": "8562f4c49ca3717d0e5cbdbd378d6aeb3419c437b257c9621d9a51fa2c017ac9",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 3148,
+              "degenerated": 4734
+            },
+            "reversed": {
+              "kept": 3148,
+              "degenerated": 4734
+            },
+            "depth": {
+              "kept": 3148,
+              "degenerated": 4734
+            },
+            "reversed_depth": {
+              "kept": 3148,
+              "degenerated": 4734
+            },
+            "adjacency": {
+              "kept": 3148,
+              "degenerated": 4734
+            }
+          }
+        }
+      ],
+      "changed_bytes": 106524,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "77eb55759c8c7f86b887236f1f933d6826e0eb1cf9a3c4f31477c4bb6fc17749",
+        ".uexp": "878f50aff2facd8921f5ebe239273f163471131c4f5f2813ed60136c1436aa8f"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "a8dea1a010d76d06d0bc2b0ac4a3855ee9e4a40bd8ee3369de4d6edd564caaf5",
+        ".uexp": "60f2cc40e4e04ee4e010757b775bdf829b9bcd07a80f2b12f9d220c55c62285e"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "f18c_SWPLASM_SM",
+      "json_sha256": "0030231ac3c10623a1bfe376df1753b77ee65f93f0320a50ac409208cc4ac56e",
+      "extras_sha256": "37c40c2ba0025535490ff2d49bbe9b42b103319dfb0eb81474a3f75a72425f16",
+      "structure": {
+        "socket_count": 2,
+        "original_lod_bounds_overflow": [
+          9.5367431640625e-07
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 8373,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 3058,
+                "min": 0,
+                "max": 8372,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -2.01977801322937,
+                26.622976303100586
+              ],
+              [
+                -33.39735412597656,
+                33.39735412597656
+              ],
+              [
+                -10.795623779296875,
+                -0.04846396669745445
+              ]
+            ],
+            "buffers": {
+              "main": 3058,
+              "reversed": 3058,
+              "depth": 3058,
+              "reversed_depth": 3058,
+              "adjacency": 3058
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_f18c_s07_lasm_pod_only_rack3",
+        "aircraft": "f18c_s07",
+        "source_asset": "f18c_SWPLASM_SM",
+        "source_extras_sha256": "37c40c2ba0025535490ff2d49bbe9b42b103319dfb0eb81474a3f75a72425f16",
+        "keep_boxes": [
+          [
+            -10000,
+            -22.506545543670654,
+            -10000,
+            10000,
+            10.52988862991333,
+            10000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_f18c_s07_lasm_pod_only_rack3",
+      "candidate_extras_sha256": "a55af64df9518c4fa71ebc163fc1e5c2b9c63e1d9c3b14b80b5f1b9c06c0514a",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 1586,
+              "degenerated": 1472
+            },
+            "reversed": {
+              "kept": 1586,
+              "degenerated": 1472
+            },
+            "depth": {
+              "kept": 1586,
+              "degenerated": 1472
+            },
+            "reversed_depth": {
+              "kept": 1586,
+              "degenerated": 1472
+            },
+            "adjacency": {
+              "kept": 1586,
+              "degenerated": 1472
+            }
+          }
+        }
+      ],
+      "changed_bytes": 32954,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "35b8932d5f7a434f30cc37a606f0796b18455b3ebb45dbae74c5d0fc095e8c6c",
+        ".uexp": "6b7d30f3df2aebced2c27a6bc24cd741944139bafa6f473dfcc2d60faf38e291"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "e7e26860a449ca514af0e62f5475cb007c4ad0034aa8a486f2e993c647c59853",
+        ".uexp": "9cfab9426e86b37ecff0ac9109f54980979c0c13be9ea66cc5841a582bacca3c"
+      }
+    }
+  ],
+  "resource_audits": [
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "socket_names": [
+        "SP11",
+        "SP13",
+        "SP15",
+        "SP17",
+        "SP18",
+        "SP14",
+        "SP12",
+        "SP16"
+      ],
+      "export_count": 11,
+      "import_count": 11,
+      "object_properties_checked": 9,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 17938,
+      "all_lod_main_triangles": 6828,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "a3c1bab231acfa5017e7076c9b5b50e9c66a6e4f1b184c217e309f7c4ce487bb",
+      "asset": "MSP_mod_f18c_s07_aam_inner_complete_rack3",
+      "encoded_hashes": {
+        ".uasset": "b257731a949f636ced2f65ec02aebdd7f3d800c460f9efcd2dd1cb906b9c1679",
+        ".uexp": "295298b97bafdb428129e10bd516aa7f7e85a1630e1ddd1fd5e5a865085dd06e"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "socket_names": [
+        "SP231",
+        "SP232",
+        "SP233",
+        "SP234"
+      ],
+      "export_count": 7,
+      "import_count": 13,
+      "object_properties_checked": 6,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 20547,
+      "all_lod_main_triangles": 7882,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "871b5217221085bac41d3f6695fcf96c6b96ee25bb36da33fb63f48247a5d1bb",
+      "asset": "MSP_mod_f18c_s07_agm_inner_no_pod_rack3",
+      "encoded_hashes": {
+        ".uasset": "a8dea1a010d76d06d0bc2b0ac4a3855ee9e4a40bd8ee3369de4d6edd564caaf5",
+        ".uexp": "60f2cc40e4e04ee4e010757b775bdf829b9bcd07a80f2b12f9d220c55c62285e"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5
+      ],
+      "property_socket_references": [
+        4,
+        5
+      ],
+      "socket_names": [
+        "SP211",
+        "SP212"
+      ],
+      "export_count": 5,
+      "import_count": 11,
+      "object_properties_checked": 3,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 8373,
+      "all_lod_main_triangles": 3058,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "807d454c8fe4162d097b5c1e02bdb3136c2e0796db98dd343b64790ca95c586c",
+      "asset": "MSP_mod_f18c_s07_lasm_pod_only_rack3",
+      "encoded_hashes": {
+        ".uasset": "e7e26860a449ca514af0e62f5475cb007c4ad0034aa8a486f2e993c647c59853",
+        ".uexp": "9cfab9426e86b37ecff0ac9109f54980979c0c13be9ea66cc5841a582bacca3c"
+      }
+    }
+  ],
+  "collision_preservation": [
+    {
+      "asset": "MSP_mod_f18c_s07_aam_inner_complete_rack3",
+      "source": "f18c_SWP1_SM",
+      "source_package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP1_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        86,
+        208,
+        93,
+        170,
+        49,
+        100,
+        255,
+        74,
+        137,
+        53,
+        72,
+        233,
+        102,
+        87,
+        87,
+        94
+      ]
+    },
+    {
+      "asset": "MSP_mod_f18c_s07_agm_inner_no_pod_rack3",
+      "source": "f18c_SWP4AGM_SM",
+      "source_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWP4AGM_SM",
+      "body_name": "BodySetup",
+      "body_number": 2,
+      "body_guid": [
+        83,
+        90,
+        248,
+        224,
+        127,
+        77,
+        203,
+        69,
+        177,
+        183,
+        212,
+        201,
+        66,
+        70,
+        206,
+        45
+      ]
+    },
+    {
+      "asset": "MSP_mod_f18c_s07_lasm_pod_only_rack3",
+      "source": "f18c_SWPLASM_SM",
+      "source_package": "/Game/Vehicles/Aircraft/f18c/CustomLoadouts/f18c_SWPLASM_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        85,
+        30,
+        27,
+        84,
+        252,
+        32,
+        16,
+        72,
+        168,
+        47,
+        236,
+        50,
+        149,
+        47,
+        197,
+        147
+      ]
+    }
+  ],
+  "resource_jsons": {
+    "MSP_mod_su34k_p0_08c4e631_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p0_08c4e631_n2\\cooked-audit\\MSP_mod_su34k_p0_08c4e631_n2.json",
+    "MSP_mod_su34k_p1_50091cba_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_50091cba_n2\\cooked-audit\\MSP_mod_su34k_p1_50091cba_n2.json",
+    "MSP_mod_su34k_p2_4330c2bb_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p2_4330c2bb_n2\\cooked-audit\\MSP_mod_su34k_p2_4330c2bb_n2.json",
+    "MSP_mod_su34k_p1_cd320c87_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_cd320c87_n2\\cooked-audit\\MSP_mod_su34k_p1_cd320c87_n2.json",
+    "MSP_mod_su34k_p0_210409e6_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p0_210409e6_n2\\cooked-audit\\MSP_mod_su34k_p0_210409e6_n2.json",
+    "MSP_mod_su34k_p1_96f746cd_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_96f746cd_n2\\cooked-audit\\MSP_mod_su34k_p1_96f746cd_n2.json",
+    "MSP_mod_su30mkm_p0_3a78bf04_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su30mkm_p0_3a78bf04_n2\\cooked-audit\\MSP_mod_su30mkm_p0_3a78bf04_n2.json",
+    "MSP_mod_su30mkm_p0_73fa2622_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su30mkm_p0_73fa2622_n2\\cooked-audit\\MSP_mod_su30mkm_p0_73fa2622_n2.json",
+    "MSP_mod_su33ubm_p0_35d3bd86_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p0_35d3bd86_n2\\cooked-audit\\MSP_mod_su33ubm_p0_35d3bd86_n2.json",
+    "MSP_mod_su33ubm_p1_379d621b_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_379d621b_n2\\cooked-audit\\MSP_mod_su33ubm_p1_379d621b_n2.json",
+    "MSP_mod_su33ubm_p1_d38072de_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_d38072de_n2\\cooked-audit\\MSP_mod_su33ubm_p1_d38072de_n2.json",
+    "MSP_mod_su33ubm_p1_139f1458_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_139f1458_n2\\cooked-audit\\MSP_mod_su33ubm_p1_139f1458_n2.json",
+    "MSP_mod_f15n2_p1_86a72e72_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f15n2_p1_86a72e72_n2\\cooked-audit\\MSP_mod_f15n2_p1_86a72e72_n2.json",
+    "MSP_mod_f15n2_s08_p1_8c2d2a37_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f15n2_s08_p1_8c2d2a37_n2\\cooked-audit\\MSP_mod_f15n2_s08_p1_8c2d2a37_n2.json",
+    "MSP_mod_f18c_p2_7249c941_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_p2_7249c941_n2\\cooked-audit\\MSP_mod_f18c_p2_7249c941_n2.json",
+    "MSP_mod_f18c_s07_p1_c1418586_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_s07_p1_c1418586_n2\\cooked-audit\\MSP_mod_f18c_s07_p1_c1418586_n2.json",
+    "MSP_mod_f18c_s08_p2_720eccac_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_s08_p2_720eccac_n2\\cooked-audit\\MSP_mod_f18c_s08_p2_720eccac_n2.json",
+    "MSP_mod_a4nk_p0_7ca2f0fe_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_a4nk_p0_7ca2f0fe_n2\\cooked-audit\\MSP_mod_a4nk_p0_7ca2f0fe_n2.json",
+    "MSP_mod_active_p0_0d32cc17_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_active_p0_0d32cc17_n2\\cooked-audit\\MSP_mod_active_p0_0d32cc17_n2.json",
+    "MSP_mod_active_p2_59054a28_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_active_p2_59054a28_n2\\cooked-audit\\MSP_mod_active_p2_59054a28_n2.json",
+    "MSP_mod_su37u_p0_8b0a0679_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p0_8b0a0679_n2\\cooked-audit\\MSP_mod_su37u_p0_8b0a0679_n2.json",
+    "MSP_mod_su37u_p1_b2ecab42_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p1_b2ecab42_n2\\cooked-audit\\MSP_mod_su37u_p1_b2ecab42_n2.json",
+    "MSP_mod_su37u_p2_83c7f528_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p2_83c7f528_n2\\cooked-audit\\MSP_mod_su37u_p2_83c7f528_n2.json",
+    "MSP_mod_su37u_p1_5e553aff_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p1_5e553aff_n2\\cooked-audit\\MSP_mod_su37u_p1_5e553aff_n2.json",
+    "MSP_mod_su37u_p2_3341dd70_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p2_3341dd70_n2\\cooked-audit\\MSP_mod_su37u_p2_3341dd70_n2.json",
+    "MSP_mod_su25b_p0_21e770a5_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p0_21e770a5_n2\\cooked-audit\\MSP_mod_su25b_p0_21e770a5_n2.json",
+    "MSP_mod_su25b_p1_05a6ba84_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p1_05a6ba84_n2\\cooked-audit\\MSP_mod_su25b_p1_05a6ba84_n2.json",
+    "MSP_mod_su25b_p1_7723b970_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p1_7723b970_n2\\cooked-audit\\MSP_mod_su25b_p1_7723b970_n2.json",
+    "MSP_mod_m31m_p1_34ba59b7_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p1_34ba59b7_n2\\cooked-audit\\MSP_mod_m31m_p1_34ba59b7_n2.json",
+    "MSP_mod_m31m_p2_a15435db_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p2_a15435db_n2\\cooked-audit\\MSP_mod_m31m_p2_a15435db_n2.json",
+    "MSP_mod_m31m_p2_14649bca_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p2_14649bca_n2\\cooked-audit\\MSP_mod_m31m_p2_14649bca_n2.json",
+    "MSP_mod_m31m_s08_p1_309b539f_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p1_309b539f_n2\\cooked-audit\\MSP_mod_m31m_s08_p1_309b539f_n2.json",
+    "MSP_mod_m31m_s08_p2_46cfe0bc_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p2_46cfe0bc_n2\\cooked-audit\\MSP_mod_m31m_s08_p2_46cfe0bc_n2.json",
+    "MSP_mod_m31m_s08_p2_621ab919_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p2_621ab919_n2\\cooked-audit\\MSP_mod_m31m_s08_p2_621ab919_n2.json",
+    "MSP_mod_f18b3_s10_p1_266ef228_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18b3_s10_p1_266ef228_n2\\cooked-audit\\MSP_mod_f18b3_s10_p1_266ef228_n2.json",
+    "MSP_mod_y141_p0_3f6e8d3d_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p0_3f6e8d3d_n2\\cooked-audit\\MSP_mod_y141_p0_3f6e8d3d_n2.json",
+    "MSP_mod_y141_p1_4ce49e65_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p1_4ce49e65_n2\\cooked-audit\\MSP_mod_y141_p1_4ce49e65_n2.json",
+    "MSP_mod_y141_p2_1d5d7fd2_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p2_1d5d7fd2_n2\\cooked-audit\\MSP_mod_y141_p2_1d5d7fd2_n2.json",
+    "MSP_mod_y141_p1_ccf24472_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p1_ccf24472_n2\\cooked-audit\\MSP_mod_y141_p1_ccf24472_n2.json",
+    "MSP_mod_f05e_p0_54aa7818_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p0_54aa7818_n2\\cooked-audit\\MSP_mod_f05e_p0_54aa7818_n2.json",
+    "MSP_mod_f05e_p1_74f4534d_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_74f4534d_n2\\cooked-audit\\MSP_mod_f05e_p1_74f4534d_n2.json",
+    "MSP_mod_f05e_p2_64367935_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p2_64367935_n2\\cooked-audit\\MSP_mod_f05e_p2_64367935_n2.json",
+    "MSP_mod_f05e_p1_b3c2ae99_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_b3c2ae99_n2\\cooked-audit\\MSP_mod_f05e_p1_b3c2ae99_n2.json",
+    "MSP_mod_f05e_p1_7a3d395b_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_7a3d395b_n2\\cooked-audit\\MSP_mod_f05e_p1_7a3d395b_n2.json",
+    "MSP_mod_f05e_p2_49d89079_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p2_49d89079_n2\\cooked-audit\\MSP_mod_f05e_p2_49d89079_n2.json",
+    "MSP_mod_f05e_s02_p1_54e7e8a6_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_54e7e8a6_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_54e7e8a6_n2.json",
+    "MSP_mod_f05e_s02_p2_9e495b45_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p2_9e495b45_n2\\cooked-audit\\MSP_mod_f05e_s02_p2_9e495b45_n2.json",
+    "MSP_mod_f05e_s02_p1_ebe14013_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_ebe14013_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_ebe14013_n2.json",
+    "MSP_mod_f05e_s02_p1_b2d1e503_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_b2d1e503_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_b2d1e503_n2.json",
+    "MSP_mod_f05e_s02_p2_75669686_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p2_75669686_n2\\cooked-audit\\MSP_mod_f05e_s02_p2_75669686_n2.json",
+    "MSP_mod_f20a_p1_eb952acf_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_eb952acf_n2\\cooked-audit\\MSP_mod_f20a_p1_eb952acf_n2.json",
+    "MSP_mod_f20a_p2_4f8803b0_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p2_4f8803b0_n2\\cooked-audit\\MSP_mod_f20a_p2_4f8803b0_n2.json",
+    "MSP_mod_f20a_p1_1f2256e8_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_1f2256e8_n2\\cooked-audit\\MSP_mod_f20a_p1_1f2256e8_n2.json",
+    "MSP_mod_f20a_p1_9477f099_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_9477f099_n2\\cooked-audit\\MSP_mod_f20a_p1_9477f099_n2.json",
+    "MSP_mod_f20a_p2_c7ed91dc_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p2_c7ed91dc_n2\\cooked-audit\\MSP_mod_f20a_p2_c7ed91dc_n2.json",
+    "MSP_mod_f20a_s01_p1_cb7bf903_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_cb7bf903_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_cb7bf903_n2.json",
+    "MSP_mod_f20a_s01_p2_3856e9a8_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p2_3856e9a8_n2\\cooked-audit\\MSP_mod_f20a_s01_p2_3856e9a8_n2.json",
+    "MSP_mod_f20a_s01_p1_5c1193e2_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_5c1193e2_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_5c1193e2_n2.json",
+    "MSP_mod_f20a_s01_p1_ebaefd63_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_ebaefd63_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_ebaefd63_n2.json",
+    "MSP_mod_f20a_s01_p2_cf6b486f_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p2_cf6b486f_n2\\cooked-audit\\MSP_mod_f20a_s01_p2_cf6b486f_n2.json",
+    "MSP_mod_active_lagm_inboard_pair_n3": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\MSP_mod_active_lagm_inboard_pair_n3\\cooked-audit\\MSP_mod_active_lagm_inboard_pair_n3.json",
+    "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su30mkm-gpb-clearance\\resources-r1\\MSP_mod_su30mkm_aam_wing_with_gpb_gpb1\\cooked-audit\\MSP_mod_su30mkm_aam_wing_with_gpb_gpb1.json",
+    "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su30mkm-gpb-clearance\\resources-r1\\MSP_mod_su30mkm_aam_tips_with_gpb_gpb1\\cooked-audit\\MSP_mod_su30mkm_aam_tips_with_gpb_gpb1.json",
+    "MSP_mod_fck1_no_tank_p0_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_fck1_no_tank_p0_feedback1\\cooked-audit\\MSP_mod_fck1_no_tank_p0_feedback1.json",
+    "MSP_mod_fck1_no_tank_p1_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_fck1_no_tank_p1_feedback1\\cooked-audit\\MSP_mod_fck1_no_tank_p1_feedback1.json",
+    "MSP_mod_fck1_no_tank_p2_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_fck1_no_tank_p2_feedback1\\cooked-audit\\MSP_mod_fck1_no_tank_p2_feedback1.json",
+    "MSP_mod_f15n2_agm_front_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_agm_front_feedback1\\cooked-audit\\MSP_mod_f15n2_agm_front_feedback1.json",
+    "MSP_mod_f15n2_s08_hvaa_no_wing_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_s08_hvaa_no_wing_feedback1\\cooked-audit\\MSP_mod_f15n2_s08_hvaa_no_wing_feedback1.json",
+    "MSP_mod_f15n2_s08_hcaa_wing_no_belly_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_s08_hcaa_wing_no_belly_feedback1\\cooked-audit\\MSP_mod_f15n2_s08_hcaa_wing_no_belly_feedback1.json",
+    "MSP_mod_f15n2_s08_agm_wing_front_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_s08_agm_wing_front_feedback1\\cooked-audit\\MSP_mod_f15n2_s08_agm_wing_front_feedback1.json",
+    "MSP_mod_f15n2_s08_agm_body_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_s08_agm_body_feedback1\\cooked-audit\\MSP_mod_f15n2_s08_agm_body_feedback1.json",
+    "MSP_mod_f15n2_s08_agm_front_feedback1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-visual-feedback\\resources-r2\\MSP_mod_f15n2_s08_agm_front_feedback1\\cooked-audit\\MSP_mod_f15n2_s08_agm_front_feedback1.json",
+    "MSP_mod_su25a_rkt_inner_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25a_rkt_inner_review1\\cooked-audit\\MSP_mod_su25a_rkt_inner_review1.json",
+    "MSP_mod_su25a_rkt_mid_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25a_rkt_mid_review1\\cooked-audit\\MSP_mod_su25a_rkt_mid_review1.json",
+    "MSP_mod_su25b_mgp_inner_four_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25b_mgp_inner_four_review1\\cooked-audit\\MSP_mod_su25b_mgp_inner_four_review1.json",
+    "MSP_mod_su25b_mgp_outer_four_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25b_mgp_outer_four_review1\\cooked-audit\\MSP_mod_su25b_mgp_outer_four_review1.json",
+    "MSP_mod_su25b_rkt_outer_four_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25b_rkt_outer_four_review1\\cooked-audit\\MSP_mod_su25b_rkt_outer_four_review1.json",
+    "MSP_mod_su25a_ugb_inner_pair_review1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\MSP_mod_su25a_ugb_inner_pair_review1\\cooked-audit\\MSP_mod_su25a_ugb_inner_pair_review1.json",
+    "MSP_mod_fck1_laam_no_fixed_qaam_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_fck1_laam_no_fixed_qaam_flight2\\cooked-audit\\MSP_mod_fck1_laam_no_fixed_qaam_flight2.json",
+    "MSP_mod_fck1_lacm_no_fixed_qaam_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_fck1_lacm_no_fixed_qaam_flight2\\cooked-audit\\MSP_mod_fck1_lacm_no_fixed_qaam_flight2.json",
+    "MSP_mod_su25b_mgp_outer_six_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_su25b_mgp_outer_six_flight2\\cooked-audit\\MSP_mod_su25b_mgp_outer_six_flight2.json",
+    "MSP_mod_su25b_rkt_outer_six_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_su25b_rkt_outer_six_flight2\\cooked-audit\\MSP_mod_su25b_rkt_outer_six_flight2.json",
+    "MSP_mod_su25b_rkt_mid_four_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_su25b_rkt_mid_four_flight2\\cooked-audit\\MSP_mod_su25b_rkt_mid_four_flight2.json",
+    "MSP_mod_f18c_s07_agm_inner_pair_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f18c_s07_agm_inner_pair_flight2\\cooked-audit\\MSP_mod_f18c_s07_agm_inner_pair_flight2.json",
+    "MSP_mod_f18c_s08_saam_outer_pair_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f18c_s08_saam_outer_pair_flight2\\cooked-audit\\MSP_mod_f18c_s08_saam_outer_pair_flight2.json",
+    "MSP_mod_f05e_qaam_outer_pair_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_qaam_outer_pair_flight2\\cooked-audit\\MSP_mod_f05e_qaam_outer_pair_flight2.json",
+    "MSP_mod_f05e_agm_inner_pair_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_agm_inner_pair_flight2\\cooked-audit\\MSP_mod_f05e_agm_inner_pair_flight2.json",
+    "MSP_mod_f05e_aam_inner_left_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_aam_inner_left_flight2\\cooked-audit\\MSP_mod_f05e_aam_inner_left_flight2.json",
+    "MSP_mod_f05e_agm_inner_right_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_agm_inner_right_flight2\\cooked-audit\\MSP_mod_f05e_agm_inner_right_flight2.json",
+    "MSP_mod_f05e_s02_agm_inner_pair_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_s02_agm_inner_pair_flight2\\cooked-audit\\MSP_mod_f05e_s02_agm_inner_pair_flight2.json",
+    "MSP_mod_f05e_s02_aam_inner_left_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_s02_aam_inner_left_flight2\\cooked-audit\\MSP_mod_f05e_s02_aam_inner_left_flight2.json",
+    "MSP_mod_f05e_s02_agm_inner_right_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_f05e_s02_agm_inner_right_flight2\\cooked-audit\\MSP_mod_f05e_s02_agm_inner_right_flight2.json",
+    "MSP_mod_active_mgp_left_native_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_active_mgp_left_native_flight2\\cooked-audit\\MSP_mod_active_mgp_left_native_flight2.json",
+    "MSP_mod_active_lagm_right_native_flight2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\MSP_mod_active_lagm_right_native_flight2\\cooked-audit\\MSP_mod_active_lagm_right_native_flight2.json",
+    "MSP_mod_f18c_s07_aam_inner_complete_rack3": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\MSP_mod_f18c_s07_aam_inner_complete_rack3\\cooked-audit\\MSP_mod_f18c_s07_aam_inner_complete_rack3.json",
+    "MSP_mod_f18c_s07_agm_inner_no_pod_rack3": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\MSP_mod_f18c_s07_agm_inner_no_pod_rack3\\cooked-audit\\MSP_mod_f18c_s07_agm_inner_no_pod_rack3.json",
+    "MSP_mod_f18c_s07_lasm_pod_only_rack3": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\MSP_mod_f18c_s07_lasm_pod_only_rack3\\cooked-audit\\MSP_mod_f18c_s07_lasm_pod_only_rack3.json"
+  },
+  "source_manifest_sha256": "0c09b16f2b285ed21bb1910277a920e47abd5c05f1bc002ffbbe1da1820bec97",
+  "plan_overrides": [
+    {
+      "code": "f18c_s07",
+      "mask": 3,
+      "expected": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          -1,
+          154,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          233,
+          154,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 5,
+      "expected": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [],
+          [
+            1,
+            0
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [],
+          [
+            1,
+            0
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          233,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 6,
+      "expected": {
+        "selected": [
+          [],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "racks": 6,
+        "variants": [
+          -1,
+          222,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "racks": 6,
+        "variants": [
+          -1,
+          234,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 7,
+      "expected": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "racks": 7,
+        "variants": [
+          -1,
+          154,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 2,
+            "pool": 0,
+            "socket": 2
+          },
+          {
+            "kind": 2,
+            "pool": 0,
+            "socket": 7
+          }
+        ],
+        "full_borrowed_kinds": 4
+      },
+      "replacement": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "racks": 7,
+        "variants": [
+          233,
+          154,
+          235
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 2,
+            "pool": 0,
+            "socket": 2
+          },
+          {
+            "kind": 2,
+            "pool": 0,
+            "socket": 7
+          }
+        ],
+        "full_borrowed_kinds": 4
+      }
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 3,
+      "expected": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          233,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 5,
+      "expected": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [],
+          [
+            2,
+            3,
+            0,
+            1
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            3,
+            4
+          ],
+          [],
+          [
+            2,
+            3,
+            0,
+            1
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          233,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 6,
+      "expected": {
+        "selected": [
+          [],
+          [],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 3
+          },
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 4
+          }
+        ],
+        "full_borrowed_kinds": 2
+      },
+      "replacement": {
+        "selected": [
+          [],
+          [],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          233,
+          235,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 3
+          },
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 4
+          }
+        ],
+        "full_borrowed_kinds": 2
+      }
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 7,
+      "expected": {
+        "selected": [
+          [
+            2,
+            7
+          ],
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 3
+          },
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 4
+          }
+        ],
+        "full_borrowed_kinds": 2
+      },
+      "replacement": {
+        "selected": [
+          [
+            2,
+            7
+          ],
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          233,
+          235,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 3
+          },
+          {
+            "kind": 1,
+            "pool": 0,
+            "socket": 4
+          }
+        ],
+        "full_borrowed_kinds": 2
+      }
+    }
+  ],
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_verified": false,
+  "resources": "Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\source"
+}

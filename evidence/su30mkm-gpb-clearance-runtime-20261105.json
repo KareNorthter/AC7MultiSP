@@ -1,0 +1,2005 @@
+{
+  "schema": 1,
+  "status": "source_and_resources_prepared_not_compiled",
+  "baseline_assets": [
+    "MSP_f02a_lasm_inner",
+    "MSP_f02a_hvaa_outer",
+    "MSP_f02a_rocket_outer",
+    "MSP_f02a_hvaa_inner",
+    "MSP_f02a_lasm_inner_neg",
+    "MSP_f02a_hvaa_inner_pos",
+    "MSP_f16c_missile_outer",
+    "MSP_f16c_sasm_outer",
+    "MSP_mr2k_aam_rear",
+    "MSP_mr2k_gpb_neg_aux",
+    "MSP_mr2k_lasm_pos",
+    "MSP_rflm_hcaa_belly",
+    "MSP_rflm_hcaa_outer",
+    "MSP_rflm_laam_belly",
+    "MSP_rflm_hcaa_belly_neg",
+    "MSP_rflm_laam_belly_pos",
+    "MSP_su35_lasm_belly",
+    "MSP_su37_4aam_inner",
+    "MSP_f04e_ugb_neg",
+    "MSP_f04e_lagm_pos",
+    "MSP_f14atg_laam_belly",
+    "MSP_f14atg_saam_neg",
+    "MSP_f14atg_hpaa_pos",
+    "MSP_j39e_missile_outer",
+    "MSP_j39e_aam_outer",
+    "MSP_j39e_sasm_outer_neg",
+    "MSP_j39e_6aam_outer_pos",
+    "MSP_su30_hpaa_tips",
+    "MSP_su30_4agm_outer",
+    "MSP_su30_4aam_inner_belly",
+    "MSP_su34_sffs_outer",
+    "MSP_su34_hcaa_inner",
+    "MSP_su34_4agm_belly",
+    "MSP_m29a_hpaa_outer_neg",
+    "MSP_m29a_lagm_outer_pos",
+    "MSP_m29a_4aam_inner",
+    "MSP_f16x_4agm_outer",
+    "MSP_m35d_6aam_outer_neg",
+    "MSP_m35d_4agm_middle_pos",
+    "MSP_su37_hpaa_tips",
+    "MSP_su30_4agm_wings",
+    "MSP_su34_4agm_inner_belly",
+    "MSP_su34_hcaa_outer",
+    "MSP_m29a_hpaa_outer",
+    "MSP_m29a_lagm_inner",
+    "MSP_m29a_lagm_outer",
+    "MSP_su30_4agm_belly",
+    "MSP_su30_4aam_wings",
+    "MSP_m29a_4aam_outer",
+    "MSP_m29a_4aam_outer_pos",
+    "MSP_m35d_6aam_outer_pair",
+    "MSP_m35d_4agm_middle_pair",
+    "MSP_m35d_4agm_inner_pair",
+    "MSP_fa27_mstm_neg",
+    "MSP_f14a_laam_belly",
+    "MSP_f14a_laam_wings",
+    "MSP_f14a_laam_front",
+    "MSP_f14a_sffs_belly",
+    "MSP_f14a_sffs_rear",
+    "MSP_f18e_hcaa_tips",
+    "MSP_f18e_agm_inner",
+    "MSP_f18e_lagm_outer",
+    "MSP_f18etg_hcaa_tips",
+    "MSP_f18etg_hvaa_neg",
+    "MSP_f18etg_gpb_pos_sensor",
+    "MSP_f14d_laam_wing_rear",
+    "MSP_f14d_laam_belly",
+    "MSP_f14d_laam_rear",
+    "MSP_f14d_gpb_front",
+    "MSP_f18f_lasm_inner",
+    "MSP_su33_hvaa_outer",
+    "MSP_f18x_lacm_outer",
+    "MSP_f18x_agm_inner_tips_sensor",
+    "MSP_m31b_saam_rear_lower_r3",
+    "MSP_f18e_agm_outer_r1",
+    "MSP_f18e_lagm_inner_r1",
+    "MSP_f18etg_gpb_inner_whole_r2",
+    "MSP_a10a_ugb_inner_r1",
+    "MSP_a10a_rkt_outer_mid_r1",
+    "MSP_a10a_rkt_outer_r1",
+    "MSP_a10a_agm_mid_r1",
+    "MSP_f02x_lasm_inner_r1",
+    "MSP_f02x_aam_outer_inner_r1",
+    "MSP_f02x_ecm_center_r1",
+    "MSP_f104_saam_left_r1",
+    "MSP_f104_grkt_right_r1",
+    "MSP_f104_grkt_left_r1",
+    "MSP_f104_hpaa_right_r1",
+    "MSP_m21b_rkt_left_r1",
+    "MSP_m21b_saam_right_r1",
+    "MSP_m21b_mgp_left_r1",
+    "MSP_m21b_rkt_right_r1",
+    "MSP_mod_f14b_laam_wing_rear_r1",
+    "MSP_mod_f14b_laam_belly_r1",
+    "MSP_mod_f14b_laam_rear_r1",
+    "MSP_mod_f14b_gpb_front_r1",
+    "MSP_mod_f14b_gpb_belly_r1",
+    "MSP_mod_rflc_qaam_outer_belly_r1",
+    "MSP_mod_su27m_xlaa_wing_rear_r1",
+    "MSP_mod_su27m_lgpb_front_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_rear_r1",
+    "MSP_mod_su27mks_saam_outer_r1",
+    "MSP_mod_su27mks_odmm_inner_mid_center_r1",
+    "MSP_mod_su27mks_saam_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_mid_center_r1",
+    "MSP_mod_su27mks_xlmm_inner_r1",
+    "MSP_mod_f15cx_aam_outer_r1",
+    "MSP_mod_f15d_ugb_belly_r1",
+    "MSP_mod_su27ub_ugb_inner_r1",
+    "MSP_mod_su27ub_qaam_outer_r1",
+    "MSP_mod_su27ub_saam_inner_r1",
+    "MSP_mod_su27ub_saam_outer_r1",
+    "MSP_mod_su27ub_qaam_outer_left_r1",
+    "MSP_mod_su27ub_saam_outer_right_r1",
+    "MSP_mod_su35sx_aam_outer_r1",
+    "MSP_mod_su35sx_aam_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_center_r1",
+    "MSP_mod_su35sx_lasm_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_r1",
+    "MSP_mod_su27m_xlaa_wing_r4",
+    "MSP_mod_su27m_hcaa_rear_r4",
+    "MSP_mod_su27m_hcaa_no_front_r4",
+    "MSP_mod_su27mks_saam_inner_mid_center_r4",
+    "MSP_mod_su27mks_odmm_outer_r4",
+    "MSP_mod_su27mks_saam_mid_center_r4",
+    "MSP_mod_su27mks_saam_center_r5",
+    "MSP_mod_su27mks_odmm_outer_mid_r5",
+    "MSP_mod_su27mks_saam_inner_center_r5",
+    "MSP_mod_su27mks_xlmm_inner_mid_r5",
+    "MSP_mod_su27mks_odmm_outer_center_r5",
+    "MSP_mod_j15t_aam_outer_belly_r1",
+    "MSP_mod_j15t_aam_belly_r1",
+    "MSP_mod_j15t_lasm_inner_r1",
+    "MSP_mod_j15t_type2_laam_inner_r1",
+    "MSP_mod_su27m_hcaa_mid_rear_feedback_r1",
+    "MSP_mod_j15t_aam_wings_feedback_r1",
+    "MSP_mod_j15t_aam_outer_feedback_r1",
+    "MSP_mod_su34k_p0_08c4e631_n2",
+    "MSP_mod_su34k_p1_50091cba_n2",
+    "MSP_mod_su34k_p2_4330c2bb_n2",
+    "MSP_mod_su34k_p1_cd320c87_n2",
+    "MSP_mod_su34k_p0_210409e6_n2",
+    "MSP_mod_su34k_p1_96f746cd_n2",
+    "MSP_mod_su30mkm_p0_3a78bf04_n2",
+    "MSP_mod_su30mkm_p0_73fa2622_n2",
+    "MSP_mod_su33ubm_p0_35d3bd86_n2",
+    "MSP_mod_su33ubm_p1_379d621b_n2",
+    "MSP_mod_su33ubm_p1_d38072de_n2",
+    "MSP_mod_su33ubm_p1_139f1458_n2",
+    "MSP_mod_f15n2_p1_86a72e72_n2",
+    "MSP_mod_f15n2_s08_p1_8c2d2a37_n2",
+    "MSP_mod_f18c_p2_7249c941_n2",
+    "MSP_mod_f18c_s07_p1_c1418586_n2",
+    "MSP_mod_f18c_s08_p2_720eccac_n2",
+    "MSP_mod_a4nk_p0_7ca2f0fe_n2",
+    "MSP_mod_active_p0_0d32cc17_n2",
+    "MSP_mod_active_p2_59054a28_n2",
+    "MSP_mod_su37u_p0_8b0a0679_n2",
+    "MSP_mod_su37u_p1_b2ecab42_n2",
+    "MSP_mod_su37u_p2_83c7f528_n2",
+    "MSP_mod_su37u_p1_5e553aff_n2",
+    "MSP_mod_su37u_p2_3341dd70_n2",
+    "MSP_mod_su25b_p0_21e770a5_n2",
+    "MSP_mod_su25b_p1_05a6ba84_n2",
+    "MSP_mod_su25b_p1_7723b970_n2",
+    "MSP_mod_m31m_p1_34ba59b7_n2",
+    "MSP_mod_m31m_p2_a15435db_n2",
+    "MSP_mod_m31m_p2_14649bca_n2",
+    "MSP_mod_m31m_s08_p1_309b539f_n2",
+    "MSP_mod_m31m_s08_p2_46cfe0bc_n2",
+    "MSP_mod_m31m_s08_p2_621ab919_n2",
+    "MSP_mod_f18b3_s10_p1_266ef228_n2",
+    "MSP_mod_y141_p0_3f6e8d3d_n2",
+    "MSP_mod_y141_p1_4ce49e65_n2",
+    "MSP_mod_y141_p2_1d5d7fd2_n2",
+    "MSP_mod_y141_p1_ccf24472_n2",
+    "MSP_mod_f05e_p0_54aa7818_n2",
+    "MSP_mod_f05e_p1_74f4534d_n2",
+    "MSP_mod_f05e_p2_64367935_n2",
+    "MSP_mod_f05e_p1_b3c2ae99_n2",
+    "MSP_mod_f05e_p1_7a3d395b_n2",
+    "MSP_mod_f05e_p2_49d89079_n2",
+    "MSP_mod_f05e_s02_p1_54e7e8a6_n2",
+    "MSP_mod_f05e_s02_p2_9e495b45_n2",
+    "MSP_mod_f05e_s02_p1_ebe14013_n2",
+    "MSP_mod_f05e_s02_p1_b2d1e503_n2",
+    "MSP_mod_f05e_s02_p2_75669686_n2",
+    "MSP_mod_f20a_p1_eb952acf_n2",
+    "MSP_mod_f20a_p2_4f8803b0_n2",
+    "MSP_mod_f20a_p1_1f2256e8_n2",
+    "MSP_mod_f20a_p1_9477f099_n2",
+    "MSP_mod_f20a_p2_c7ed91dc_n2",
+    "MSP_mod_f20a_s01_p1_cb7bf903_n2",
+    "MSP_mod_f20a_s01_p2_3856e9a8_n2",
+    "MSP_mod_f20a_s01_p1_5c1193e2_n2",
+    "MSP_mod_f20a_s01_p1_ebaefd63_n2",
+    "MSP_mod_f20a_s01_p2_cf6b486f_n2",
+    "MSP_mod_active_lagm_inboard_pair_n3"
+  ],
+  "baseline_sha256": "18ae0021e5143bfcef7ac0bd00dc4e2ad92bac1e0f9e4ce92a41220eb5f2cec1",
+  "planes": [
+    {
+      "code": "su30mkm",
+      "source_code": "su30mkm",
+      "native_code": "su30mkm",
+      "asset_code": "su30mkm",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_su30mkm_C",
+          "package": "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su30mkm"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_8aam_r0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_8aam_r0",
+          "rack": "su30mkm_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP1_SM",
+          "mesh": "w_4aam_r0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_4aam_r0/w_4aam_r0_SM",
+          "window": 8,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp12",
+            "sp13",
+            "sp14",
+            "sp15",
+            "sp16",
+            "sp17",
+            "sp18",
+            "sp19",
+            "sp20"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -13.3100004196167,
+                  "Y": -62.68000030517578,
+                  "Z": -2.5399999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -13.3100004196167,
+                  "Y": 62.68000030517578,
+                  "Z": -2.5399999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP13",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 1.5292999744415283,
+                  "Y": -46.15999984741211,
+                  "Z": -2.2949798107147217
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP14",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 1.5292999744415283,
+                  "Y": 46.15999984741211,
+                  "Z": -2.2949798107147217
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP15",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 5.320000171661377,
+                  "Y": -34.92000198364258,
+                  "Z": -2.1000001430511475
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP16",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 5.320000171661377,
+                  "Y": 34.92000198364258,
+                  "Z": -2.1000001430511475
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP17",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 12.239999771118164,
+                  "Y": -11.730000495910645,
+                  "Z": -13.789999961853027
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -1.0600043535232544,
+                  "Yaw": 4.468266112667152e-08,
+                  "Roll": -2.505304337319103e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP18",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 12.239999771118164,
+                  "Y": 11.730000495910645,
+                  "Z": -13.789999961853027
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -1.0600043535232544,
+                  "Yaw": 4.468266112667152e-08,
+                  "Roll": -2.505304337319103e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP19",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 24.190000534057617,
+                  "Y": "-0",
+                  "Z": -3.390000104904175
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP20",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -24.170000076293945,
+                  "Y": "-0",
+                  "Z": -3.7899999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_hpaa_r27et_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hpaa_r27et",
+          "rack": "su30mkm_SWP2_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP2_SM",
+          "mesh": "w_hpaa_r27et_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_hpaa_r27et/w_hpaa_r27et_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp12"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 0.8724613189697266,
+                  "Y": -46.161651611328125,
+                  "Z": -2.8011538982391357
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.2499985694885254,
+                  "Yaw": -3.9757309853239223e-16,
+                  "Roll": -2.504477834008867e-06
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 0.9999999403953552
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 0.8724613189697266,
+                  "Y": 46.16170120239258,
+                  "Z": -2.8011538982391357
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.2499985694885254,
+                  "Yaw": -3.9757309853239223e-16,
+                  "Roll": -2.504477834008867e-06
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 0.9999999403953552
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_gpb_a12_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_gpb_a12",
+          "rack": "su30mkm_SWP3_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP3_SM",
+          "mesh": "w_gpb_a12_closed_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_gpb_a12/w_gpb_a12_closed_SM",
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP21",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -0.7780879735946655,
+                  "Y": -46.162498474121094,
+                  "Z": -2.4917497634887695
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP22",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -0.7780879735946655,
+                  "Y": 46.16250228881836,
+                  "Z": -2.4917497634887695
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP23",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 2.9996695518493652,
+                  "Y": -34.922401428222656,
+                  "Z": -2.298905372619629
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP24",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 2.9996695518493652,
+                  "Y": 34.922401428222656,
+                  "Z": -2.298905372619629
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            }
+          ],
+          "window_known": true
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              4,
+              5,
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            145,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 5,
+          "variants": [
+            200,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 6,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 7,
+          "variants": [
+            201,
+            -1,
+            -1
+          ]
+        }
+      ],
+      "mod_external": true,
+      "next_batch": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 31275
+      }
+    },
+    {
+      "code": "su30mkm_s01",
+      "source_code": "su30mkm_s01",
+      "native_code": "su30mkm",
+      "asset_code": "su30mkm",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_su30mkm_s01_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s01"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s02_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s02"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s03_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s03"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s04_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s04"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s05_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s05"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s06_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s06"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s07_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s07"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s08_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s08"
+        },
+        {
+          "name": "AcePlayerPawn_su30mkm_s09_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_su30mkm_s09"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_8aam_r0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_8aam_r0",
+          "rack": "su30mkm_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP1_SM",
+          "mesh": "w_4aam_r0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_4aam_r0/w_4aam_r0_SM",
+          "window": 8,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp12",
+            "sp13",
+            "sp14",
+            "sp15",
+            "sp16",
+            "sp17",
+            "sp18",
+            "sp19",
+            "sp20"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -13.3100004196167,
+                  "Y": -62.68000030517578,
+                  "Z": -2.5399999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -13.3100004196167,
+                  "Y": 62.68000030517578,
+                  "Z": -2.5399999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP13",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 1.5292999744415283,
+                  "Y": -46.15999984741211,
+                  "Z": -2.2949798107147217
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP14",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 1.5292999744415283,
+                  "Y": 46.15999984741211,
+                  "Z": -2.2949798107147217
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP15",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 5.320000171661377,
+                  "Y": -34.92000198364258,
+                  "Z": -2.1000001430511475
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP16",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 5.320000171661377,
+                  "Y": 34.92000198364258,
+                  "Z": -2.1000001430511475
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP17",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 12.239999771118164,
+                  "Y": -11.730000495910645,
+                  "Z": -13.789999961853027
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -1.0600043535232544,
+                  "Yaw": 4.468266112667152e-08,
+                  "Roll": -2.505304337319103e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP18",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 12.239999771118164,
+                  "Y": 11.730000495910645,
+                  "Z": -13.789999961853027
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": -1.0600043535232544,
+                  "Yaw": 4.468266112667152e-08,
+                  "Roll": -2.505304337319103e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP19",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 24.190000534057617,
+                  "Y": "-0",
+                  "Z": -3.390000104904175
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP20",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -24.170000076293945,
+                  "Y": "-0",
+                  "Z": -3.7899999618530273
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.6999918818473816,
+                  "Yaw": 2.9504807486091522e-08,
+                  "Roll": -2.504117674106965e-06
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_hpaa_r27et_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hpaa_r27et",
+          "rack": "su30mkm_SWP2_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP2_SM",
+          "mesh": "w_hpaa_r27et_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_hpaa_r27et/w_hpaa_r27et_SM",
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp11",
+            "sp12"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP11",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 0.8724613189697266,
+                  "Y": -46.161651611328125,
+                  "Z": -2.8011538982391357
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.2499985694885254,
+                  "Yaw": -3.9757309853239223e-16,
+                  "Roll": -2.504477834008867e-06
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 0.9999999403953552
+                }
+              }
+            },
+            {
+              "SocketName": "SP12",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 0.8724613189697266,
+                  "Y": 46.16170120239258,
+                  "Z": -2.8011538982391357
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.2499985694885254,
+                  "Yaw": -3.9757309853239223e-16,
+                  "Roll": -2.504477834008867e-06
+                }
+              },
+              "RelativeScale": {
+                "RelativeScale": {
+                  "X": 0.9999999403953552,
+                  "Y": 1.0,
+                  "Z": 0.9999999403953552
+                }
+              }
+            }
+          ],
+          "window_known": true
+        },
+        {
+          "class": "plwp_gpb_a12_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Variation/plwp_gpb_a12",
+          "rack": "su30mkm_SWP3_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP3_SM",
+          "mesh": "w_gpb_a12_closed_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_gpb_a12/w_gpb_a12_closed_SM",
+          "window": 4,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false,
+          "mapped_fixed": false,
+          "gun_pod": false,
+          "sockets": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "socket_transforms": [
+            {
+              "SocketName": "SP21",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -0.7780879735946655,
+                  "Y": -46.162498474121094,
+                  "Z": -2.4917497634887695
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP22",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": -0.7780879735946655,
+                  "Y": 46.16250228881836,
+                  "Z": -2.4917497634887695
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP23",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 2.9996695518493652,
+                  "Y": -34.922401428222656,
+                  "Z": -2.298905372619629
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            },
+            {
+              "SocketName": "SP24",
+              "RelativeLocation": {
+                "RelativeLocation": {
+                  "X": 2.9996695518493652,
+                  "Y": 34.922401428222656,
+                  "Z": -2.298905372619629
+                }
+              },
+              "RelativeRotation": {
+                "RelativeRotation": {
+                  "Pitch": 0.9999942779541016,
+                  "Yaw": "+0",
+                  "Roll": -2.504477834008867e-06
+                }
+              }
+            }
+          ],
+          "window_known": true
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              4,
+              5,
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            145,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 5,
+          "variants": [
+            200,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 6,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "racks": 7,
+          "variants": [
+            201,
+            -1,
+            -1
+          ]
+        }
+      ],
+      "mod_external": true,
+      "next_batch": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 31275
+      }
+    }
+  ],
+  "appended_assets": [
+    "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+    "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1"
+  ],
+  "resource_reports": [
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "su30mkm_SWP1_SM",
+      "json_sha256": "b8a5d34ae57a8d51aab462668c0efe9cbb769f51afd0f7291f57065a04ce14ac",
+      "extras_sha256": "e5d82a08e4d53b3a92b35615bbdae46f640aa4ddea10ed4e66354802c7dc18fd",
+      "structure": {
+        "socket_count": 10,
+        "original_lod_bounds_overflow": [
+          7.152557373046875e-07
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 1560,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 648,
+                "min": 0,
+                "max": 1559,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -42.232887268066406,
+                34.773475646972656
+              ],
+              [
+                -63.412696838378906,
+                63.414466857910156
+              ],
+              [
+                -12.918660163879395,
+                3.7264039516448975
+              ]
+            ],
+            "buffers": {
+              "main": 648,
+              "reversed": 648,
+              "depth": 648,
+              "reversed_depth": 648,
+              "adjacency": 648
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+        "aircraft": "su30mkm",
+        "source_asset": "su30mkm_SWP1_SM",
+        "source_extras_sha256": "e5d82a08e4d53b3a92b35615bbdae46f640aa4ddea10ed4e66354802c7dc18fd",
+        "keep_boxes": [
+          [
+            -10000,
+            -10000,
+            -10000,
+            10000,
+            -54.41985893249512,
+            10000
+          ],
+          [
+            -10000,
+            -54.41985893249512,
+            -10000,
+            10000,
+            -40.53999900817871,
+            10000
+          ],
+          [
+            -10000,
+            40.53999900817871,
+            -10000,
+            10000,
+            54.420745849609375,
+            10000
+          ],
+          [
+            -10000,
+            54.420745849609375,
+            -10000,
+            10000,
+            10000,
+            10000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+      "candidate_extras_sha256": "c2661e19cd832eaa5c76f65f44d7fffbeb8e63dab386aa2d7e120ab3b5c03046",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 272,
+              "degenerated": 376
+            },
+            "reversed": {
+              "kept": 272,
+              "degenerated": 376
+            },
+            "depth": {
+              "kept": 272,
+              "degenerated": 376
+            },
+            "reversed_depth": {
+              "kept": 272,
+              "degenerated": 376
+            },
+            "adjacency": {
+              "kept": 272,
+              "degenerated": 376
+            }
+          }
+        }
+      ],
+      "changed_bytes": 8609,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "c67f6c25f65cdf16c88d6696cc83b9fddd062de59407d16339d0a0582ae4be0d",
+        ".uexp": "a9b92ae5f3f9c2efd165d6402ea8bada5919ce89206e95b57b6f96086f96bb7c"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "58910fc6e7188ffbf26c239d05cc1ef1258e6b91345d2bcee884062638afdd6e",
+        ".uexp": "43af451e3c1cddb9ae7ce64dd9ec00893b84e879babc70348cd2533f2f8f7453"
+      }
+    },
+    {
+      "schema": 1,
+      "status": "offline_geometry_only",
+      "source": "su30mkm_SWP1_SM",
+      "json_sha256": "b8a5d34ae57a8d51aab462668c0efe9cbb769f51afd0f7291f57065a04ce14ac",
+      "extras_sha256": "e5d82a08e4d53b3a92b35615bbdae46f640aa4ddea10ed4e66354802c7dc18fd",
+      "structure": {
+        "socket_count": 10,
+        "original_lod_bounds_overflow": [
+          7.152557373046875e-07
+        ],
+        "lods": [
+          {
+            "lod": 0,
+            "vertices": 1560,
+            "sections": [
+              {
+                "material": 0,
+                "first": 0,
+                "triangles": 648,
+                "min": 0,
+                "max": 1559,
+                "collision": 1,
+                "shadow": 1
+              }
+            ],
+            "bounds": [
+              [
+                -42.232887268066406,
+                34.773475646972656
+              ],
+              [
+                -63.412696838378906,
+                63.414466857910156
+              ],
+              [
+                -12.918660163879395,
+                3.7264039516448975
+              ]
+            ],
+            "buffers": {
+              "main": 648,
+              "reversed": 648,
+              "depth": 648,
+              "reversed_depth": 648,
+              "adjacency": 648
+            }
+          }
+        ]
+      },
+      "compiled": false,
+      "installed": false,
+      "game_verified": false,
+      "recipe": {
+        "name": "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+        "aircraft": "su30mkm",
+        "source_asset": "su30mkm_SWP1_SM",
+        "source_extras_sha256": "e5d82a08e4d53b3a92b35615bbdae46f640aa4ddea10ed4e66354802c7dc18fd",
+        "keep_boxes": [
+          [
+            -10000,
+            -10000,
+            -10000,
+            10000,
+            -54.41985893249512,
+            10000
+          ],
+          [
+            -10000,
+            54.420745849609375,
+            -10000,
+            10000,
+            10000,
+            10000
+          ]
+        ]
+      },
+      "package": "/Game/AC7MultiSP/Research/MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+      "candidate_extras_sha256": "a1cead246570200469394d23bc7b2bb25bb2a611ffcefa2f48276953482b0f90",
+      "per_lod": [
+        {
+          "lod": 0,
+          "buffers": {
+            "main": {
+              "kept": 136,
+              "degenerated": 512
+            },
+            "reversed": {
+              "kept": 136,
+              "degenerated": 512
+            },
+            "depth": {
+              "kept": 136,
+              "degenerated": 512
+            },
+            "reversed_depth": {
+              "kept": 136,
+              "degenerated": 512
+            },
+            "adjacency": {
+              "kept": 136,
+              "degenerated": 512
+            }
+          }
+        }
+      ],
+      "changed_bytes": 11571,
+      "byte_length_preserved": true,
+      "non_index_bytes_preserved": true,
+      "sockets_and_materials_preserved": true,
+      "asset_roundtrip": true,
+      "all_exports_payload_preserved": true,
+      "output_hashes": {
+        ".uasset": "9bf441df8801f4c9801148c784384de096c6e0aa5d902b53b1bc53f6f9aa0354",
+        ".uexp": "b0af7ae813be170ed6484946c3704e9135cb486e317a48fa054e432cead16c04"
+      },
+      "source_plain_ue4": true,
+      "source_ac7_encoding_reproduced": true,
+      "renamed_ac7_roundtrip": true,
+      "encoded_hashes": {
+        ".uasset": "1712a8216a41a99da42271732e45b255a7630376584db7722818e29dc1fc30a1",
+        ".uexp": "8bf011b3732132d065f45ee2f52466c3dedbfc67bad74c5cf6a5044fb139d7b4"
+      }
+    }
+  ],
+  "resource_audits": [
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "socket_names": [
+        "SP11",
+        "SP12",
+        "SP13",
+        "SP14",
+        "SP15",
+        "SP16",
+        "SP17",
+        "SP18",
+        "SP19",
+        "SP20"
+      ],
+      "export_count": 13,
+      "import_count": 11,
+      "object_properties_checked": 11,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 1560,
+      "all_lod_main_triangles": 648,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "9e19ffb3e71f955194bda7b97d618cd897ff3a7174c6040894c7bd2f8d83de22",
+      "asset": "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+      "encoded_hashes": {
+        ".uasset": "58910fc6e7188ffbf26c239d05cc1ef1258e6b91345d2bcee884062638afdd6e",
+        ".uexp": "43af451e3c1cddb9ae7ce64dd9ec00893b84e879babc70348cd2533f2f8f7453"
+      }
+    },
+    {
+      "passed": true,
+      "errors": [],
+      "cooked_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "property_socket_references": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "socket_names": [
+        "SP11",
+        "SP12",
+        "SP13",
+        "SP14",
+        "SP15",
+        "SP16",
+        "SP17",
+        "SP18",
+        "SP19",
+        "SP20"
+      ],
+      "export_count": 13,
+      "import_count": 11,
+      "object_properties_checked": 11,
+      "all_lod_count": 1,
+      "all_lod_vertex_count": 1560,
+      "all_lod_main_triangles": 648,
+      "cooked_body_reference": 1,
+      "cooked_nav_reference": 2,
+      "json_sha256": "da8de5b9f5a0f5ad16fc8ec27a6315a359f5d4e378870fa2a1486dd1801304fa",
+      "asset": "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+      "encoded_hashes": {
+        ".uasset": "1712a8216a41a99da42271732e45b255a7630376584db7722818e29dc1fc30a1",
+        ".uexp": "8bf011b3732132d065f45ee2f52466c3dedbfc67bad74c5cf6a5044fb139d7b4"
+      }
+    }
+  ],
+  "collision_preservation": [
+    {
+      "asset": "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+      "source": "su30mkm_SWP1_SM",
+      "source_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP1_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        124,
+        174,
+        97,
+        70,
+        62,
+        228,
+        189,
+        78,
+        132,
+        203,
+        12,
+        37,
+        47,
+        134,
+        218,
+        4
+      ]
+    },
+    {
+      "asset": "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+      "source": "su30mkm_SWP1_SM",
+      "source_package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP1_SM",
+      "body_name": "BodySetup",
+      "body_number": 1,
+      "body_guid": [
+        124,
+        174,
+        97,
+        70,
+        62,
+        228,
+        189,
+        78,
+        132,
+        203,
+        12,
+        37,
+        47,
+        134,
+        218,
+        4
+      ]
+    }
+  ],
+  "resource_jsons": {
+    "MSP_mod_su34k_p0_08c4e631_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p0_08c4e631_n2\\cooked-audit\\MSP_mod_su34k_p0_08c4e631_n2.json",
+    "MSP_mod_su34k_p1_50091cba_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_50091cba_n2\\cooked-audit\\MSP_mod_su34k_p1_50091cba_n2.json",
+    "MSP_mod_su34k_p2_4330c2bb_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p2_4330c2bb_n2\\cooked-audit\\MSP_mod_su34k_p2_4330c2bb_n2.json",
+    "MSP_mod_su34k_p1_cd320c87_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_cd320c87_n2\\cooked-audit\\MSP_mod_su34k_p1_cd320c87_n2.json",
+    "MSP_mod_su34k_p0_210409e6_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p0_210409e6_n2\\cooked-audit\\MSP_mod_su34k_p0_210409e6_n2.json",
+    "MSP_mod_su34k_p1_96f746cd_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su34k_p1_96f746cd_n2\\cooked-audit\\MSP_mod_su34k_p1_96f746cd_n2.json",
+    "MSP_mod_su30mkm_p0_3a78bf04_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su30mkm_p0_3a78bf04_n2\\cooked-audit\\MSP_mod_su30mkm_p0_3a78bf04_n2.json",
+    "MSP_mod_su30mkm_p0_73fa2622_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su30mkm_p0_73fa2622_n2\\cooked-audit\\MSP_mod_su30mkm_p0_73fa2622_n2.json",
+    "MSP_mod_su33ubm_p0_35d3bd86_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p0_35d3bd86_n2\\cooked-audit\\MSP_mod_su33ubm_p0_35d3bd86_n2.json",
+    "MSP_mod_su33ubm_p1_379d621b_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_379d621b_n2\\cooked-audit\\MSP_mod_su33ubm_p1_379d621b_n2.json",
+    "MSP_mod_su33ubm_p1_d38072de_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_d38072de_n2\\cooked-audit\\MSP_mod_su33ubm_p1_d38072de_n2.json",
+    "MSP_mod_su33ubm_p1_139f1458_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su33ubm_p1_139f1458_n2\\cooked-audit\\MSP_mod_su33ubm_p1_139f1458_n2.json",
+    "MSP_mod_f15n2_p1_86a72e72_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f15n2_p1_86a72e72_n2\\cooked-audit\\MSP_mod_f15n2_p1_86a72e72_n2.json",
+    "MSP_mod_f15n2_s08_p1_8c2d2a37_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f15n2_s08_p1_8c2d2a37_n2\\cooked-audit\\MSP_mod_f15n2_s08_p1_8c2d2a37_n2.json",
+    "MSP_mod_f18c_p2_7249c941_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_p2_7249c941_n2\\cooked-audit\\MSP_mod_f18c_p2_7249c941_n2.json",
+    "MSP_mod_f18c_s07_p1_c1418586_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_s07_p1_c1418586_n2\\cooked-audit\\MSP_mod_f18c_s07_p1_c1418586_n2.json",
+    "MSP_mod_f18c_s08_p2_720eccac_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18c_s08_p2_720eccac_n2\\cooked-audit\\MSP_mod_f18c_s08_p2_720eccac_n2.json",
+    "MSP_mod_a4nk_p0_7ca2f0fe_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_a4nk_p0_7ca2f0fe_n2\\cooked-audit\\MSP_mod_a4nk_p0_7ca2f0fe_n2.json",
+    "MSP_mod_active_p0_0d32cc17_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_active_p0_0d32cc17_n2\\cooked-audit\\MSP_mod_active_p0_0d32cc17_n2.json",
+    "MSP_mod_active_p2_59054a28_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_active_p2_59054a28_n2\\cooked-audit\\MSP_mod_active_p2_59054a28_n2.json",
+    "MSP_mod_su37u_p0_8b0a0679_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p0_8b0a0679_n2\\cooked-audit\\MSP_mod_su37u_p0_8b0a0679_n2.json",
+    "MSP_mod_su37u_p1_b2ecab42_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p1_b2ecab42_n2\\cooked-audit\\MSP_mod_su37u_p1_b2ecab42_n2.json",
+    "MSP_mod_su37u_p2_83c7f528_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p2_83c7f528_n2\\cooked-audit\\MSP_mod_su37u_p2_83c7f528_n2.json",
+    "MSP_mod_su37u_p1_5e553aff_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p1_5e553aff_n2\\cooked-audit\\MSP_mod_su37u_p1_5e553aff_n2.json",
+    "MSP_mod_su37u_p2_3341dd70_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su37u_p2_3341dd70_n2\\cooked-audit\\MSP_mod_su37u_p2_3341dd70_n2.json",
+    "MSP_mod_su25b_p0_21e770a5_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p0_21e770a5_n2\\cooked-audit\\MSP_mod_su25b_p0_21e770a5_n2.json",
+    "MSP_mod_su25b_p1_05a6ba84_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p1_05a6ba84_n2\\cooked-audit\\MSP_mod_su25b_p1_05a6ba84_n2.json",
+    "MSP_mod_su25b_p1_7723b970_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_su25b_p1_7723b970_n2\\cooked-audit\\MSP_mod_su25b_p1_7723b970_n2.json",
+    "MSP_mod_m31m_p1_34ba59b7_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p1_34ba59b7_n2\\cooked-audit\\MSP_mod_m31m_p1_34ba59b7_n2.json",
+    "MSP_mod_m31m_p2_a15435db_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p2_a15435db_n2\\cooked-audit\\MSP_mod_m31m_p2_a15435db_n2.json",
+    "MSP_mod_m31m_p2_14649bca_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_p2_14649bca_n2\\cooked-audit\\MSP_mod_m31m_p2_14649bca_n2.json",
+    "MSP_mod_m31m_s08_p1_309b539f_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p1_309b539f_n2\\cooked-audit\\MSP_mod_m31m_s08_p1_309b539f_n2.json",
+    "MSP_mod_m31m_s08_p2_46cfe0bc_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p2_46cfe0bc_n2\\cooked-audit\\MSP_mod_m31m_s08_p2_46cfe0bc_n2.json",
+    "MSP_mod_m31m_s08_p2_621ab919_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_m31m_s08_p2_621ab919_n2\\cooked-audit\\MSP_mod_m31m_s08_p2_621ab919_n2.json",
+    "MSP_mod_f18b3_s10_p1_266ef228_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f18b3_s10_p1_266ef228_n2\\cooked-audit\\MSP_mod_f18b3_s10_p1_266ef228_n2.json",
+    "MSP_mod_y141_p0_3f6e8d3d_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p0_3f6e8d3d_n2\\cooked-audit\\MSP_mod_y141_p0_3f6e8d3d_n2.json",
+    "MSP_mod_y141_p1_4ce49e65_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p1_4ce49e65_n2\\cooked-audit\\MSP_mod_y141_p1_4ce49e65_n2.json",
+    "MSP_mod_y141_p2_1d5d7fd2_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p2_1d5d7fd2_n2\\cooked-audit\\MSP_mod_y141_p2_1d5d7fd2_n2.json",
+    "MSP_mod_y141_p1_ccf24472_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_y141_p1_ccf24472_n2\\cooked-audit\\MSP_mod_y141_p1_ccf24472_n2.json",
+    "MSP_mod_f05e_p0_54aa7818_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p0_54aa7818_n2\\cooked-audit\\MSP_mod_f05e_p0_54aa7818_n2.json",
+    "MSP_mod_f05e_p1_74f4534d_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_74f4534d_n2\\cooked-audit\\MSP_mod_f05e_p1_74f4534d_n2.json",
+    "MSP_mod_f05e_p2_64367935_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p2_64367935_n2\\cooked-audit\\MSP_mod_f05e_p2_64367935_n2.json",
+    "MSP_mod_f05e_p1_b3c2ae99_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_b3c2ae99_n2\\cooked-audit\\MSP_mod_f05e_p1_b3c2ae99_n2.json",
+    "MSP_mod_f05e_p1_7a3d395b_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p1_7a3d395b_n2\\cooked-audit\\MSP_mod_f05e_p1_7a3d395b_n2.json",
+    "MSP_mod_f05e_p2_49d89079_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_p2_49d89079_n2\\cooked-audit\\MSP_mod_f05e_p2_49d89079_n2.json",
+    "MSP_mod_f05e_s02_p1_54e7e8a6_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_54e7e8a6_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_54e7e8a6_n2.json",
+    "MSP_mod_f05e_s02_p2_9e495b45_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p2_9e495b45_n2\\cooked-audit\\MSP_mod_f05e_s02_p2_9e495b45_n2.json",
+    "MSP_mod_f05e_s02_p1_ebe14013_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_ebe14013_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_ebe14013_n2.json",
+    "MSP_mod_f05e_s02_p1_b2d1e503_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p1_b2d1e503_n2\\cooked-audit\\MSP_mod_f05e_s02_p1_b2d1e503_n2.json",
+    "MSP_mod_f05e_s02_p2_75669686_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f05e_s02_p2_75669686_n2\\cooked-audit\\MSP_mod_f05e_s02_p2_75669686_n2.json",
+    "MSP_mod_f20a_p1_eb952acf_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_eb952acf_n2\\cooked-audit\\MSP_mod_f20a_p1_eb952acf_n2.json",
+    "MSP_mod_f20a_p2_4f8803b0_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p2_4f8803b0_n2\\cooked-audit\\MSP_mod_f20a_p2_4f8803b0_n2.json",
+    "MSP_mod_f20a_p1_1f2256e8_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_1f2256e8_n2\\cooked-audit\\MSP_mod_f20a_p1_1f2256e8_n2.json",
+    "MSP_mod_f20a_p1_9477f099_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p1_9477f099_n2\\cooked-audit\\MSP_mod_f20a_p1_9477f099_n2.json",
+    "MSP_mod_f20a_p2_c7ed91dc_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_p2_c7ed91dc_n2\\cooked-audit\\MSP_mod_f20a_p2_c7ed91dc_n2.json",
+    "MSP_mod_f20a_s01_p1_cb7bf903_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_cb7bf903_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_cb7bf903_n2.json",
+    "MSP_mod_f20a_s01_p2_3856e9a8_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p2_3856e9a8_n2\\cooked-audit\\MSP_mod_f20a_s01_p2_3856e9a8_n2.json",
+    "MSP_mod_f20a_s01_p1_5c1193e2_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_5c1193e2_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_5c1193e2_n2.json",
+    "MSP_mod_f20a_s01_p1_ebaefd63_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p1_ebaefd63_n2\\cooked-audit\\MSP_mod_f20a_s01_p1_ebaefd63_n2.json",
+    "MSP_mod_f20a_s01_p2_cf6b486f_n2": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r2\\MSP_mod_f20a_s01_p2_cf6b486f_n2\\cooked-audit\\MSP_mod_f20a_s01_p2_cf6b486f_n2.json",
+    "MSP_mod_active_lagm_inboard_pair_n3": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\MSP_mod_active_lagm_inboard_pair_n3\\cooked-audit\\MSP_mod_active_lagm_inboard_pair_n3.json",
+    "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su30mkm-gpb-clearance\\resources-r1\\MSP_mod_su30mkm_aam_wing_with_gpb_gpb1\\cooked-audit\\MSP_mod_su30mkm_aam_wing_with_gpb_gpb1.json",
+    "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su30mkm-gpb-clearance\\resources-r1\\MSP_mod_su30mkm_aam_tips_with_gpb_gpb1\\cooked-audit\\MSP_mod_su30mkm_aam_tips_with_gpb_gpb1.json"
+  },
+  "source_manifest_sha256": "30e13a643fe71137424f6b0a464e68cbbc27b2f0b7699c599c2b1cab628ee249",
+  "request": "Su-30MKM带GPB时保留Damocles，机腹不放导弹或导弹挂架；美观、左右协调优先",
+  "plan_overrides": [
+    {
+      "code": "su30mkm",
+      "mask": 5,
+      "expected": {
+        "selected": [
+          [
+            6,
+            7,
+            0,
+            1
+          ],
+          [],
+          [
+            2,
+            3,
+            0,
+            1
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          146,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          200,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "su30mkm",
+      "mask": 7,
+      "expected": {
+        "selected": [
+          [
+            6,
+            7,
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          146,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          201,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "su30mkm_s01",
+      "mask": 5,
+      "expected": {
+        "selected": [
+          [
+            6,
+            7,
+            0,
+            1
+          ],
+          [],
+          [
+            2,
+            3,
+            0,
+            1
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          146,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 5,
+        "variants": [
+          200,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "code": "su30mkm_s01",
+      "mask": 7,
+      "expected": {
+        "selected": [
+          [
+            6,
+            7,
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          146,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 7,
+        "variants": [
+          201,
+          -1,
+          -1
+        ]
+      }
+    }
+  ],
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_verified": false,
+  "resources": "Temp\\tasks\\20261105-su30mkm-gpb-clearance\\resources-r1\\source"
+}

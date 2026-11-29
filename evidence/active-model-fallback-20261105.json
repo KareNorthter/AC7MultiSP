@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "date": "2026-11-05",
+  "status": "source_fix_not_compiled_or_runtime_verified",
+  "branch": "codex/research-mod-external-layouts",
+  "pre_change_head": "17682074de21ac829dc09685ce99d5966067a42b",
+  "main_observed": "c7136bc803f42877a11fdb00eab97bb439defae1",
+  "observed": {
+    "version": "2.27.1 beta4",
+    "pid": 28916,
+    "scene": "flight",
+    "aircraft": "active",
+    "loadout": [
+      "MGP",
+      "LAGM"
+    ],
+    "kinds_mask": 5,
+    "request": 137,
+    "bound_utc": "2026-11-05T12:57:33.468Z",
+    "failure_utc": "2026-11-05T12:57:33.830Z",
+    "error": "内移挂架：原相对值未归还",
+    "native_bound_line": 5025,
+    "native_error_line": 5027,
+    "mod_loadout_line": 5900
+  },
+  "sources": [
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\install-receipt.json",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-active-model-fallback\\initial\\install-receipt.json",
+      "bytes": 67852,
+      "sha256": "758bbf55e89a194d26ab9ba0c9aeb7022506d9e4c61bb2c2132726e800d25bfc",
+      "modified_ns": 1793882304197157400
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\mod.log",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-active-model-fallback\\initial\\mod.log",
+      "bytes": 962422,
+      "sha256": "e5dc8a731da2876cdd6e6cc2a164a40260b723d6b7a883b343e95cfa3bb9d2cc",
+      "modified_ns": 1793883623613851300
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\native.log",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-active-model-fallback\\initial\\native.log",
+      "bytes": 914745,
+      "sha256": "1852f82d200f7f10b2422949bf2e6f0bad6c27d25e35892e89f7170c3187e980",
+      "modified_ns": 1793883504461990900
+    },
+    {
+      "source": "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\VERSION",
+      "copy": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-active-model-fallback\\initial\\VERSION",
+      "bytes": 13,
+      "sha256": "3e858dcbd584e386b5cd785a6c8ff3c03fa88c644e0c48c734c88cf1b4079d5a",
+      "modified_ns": 1793882303923411500
+    }
+  ],
+  "finding": {
+    "confirmed": "MGP＋LAGM绑定成功后在内移挂架子组件相对值归还的memcmp检查失败；不是本次资源加载阶段拒绝",
+    "unknown": "日志没有位置/旋转原值和回读值，尚不能确定具体失配字段、误差大小及完整数值原因",
+    "source_defect": "同时回写旋转且按字节比较浮点值，不能接受等价角度或正常变换往返误差"
+  },
+  "change": {
+    "function": "mountRefreshChangedSockets",
+    "interface": "SceneComponent.K2_SetRelativeLocation",
+    "nudge_component_units": 0.1,
+    "distance_tolerance_component_units": 0.01,
+    "orientation_tolerance_radians": 0.001,
+    "angle_comparison": "沿用离线UE Rotator转换及已有四元数几何比较",
+    "diagnostic": "MOUNT_SOCKET_REFRESH_MISMATCH",
+    "rollback": "补偿后再次回读位置/朝向，失败保留基线并提示重启",
+    "scope": "ACTIVE内移LAGM架的换入和归还；掩码5/7共享；其他布局及派生资源保持"
+  },
+  "source_sha256": "ab0e9162bfd00eb86877bced85c576ae92a397df55f0f8e32112046fc0226207",
+  "boundaries": {
+    "compiled": false,
+    "tests_written": false,
+    "tests_run": false,
+    "installed": false,
+    "game_operated": false,
+    "process_access": false,
+    "game_functions_called": false,
+    "raw_logs_committed": false,
+    "runtime_verified": false
+  }
+}

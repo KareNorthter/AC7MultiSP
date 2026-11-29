@@ -96,8 +96,15 @@ bool mountRequireRackCollision(Addr component,Addr original,Addr replacement) {
         require(proof==nullptr,"碰撞保真：资源依据重复");proof=&entry;
     }
     require(proof!=nullptr,"碰撞保真：此资源未登记完整碰撞保持依据");
-    require(mountName(original)==proof->at("source").get<std::string>() &&
-        mountName(read<Addr>(original+0x20))==proof->at("source_package").get<std::string>() &&
+    const bool casefold=proof->value("casefold_names",false);
+    require(!casefold || proof->at("asset")=="MSP_mod_active_lagm_inboard_pair_n3" ||
+        proof->at("asset")=="MSP_mod_active_lagm_right_native_flight2","碰撞保真：资源名称别名超出限定范围");
+    const auto sameName=[&](std::string a,std::string b) {
+        if(casefold) {for(char& c:a)if(c>='A' && c<='Z')c+=32;for(char& c:b)if(c>='A' && c<='Z')c+=32;}
+        return a==b;
+    };
+    require(sameName(mountName(original),proof->at("source").get<std::string>()) &&
+        sameName(mountName(read<Addr>(original+0x20)),proof->at("source_package").get<std::string>()) &&
         mountName(read<Addr>(replacement+0x20))=="/Game/AC7MultiSP/Research/"+proof->at("asset").get<std::string>(),
         "碰撞保真：原生或派生资源名称、包改变");
     require(mountClassIs(original,"StaticMesh","/Script/Engine") && mountClassIs(replacement,"StaticMesh","/Script/Engine"),

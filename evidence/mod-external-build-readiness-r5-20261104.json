@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "status": "source_and_inputs_prepared_not_compiled",
+  "task_date": "2026-11-04",
+  "branch": "codex/research-mod-external-layouts",
+  "pre_change_head": "67d363100822c15a63a57f5fd13457855b7c9806",
+  "main_observed": "7a78c7cb95537a9d49751da2913059e6c8d7e2fe",
+  "product_version": "2.27.1 beta1",
+  "changed_aircraft": [
+    "su27m",
+    "su27mks"
+  ],
+  "counts": {
+    "aircraft": 44,
+    "combination_decisions": 308,
+    "assets": 132,
+    "members": 264,
+    "new_assets_this_refinement": 11
+  },
+  "preserved": {
+    "old35_layouts": true,
+    "other7_mod_layouts": true,
+    "old121_ids_and_bytes": true,
+    "r4_127_resource_bytes": true,
+    "old_collision_entries": true,
+    "su35sx_static_eml": true
+  },
+  "su27m": {
+    "lgpb_native_front": "SWP2/SP23",
+    "lgpb_borrowed_rear": "SWP3/SP40",
+    "single_and_mixed_lgpb_capacity": 2,
+    "missile_capacities_even": true,
+    "dual_capacities": [
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        4,
+        0,
+        6
+      ],
+      [
+        0,
+        2,
+        8
+      ]
+    ],
+    "triple_capacity": [
+      2,
+      2,
+      6
+    ],
+    "native_body_triangle_contacts": {
+      "front_lgpb": 0,
+      "rear_lgpb": 0
+    },
+    "body_contact_boundary": "真实参考Body与LGPB三角面静态核对，使用原Socket变换；不证明动态净空"
+  },
+  "su27mks": {
+    "dual_capacities": [
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        0,
+        4,
+        4
+      ]
+    ],
+    "triple_capacity": [
+      2,
+      4,
+      2
+    ],
+    "triple_placement": [
+      "SAAM机腹前后",
+      "ODMM中外翼",
+      "XLMM最内侧"
+    ]
+  },
+  "generated_sources": {
+    "cpp_matches": true,
+    "lua_matches": true,
+    "single_lgpb_preload_and_admission_updated": true
+  },
+  "static_geometry": {
+    "receipt": "mod-external-geometry-review-r5-20261104.json",
+    "sha256": "b0b42cd1cb21318b303ae421cb9d0628aa0636f32e4999ebe1726d9b901d682b",
+    "combinations": 63,
+    "cross_weapon_contacts": 0,
+    "borrowed_weapon_contacts": 0,
+    "boundary": "静态参考姿态；未证明动态离架、挂架贴合、皮肤、名称和性能"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-mod-sukhoi-refinement\\resources-r5\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-mod-sukhoi-refinement\\resources-r5\\input-manifest.json",
+    "manifest_sha256": "22882faca1afe89cd2143939e3a978fa23f0007f0b71aa35c7094b03290bb9e3",
+    "all_members_qualified": true,
+    "members_sha256": "788b6301a08d67eff1877d8c72a0eeb055f430ab5be85aa0bdc927a46b7f0b21"
+  },
+  "frozen_source_inventory": {
+    "file_count": 552,
+    "sha256": "cd4e674013893dcfec9f870a1a560a980e961908e3fe137c7dbec30a0417e16e",
+    "algorithm": "source_snapshot()结果按键排序、UTF-8紧凑JSON后SHA256"
+  },
+  "source_files": {
+    "dist/DualSP/Scripts/main.lua": "1438c2782c91efa83e1fe204356a706041147d5d7c935e4bc775a02543863f5d",
+    "dist/DualSP/Scripts/mount_assets.lua": "d88f3a86d900b2af3cf3933571f9c50b8f9f4e46341b6cad22ea6364754c8426",
+    "src/mount_expansion.hpp": "147c9106822d1183899366cd8c4599be83b9331ed1a844793541d187c7a633d0",
+    "src/mount_expansion_data.hpp": "781e86b3e5413cd7c167b5c7c2dfaedf0de2213d82789e7e60c73cd771a054c7",
+    "src/mount_preview.hpp": "baaf0e0e67832f8593422f08958b1ca1910a866d22b07c8c36adeb37370efd1c",
+    "src/release_tools.py": "14e7931e1241e8055aa68347f258390f4988a20857235c998c10956b18dd69c7",
+    "src/research/build_runtime_mount_data.py": "3407b3b506311e700f2068c9406a61f4aa0f383feeb11607078a0c3abb0a3a5e",
+    "src/research/mod_external_runtime_data.py": "ee779dec064d57a25565ef5a812cd6409ca2a983384a1b54240cfb0ced4b79e2",
+    "src/research/review_mod_external_geometry.py": "fb5678227b064f3d28f5bd2525217aba53e0fd87eb66fe769d78067c1b5c26a6",
+    "src/su30sm_fixed_mount.hpp": "117d3ddfd00561825b395253871e39b7a14c7a043dcab78a42c85bd586e25833",
+    "evidence/mod-external-geometry-review-r5-20261104.json": "b0b42cd1cb21318b303ae421cb9d0628aa0636f32e4999ebe1726d9b901d682b",
+    "evidence/mod-external-runtime-source-r4-20261104.json": "4a748d3b9f09bfbe4fc4b2ae51a615b2106d6c18ee54d12c93c61b73a4bdadbf",
+    "evidence/mod-external-runtime-source-r5-20261104.json": "92ca5c2dbba25c0008ccd1178b67e2d76d0f50dd1d0b7b3564aba776d122664b",
+    "src/research/rebalance_mod_sukhoi_pairs.py": "83189ab0209c4f134962243f3f39edec94cd7c83845b3d4d86d7402a863d88f7",
+    "src/research/refine_mod_sukhoi_layouts.py": "a0033f62c595b4b5659ccee9776144f6533a2cebb1fca3438f6488a8e0662666"
+  },
+  "python_ast_parsed": [
+    "src/release_tools.py",
+    "src/research/build_runtime_mount_data.py",
+    "src/research/mod_external_runtime_data.py",
+    "src/research/review_mod_external_geometry.py",
+    "src/research/rebalance_mod_sukhoi_pairs.py",
+    "src/research/refine_mod_sukhoi_layouts.py"
+  ],
+  "dependency_files": {
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang++.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\test-python\\lupa\\lua54.cp313-win_amd64.pyd": "2dff1bb749845297321e8fe1693853040b8a5daa2992ddae728b50e4bbc32323",
+    "E:\\AC7_MultiSP\\tools\\pefile.py": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345",
+    "E:\\AC7_MultiSP\\tools\\test-python\\cryptography\\__init__.py": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a"
+  },
+  "protected_files": {
+    "dist/DualSP/bin/DualSP.dll": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "dist/DualSP/cores/1.0.1/DualSP.dll": "ea3c9c17456eae89289621e40225f7d4cc2f192ae051e97725febfddb9ba27af",
+    "dist/DualSP/cores/1.1.0/DualSP.dll": "da449197f3c2ee7a375589ab9475d454d6da72d4419b652c1464d3ce388fa597",
+    "dist/DualSP/cores/2.0/DualSP.dll": "ff21e6818b74446ccc93a2303ccf13d0fd1ef0b9be68df301aecd49fbcaad678"
+  },
+  "reserved_output": {
+    "directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261104-mod-sukhoi-refinement-build",
+    "not_created": true
+  },
+  "compiler_invoked": false,
+  "compiled": false,
+  "lua_syntax_compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "pak_built": false,
+  "installed": false,
+  "game_process_access": false,
+  "pushed_or_uploaded": false,
+  "limitations": [
+    "未实际编译，不能保证编译器零诊断",
+    "未运行测试模块或游戏，动态效果待验证"
+  ]
+}

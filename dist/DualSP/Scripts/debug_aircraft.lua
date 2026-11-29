@@ -80,7 +80,8 @@ function Module.new(deps)
             context.instance:SetPlaneAndSWP(pending.sourceId,pending.sourceWeapon)
             context.instance:SetSelectedPlaneSkinNo(pending.sourceSkin)
             context.instance:SetSelectedPlaneEmblemID(pending.sourceEmblem)
-            assert(context.instance:GetSelectedPlaneID()==pending.sourceId and context.instance:GetSelectedPlaneSWP()==pending.sourceWeapon,
+            assert(context.instance:GetSelectedPlaneID()==pending.sourceId and context.instance:GetSelectedPlaneSWP()==pending.sourceWeapon
+                and context.instance:GetSelectedPlaneSkinNo()==pending.sourceSkin and context.instance:GetSelectedPlaneEmblemID()==pending.sourceEmblem,
                 "原机体选择未恢复")
             self.flight={id=pending.sourceId,profile=deps.copy(pending.sourceProfile),instance=pending.instance,map=pending.map}
         end)
@@ -110,6 +111,31 @@ function Module.new(deps)
         if not valid(dlc)then return nil end
         local checked,owned=pcall(function()return dlc:IsDLCOwned(dlcID)end)
         if checked then return owned==true end
+    end
+    -- 换机与快速任务共用真实皮肤编号、引用冲突及DLC许可检查。
+    function self:skinOptions(entry)
+        local metadata=(deps.catalogue()or{})._compat
+        metadata=metadata and metadata.skin_metadata
+        assert(metadata and metadata.schema==2 and metadata.ready==true,tr("aircraft.information.is.unavailable.see.00661263"))
+        local options,seen={},{}
+        for _,row in ipairs(entry.skins or{})do
+            assert(integer(row.skin_no)and row.skin_no>=0 and row.skin_no<100000,tr("quick.skin_unavailable"))
+            local available=not row.reference_error and type(row.reference)=="string"and row.reference:sub(1,6)=="/Game/"
+            local permitted=self:contentOwned(row.dlc_id)==true
+            local previous=seen[row.skin_no]
+            if previous then
+                previous.available=previous.available and available and previous.reference==row.reference
+                previous.licensed=previous.licensed and permitted
+            else
+                local option={skin_no=row.skin_no,skin_id=row.skin_id,reference=row.reference,available=available==true,licensed=permitted}
+                seen[row.skin_no]=option;options[#options+1]=option
+            end
+        end
+        -- 无0号皮肤行的Addon沿用基础类；坏0号行仍保留禁用，不能覆盖为可用。
+        if not seen[0]then options[#options+1]={skin_no=0,available=true,licensed=true}end
+        for _,option in ipairs(options)do option.reference=nil end
+        table.sort(options,function(left,right)return left.skin_no<right.skin_no end)
+        return options
     end
     function self:refreshOptions(force)
         if not force and os.clock()-self.lastOptions<1 then return end
@@ -152,7 +178,7 @@ function Module.new(deps)
                             if localized then label=localized..label:sub(#name+1);name=localized end
                         end
                         self.options[#self.options+1]={plane_id=id,name=name,label=label,code=info.code,mod=isMod,
-                            purchased=ownedKnown and owned[id]==true or nil,dlc_owned=licensed}
+                            purchased=ownedKnown and owned[id]==true or nil,dlc_owned=licensed,skins=self:skinOptions(info)}
                     end
                 end
             end
@@ -168,7 +194,9 @@ function Module.new(deps)
         if self.pending then allowed=false;reason=tr("restarting.the.mission.and.waiting.996bed6e")end
         if allowed and includeOptions then self:refreshOptions(false)end
         if self.optionsError then allowed=false;reason=self.optionsError end
-        return {protocol=2,session=session,revision=revision,available=allowed==true,reason=reason or "",
+        local skinOK,currentSkin=pcall(function()return deps.context().instance:GetSelectedPlaneSkinNo()end)
+        return {protocol=3,session=session,revision=revision,available=allowed==true,reason=reason or "",
+            current_skin_no=skinOK and integer(currentSkin)and currentSkin>=0 and currentSkin<100000 and currentSkin or -1,
             options=includeOptions and self.options or nil,response=self.response,ack=self.ack,status=self.status,mode="restart",notice=self.notice,error=self.error}
     end
     function self:request(action)
@@ -180,17 +208,22 @@ function Module.new(deps)
         end
         local pending=nil
         local ok,err=pcall(function()
-            assert(action.debug_aircraft_protocol==2,"换机界面协议不匹配")
+            assert(action.debug_aircraft_protocol==3,"换机界面协议不匹配")
             assert(deps.allowed(),"当前不是已启用Mod的单人任务")
             local allowed,reason=deps.canChange();assert(allowed,reason)
             local context=deps.context()
             assert(action.session==context.session and action.revision==context.revision,"任务或兵装已变化，请重新打开调试页")
-            assert(integer(action.target_plane_id)and action.target_plane_id~=context.id,"请选择其他机体")
+            assert(integer(action.target_plane_id),"请选择其他机体")
+            assert(integer(action.target_skin_no)and action.target_skin_no>=0 and action.target_skin_no<100000,tr("quick.skin_unavailable"))
+            assert(action.target_plane_id~=context.id or action.target_skin_no~=context.instance:GetSelectedPlaneSkinNo(),"请选择其他机体")
             self:refreshOptions(true)
             assert(not self.optionsError,self.optionsError)
             local target=nil
             for _,option in ipairs(self.options)do if option.plane_id==action.target_plane_id then target=option end end
             assert(target,"目标不是当前已加载目录中的可用三SP机体")
+            local skin=nil
+            for _,option in ipairs(target.skins)do if option.skin_no==action.target_skin_no then skin=option end end
+            assert(skin and skin.available and skin.licensed,tr("quick.skin_unavailable"))
             for _,path in ipairs({"/Script/Engine.PlayerController:RestartLevel","/Script/Engine.Pawn:GetController",
                 "/Script/Engine.Controller:K2_GetPawn","/Script/Engine.Controller:IsLocalController",
                 "/Script/Engine.Controller:IsLocalPlayerController","/Script/Engine.GameplayStatics:GetGameInstance",
@@ -200,21 +233,22 @@ function Module.new(deps)
             end
             local owner=controller(context,context.plane)
             assert(context.instance:GetSelectedPlaneID()==context.id,"任务机体与原生选择不符")
-            pending={request=action.request,target=target.plane_id,code=target.code,name=target.name,instance=address(context.instance),
+            pending={request=action.request,target=target.plane_id,skin=skin.skin_no,code=target.code,name=target.name,instance=address(context.instance),
                 world=address(context.instance:GetWorld()),map=context.instance:GetWorld():GetFullName(),plane=address(context.plane),
                 sourceId=context.id,sourceWeapon=context.instance:GetSelectedPlaneSWP(),sourceSkin=context.instance:GetSelectedPlaneSkinNo(),
                 sourceEmblem=context.instance:GetSelectedPlaneEmblemID(),sourceProfile=deps.copy(context.profile),started=os.clock()}
             self.pending=pending -- 原生调用可能触发生命周期钩子，先隔离旧兵装和检查点。
+            self.flight=nil -- 同一机体换肤也必须重读实际兵装，不能沿用上次调试的临时方案。
             local restart=deps.prepare()
             assert(type(restart)=="function","换机缺少已核对的暂停交接")
             context.instance:SetPlaneAndSWP(target.plane_id,0) -- 每机原生默认SP，无需购买额外兵装。
-            context.instance:SetSelectedPlaneSkinNo(0)
+            context.instance:SetSelectedPlaneSkinNo(pending.skin)
             assert(context.instance:GetSelectedPlaneID()==target.plane_id and context.instance:GetSelectedPlaneSWP()==0,
                 "原生机体选择没有接受目标机体")
-            assert(context.instance:GetSelectedPlaneSkinNo()==0,"基础涂装没有就绪")
+            assert(context.instance:GetSelectedPlaneSkinNo()==pending.skin,tr("quick.skin_unavailable"))
             self.ack=action.request;self.status="restarting";self.error=nil
             self.notice=tr("restarting.the.mission.waiting.for.492c291f")..target.name..tr("to.spawn.dfae5745")
-            deps.note("DEBUG_AIRCRAFT_RESTART request="..action.request.." from="..context.id.." to="..target.plane_id)
+            deps.note("DEBUG_AIRCRAFT_RESTART request="..action.request.." from="..context.id.." to="..target.plane_id.." skin="..pending.skin)
             if restart(owner)==false then
                 -- 原生关菜单可能跨调度完成，保存唯一事务，等待归还后才发出一次重开。
                 pending.resume=restart;pending.resumeOwner=address(owner)
@@ -264,7 +298,7 @@ function Module.new(deps)
                 assert(address(world)==pending.world and address(context.plane)==pending.plane,
                     "等待暂停归还时原世界或玩家已变化，未重开任务")
                 assert(context.instance:GetSelectedPlaneID()==pending.target and context.instance:GetSelectedPlaneSWP()==0
-                    and context.instance:GetSelectedPlaneSkinNo()==0,"等待暂停归还时目标选择已变化，未重开任务")
+                    and context.instance:GetSelectedPlaneSkinNo()==pending.skin,"等待暂停归还时目标选择已变化，未重开任务")
                 local owner=controller(context,context.plane)
                 assert(address(owner)==pending.resumeOwner,"等待暂停归还时控制器已变化，未重开任务")
                 if pending.resume(owner)~=false then
@@ -285,7 +319,10 @@ function Module.new(deps)
             end
             waiting(pending,"waiting_new_pawn");return true
         end
-        local matched=deps.matches(pawn,pending.code)
+        if context.instance:GetSelectedPlaneID()~=pending.target or context.instance:GetSelectedPlaneSkinNo()~=pending.skin then
+            fail(tr("quick.wrong_skin"),true);return true
+        end
+        local matched=deps.matches(pawn,pending.code) -- 按已冻结的皮肤引用核对真实类父链。
         if not matched then
             -- 旧机已被重新生成，说明该入口未采用目标选择；绝不把GI编号冒充换机成功。
             if pawn.bEnableWeaponInput and not pawn:IsWeaponSystemDisabled()then
@@ -293,7 +330,6 @@ function Module.new(deps)
             end
             waiting(pending,"waiting_target_pawn");return true
         end
-        if context.instance:GetSelectedPlaneID()~=pending.target then fail("重开期间原生机体选择被其他流程改变",true);return true end
         local held=pcall(controller,context,pawn)
         if not held then waiting(pending,"waiting_possession");return true end
         -- 在主循环完成新Pawn身份绑定后才允许兵装初始化。
@@ -309,11 +345,11 @@ function Module.new(deps)
     function self:configured(id,profile)
         if self.flight and self.flight.id==id then self.flight.profile=deps.copy(profile)end
         if self.pending and self.pending.target==id then
-            local name=self.pending.name
+            local name,skin=self.pending.name,self.pending.skin
             local count=1+(profile.b>=0 and 1 or 0)+(profile.c>=0 and 1 or 0)
             self.pending=nil;self.status="applied";self.error=nil
             self.notice=tr("aircraft.change.applied.41f605b6")..name..tr("punctuation.8ce1b17b")..count..tr("sp.weapons.loadout.debugging.is.321c05be")
-            deps.note("DEBUG_AIRCRAFT_APPLIED plane="..id.." request="..self.ack);changed()
+            deps.note("DEBUG_AIRCRAFT_APPLIED plane="..id.." skin="..skin.." request="..self.ack);changed()
         end
     end
     function self:failed(message)if self.pending then fail(message)end end

@@ -57,7 +57,9 @@ def load_mesh(path):
     document = json.loads(path.read_text(encoding='utf-8-sig'))
     if document['ObjectVersion'] != 'VER_UE4_ADDED_SOFT_OBJECT_PATH':
         raise ValueError("仅支持当前 AC7 UE4.18 资源版本")
-    export = next(e for e in document['Exports'] if e['ObjectName'] == path.stem)
+    matches=[e for e in document['Exports'] if e['ObjectName'].casefold()==path.stem.casefold()]
+    if len(matches)!=1:raise ValueError('静态网格名称不唯一或与包名不符')
+    export=matches[0] # UE资源名大小写不敏感；仍要求唯一准确对象。
     cls = export['ClassIndex']
     if cls >= 0 or document['Imports'][-cls-1]['ObjectName'] != 'StaticMesh':
         raise ValueError("只支持 StaticMesh，不处理活动骨架")
@@ -115,6 +117,7 @@ def parse_mesh(raw):
             raise ValueError("要求 float3 位置顶点")
         vertices = r.integer(1, 1_000_000)
         offset, _, _ = r.bulk(12, vertices)
+        position_offset=offset
         points = list(struct.iter_unpack('<3f', raw[offset:offset + vertices*12]))
         if not all(math.isfinite(x) for p in points for x in p):
             raise ValueError("位置顶点不是有限数")
@@ -167,7 +170,7 @@ def parse_mesh(raw):
         for _ in range(len(sections)+1):
             if r.integer() != 0 or r.integer() != 0 or r.unpack('f')[0] != 0:
                 raise ValueError("存在面积采样表，需专门重算")
-        lods.append({'index': index, 'points': points, 'sections': sections, 'buffers': buffers})
+        lods.append({'index': index, 'points': points, 'position_offset': position_offset, 'sections': sections, 'buffers': buffers})
     tail_start = r.pos
     if r.take(2) != b'\x01\x00':
         raise ValueError("距离场标志不符")
@@ -288,7 +291,7 @@ def main():
         recipe = json.loads(args.recipe.read_text(encoding='utf-8'))
         if args.variant:
             recipe = next(x for x in recipe['variants'] if x['name'] == args.variant)
-        if recipe.get('source_asset') != export['ObjectName'] or recipe.get('source_extras_sha256') != digest(raw):
+        if recipe.get('source_asset','').casefold() != export['ObjectName'].casefold() or recipe.get('source_extras_sha256') != digest(raw):
             raise ValueError("配方与原始资源身份或摘要不符")
         name = recipe['name']
         if not re.fullmatch(r'MSP_[A-Za-z0-9_]+', name) or name in document['NameMap']:
@@ -300,7 +303,7 @@ def main():
         target['ObjectName'] = name
         source_name = export['ObjectName']
         # 自身包名与导出名改为独立路径；材质、其他导入和子对象引用保持原样。
-        old_paths = [n for n in clone['NameMap'] if n.endswith('/'+source_name)]
+        old_paths = [n for n in clone['NameMap'] if n.casefold().endswith('/'+source_name.casefold())]
         if len(old_paths) != 1:
             raise ValueError("无法唯一确认源资产自身包路径")
         package = '/Game/AC7MultiSP/Research/'+name
@@ -337,8 +340,13 @@ def main():
             original_exp = args.source_json.with_suffix('.uexp')
             original_encoded = encode_ac7_pair(original_asset.read_bytes(), original_exp.read_bytes(), key, source_name)
             encrypted_source = original_asset.parent.parent/original_asset.name
-            if original_encoded != (encrypted_source.read_bytes(), encrypted_source.with_suffix('.uexp').read_bytes()):
+            source_pair = (encrypted_source.read_bytes(), encrypted_source.with_suffix('.uexp').read_bytes())
+            # Mod原包可以直接保存标准UE4资源；仍逐字节核对原对，再为独立副本生成AC7编码。
+            source_plain = source_pair[0][:4] == struct.pack('<I', 0x9E2A83C1)
+            expected_source = (original_asset.read_bytes(), original_exp.read_bytes()) if source_plain else original_encoded
+            if expected_source != source_pair:
                 raise ValueError('未能逐字节复原原生编码，停止生成 AC7 副本')
+            report['source_plain_ue4'] = source_plain
             encoded = output/'encoded'
             encoded.mkdir()
             payload = encode_ac7_pair(asset.read_bytes(), asset.with_suffix('.uexp').read_bytes(), key, name)

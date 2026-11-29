@@ -1,0 +1,10 @@
+{
+  "version": "2.28.0",
+  "date": "2026-11-29",
+  "author_feedback": "测试没问题。",
+  "delivery": "evidence/2.28.0-delivery-20261129.json",
+  "basis": "作者在收到本次2.28.0 EXE、通用ZIP及网页材料后反馈测试没问题。",
+  "scope": "作者未逐项说明测试场景或结果；不据此推定所有机型、异常恢复、性能、安装方式或线上部署已逐项验收。",
+  "publication_confirmed": false,
+  "independently_verified": false
+}

@@ -115,7 +115,10 @@ void aircraftBayBind(const Command& command) noexcept {
            mountName(read<Addr>(state.animation.address+0x20))!="/Game/Blueprint/Player/Body/"+body+"_AnimBP") {
             state.ignored=true;return; // 同名Pawn的原版/其他替换资源不取得Fenrir等白名单资格。
         }
-        state.activator=mountIdentity(command.activator);
+        require(read<Addr>(command.plane+0x11a8)==command.activator,"舱门：激活器不属于当前机体");
+        state.plane=mountRetainedIdentity(command.plane);
+        attempted.player=compatibilityIdentity(state.plane);
+        state.activator=mountRetainedIdentity(command.activator);
         state.world=mountIdentity(mountOuterWorld(command.plane));
         attempted.activator=compatibilityIdentity(state.activator);attempted.owner=compatibilityIdentity(state.world);
         state.count=session.count;state.configs=session.configs;

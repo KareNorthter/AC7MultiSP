@@ -1,0 +1,19 @@
+{
+  "version": "2.27.1 beta7",
+  "date": "2026-11-06",
+  "source_commit": "a7735c425d7de82613f23e131943ed70d7285372",
+  "build_directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261106-2.27.1-beta7-build",
+  "stage": "final_release_manifest_validation",
+  "reason": "EXE为282759168字节，超过最终发布清单沿用的256 MiB单成员上限；密钥及包内签名/摘要正常。",
+  "exe": {
+    "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261106-2.27.1-beta7-build\\delivery\\AC7MultiSP_Installer.exe",
+    "size": 282759168,
+    "sha256": "18564332adcfdd01f92bd6ad998d34639dffe8fee6c1d2abccbda9cf70eb4898"
+  },
+  "build_receipt_sha256": "17eb0a424b9e3038de0d6834ff13d6da4eac32af3f742ce66bed4444e373391a",
+  "exe_receipt_sha256": "37b0035d68fa4ebcd44ebb2503eaafa1aba6b59f0a145ec7675e17803bcd7619",
+  "release_manifest_created": false,
+  "deliverable": false,
+  "preserved_unchanged": true,
+  "next": "仅release用途单成员上限调整为512 MiB，content/bundle仍256 MiB、总量仍1 GiB；Python和C#同源规则，使用全新build-r2目录重建，不修改失败输出。"
+}

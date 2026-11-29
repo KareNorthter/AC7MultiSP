@@ -1,0 +1,948 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "39c6107b982518f187e626db7853e34c1a81a05ffe67089c10f4be892e14dbb4",
+  "rows": [
+    {
+      "code": "fck1",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1_s01",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1_s01",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1_s01",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "fck1_s01",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [
+        {
+          "kind": 2,
+          "pool": 0,
+          "socket": 2
+        },
+        {
+          "kind": 2,
+          "pool": 0,
+          "socket": 7
+        }
+      ],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        4
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 6,
+      "counts": [
+        0,
+        0,
+        4
+      ],
+      "borrowed": [
+        {
+          "kind": 1,
+          "pool": 0,
+          "socket": 3
+        },
+        {
+          "kind": 1,
+          "pool": 0,
+          "socket": 4
+        }
+      ],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 7,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [
+        {
+          "kind": 1,
+          "pool": 0,
+          "socket": 3
+        },
+        {
+          "kind": 1,
+          "pool": 0,
+          "socket": 4
+        }
+      ],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active",
+      "mask": 3,
+      "counts": [
+        2,
+        4,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active",
+      "mask": 5,
+      "counts": [
+        1,
+        0,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active",
+      "mask": 6,
+      "counts": [
+        0,
+        4,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active",
+      "mask": 7,
+      "counts": [
+        1,
+        4,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active_s01",
+      "mask": 3,
+      "counts": [
+        2,
+        4,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active_s01",
+      "mask": 5,
+      "counts": [
+        1,
+        0,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active_s01",
+      "mask": 6,
+      "counts": [
+        0,
+        4,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "active_s01",
+      "mask": 7,
+      "counts": [
+        1,
+        4,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25a",
+      "mask": 3,
+      "counts": [
+        4,
+        40,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25a",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        4
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25a",
+      "mask": 6,
+      "counts": [
+        0,
+        40,
+        4
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25a",
+      "mask": 7,
+      "counts": [
+        2,
+        40,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25b",
+      "mask": 3,
+      "counts": [
+        4,
+        20,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25b",
+      "mask": 5,
+      "counts": [
+        6,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25b",
+      "mask": 6,
+      "counts": [
+        0,
+        30,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "su25b",
+      "mask": 7,
+      "counts": [
+        2,
+        20,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e",
+      "mask": 7,
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s01",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s01",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s01",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s01",
+      "mask": 7,
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s02",
+      "mask": 3,
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s02",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s02",
+      "mask": 6,
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    },
+    {
+      "code": "f05e_s02",
+      "mask": 7,
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "borrowed": [],
+      "cross_rack_contacts": [],
+      "inherited_provider_mount_contacts": [],
+      "fixed_gunpod_volume_overlaps": [],
+      "targeting_pod_volume_overlaps": [],
+      "requested_launch_envelope_overlaps": [],
+      "sampled_launch_contacts": []
+    }
+  ],
+  "active_support": [
+    {
+      "code": "active",
+      "mask": 5,
+      "rack_touches_wing": true,
+      "weapon_body_contacts": [],
+      "native_sockets_unchanged": true,
+      "mgp_indices": [
+        0
+      ],
+      "lagm_indices": [
+        1
+      ]
+    },
+    {
+      "code": "active",
+      "mask": 7,
+      "rack_touches_wing": true,
+      "weapon_body_contacts": [],
+      "native_sockets_unchanged": true,
+      "mgp_indices": [
+        0
+      ],
+      "lagm_indices": [
+        1
+      ]
+    },
+    {
+      "code": "active_s01",
+      "mask": 5,
+      "rack_touches_wing": true,
+      "weapon_body_contacts": [],
+      "native_sockets_unchanged": true,
+      "mgp_indices": [
+        0
+      ],
+      "lagm_indices": [
+        1
+      ]
+    },
+    {
+      "code": "active_s01",
+      "mask": 7,
+      "rack_touches_wing": true,
+      "weapon_body_contacts": [],
+      "native_sockets_unchanged": true,
+      "mgp_indices": [
+        0
+      ],
+      "lagm_indices": [
+        1
+      ]
+    }
+  ],
+  "fck_fixed_qaam": [
+    {
+      "pool": 1,
+      "remaining_triangles_at_qaam_tips": 0
+    },
+    {
+      "pool": 2,
+      "remaining_triangles_at_qaam_tips": 0
+    }
+  ],
+  "su25_fixed_pods": [
+    {
+      "bounds": [
+        [
+          -12.793540954589844,
+          -22.360511779785156,
+          -6.2836079597473145
+        ],
+        [
+          21.27773666381836,
+          -18.26162338256836,
+          -1.0368480682373047
+        ]
+      ],
+      "triangles": 551
+    },
+    {
+      "bounds": [
+        [
+          -12.793539047241211,
+          18.261659622192383,
+          -6.283601760864258
+        ],
+        [
+          21.27773666381836,
+          22.360544204711914,
+          -1.0368417501449585
+        ]
+      ],
+      "triangles": 551
+    }
+  ],
+  "disabled_profiles": [
+    "f18b3",
+    "f18b3_s01",
+    "f18b3_s07",
+    "f18b3_s08",
+    "f18b3_s09",
+    "f18b3_s10"
+  ],
+  "boundary": "参考姿态LOD0；机炮吊舱按完整紧包围容积，非仅表面相交；AA离架包络为前移[-1,20]/下移[0,10]、侧向0.25余量，离散三角面补核不等于游戏轨迹。贴翼接触只允许支撑架，不允许弹体碰机身。",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "date": "2026-11-05",
+  "status": "observed_contract_source_fix_not_compiled",
+  "observation": {
+    "pid": 28916,
+    "version": "2.27.1 beta4",
+    "plane_class": "AcePlayerPawn_su37u_C",
+    "plane_index": 137354,
+    "plane_serial": 98068,
+    "controller_pawn_backreference_verified": true,
+    "pool_counts": [
+      4,
+      4,
+      6
+    ],
+    "pool": 1,
+    "parent": "SWP2",
+    "rack_mesh": "su37u_SWP2_SM",
+    "sockets": [
+      "sp21",
+      "sp22",
+      "sp23",
+      "sp24"
+    ],
+    "actual_mesh": "w_bullet_SM",
+    "actual_package": "/Game/Vehicles/Weapons/w_bullet/w_bullet_SM",
+    "process_access_rights": "0x410",
+    "process_write": false,
+    "game_functions_called": false
+  },
+  "raw_snapshot": {
+    "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\su37u-flight-paused-r1.json",
+    "sha256": "9f17749b68a6229fce80595923d9be676b7a41e972a9eb35b487c7997afd5afd",
+    "collector": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su37u-model-fallback\\capture_su37u.py",
+    "collector_sha256": "9db03282642fed6d6aacd848ccd4c8cbe8186a793ad360a53e83354f79c8143d"
+  },
+  "runtime_override": {
+    "native_code": "su37u",
+    "profile_codes": [
+      "su37u",
+      "su37u_s01",
+      "su37u_s11",
+      "su37u_s12"
+    ],
+    "exact_pawn_classes": 14,
+    "pool": 1,
+    "weapon_class": "plwp_hgp_x0_C",
+    "weapon_package": "/Game/Blueprint/Weapons/Player/Base/plwp_hgp_x0",
+    "rack": "su37u_SWP2_SM",
+    "rack_package": "/Game/Vehicles/Aircraft/su37u/su37u_SWP2_SM",
+    "source_mesh": "w_hgp_bullet_SM",
+    "source_mesh_package": "/Game/Vehicles/Weapons/w_hgp_bullet/w_hgp_bullet_SM",
+    "sockets": [
+      "sp21",
+      "sp22",
+      "sp23",
+      "sp24"
+    ],
+    "persistent_mesh_alternatives": [
+      {
+        "mesh": "w_bullet_SM",
+        "mesh_package": "/Game/Vehicles/Weapons/w_bullet/w_bullet_SM"
+      }
+    ]
+  },
+  "finding": "现场四个HGP持久组件均为通用w_bullet_SM；原表以投射物w_hgp_bullet_SM要求同一持久池，直接触发回退。先前HangarMeshOverride推测未被此次现场支持。",
+  "boundaries": {
+    "scope": "只增加Su-37U四套准确布局中同一HGP池的已核网格/包别名，保留原投射物来源与原网格准入",
+    "not_changed": [
+      "实际弹丸",
+      "伤害/射速",
+      "弹药/装填",
+      "挂点/布局",
+      "派生资源",
+      "其他机体"
+    ],
+    "same_path_weapon_override": "其他包也使用同名HGP类；本次未确认实际CDO及加载提供者，不把模型池占位采样当作实际弹丸或游戏效果相同的证据",
+    "secondary_read": "玩家离开原任务后未再找到HGP默认对象；无有效CDO现场，不重复请求换机",
+    "compiled": false,
+    "tests_written": false,
+    "tests_run": false,
+    "installed": false,
+    "runtime_fix_verified": false
+  },
+  "pre_change_head": "94a2a933fa8e5879c5ebc4a119a9d1461f401ed5",
+  "static_review": {
+    "only_changed_groups": [
+      "su37u/SWP2",
+      "su37u_s01/SWP2",
+      "su37u_s11/SWP2",
+      "su37u_s12/SWP2"
+    ],
+    "profile_count": 93,
+    "resource_count": 200,
+    "layout_and_projectile_sources_preserved": true,
+    "lua_assets_preserved": true,
+    "previous_pose_fixes_preserved": true,
+    "protected_core_sha256": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "source_sha256": {
+      "src/mount_expansion.hpp": "fc4620b1a995d6630d7a8e242b41f9c688fefe80eec31835914b8f261efb87f1",
+      "src/mount_expansion_data.hpp": "91b96832f9e4cc6c91e095469b25a0b932b9ff6d80aa16da3129a7d8cb338f9c",
+      "src/research/mod_next_runtime_data.py": "ae37f7764e630db2e02350163c7f77d4b7c665a25247408f73e4a81600580425",
+      "src/release_tools.py": "4e28cce57aaa42b084c3227e78fefcc9f8c7ecbc319c1faf835758aec51d7fb8"
+    }
+  }
+}

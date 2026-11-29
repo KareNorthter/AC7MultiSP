@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "99e4b650b46f08111352f66bfbcc86abecd354c4156d90ef4433864e5e00771f",
+  "f15m": [
+    {
+      "code": "f15n2",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        6
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2",
+      "mask": 6,
+      "counts": [
+        0,
+        4,
+        6
+      ],
+      "hvaa_rear_only": null,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        6
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s01",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        6
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s01",
+      "mask": 6,
+      "counts": [
+        0,
+        4,
+        6
+      ],
+      "hvaa_rear_only": null,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s01",
+      "mask": 7,
+      "counts": [
+        2,
+        2,
+        6
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s08",
+      "mask": 5,
+      "counts": [
+        2,
+        0,
+        12
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s08",
+      "mask": 6,
+      "counts": [
+        0,
+        4,
+        14
+      ],
+      "hvaa_rear_only": null,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    },
+    {
+      "code": "f15n2_s08",
+      "mask": 7,
+      "counts": [
+        2,
+        4,
+        6
+      ],
+      "hvaa_rear_only": true,
+      "cross_weapon_aabb_overlaps": [],
+      "agm_self_contacts": [],
+      "cross_rack_contacts": []
+    }
+  ],
+  "fck1": [
+    {
+      "pool": 0,
+      "asset": "MSP_mod_fck1_no_tank_p0_feedback1",
+      "removed_fuel_shells": [
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -0.6526985168457031,
+              -3.297884464263916,
+              -12.751241683959961
+            ],
+            [
+              41.72157669067383,
+              3.2978873252868652,
+              -6.1554718017578125
+            ]
+          ],
+          "fully_hidden": true
+        },
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -10.866262435913086,
+              -25.655548095703125,
+              -8.157971382141113
+            ],
+            [
+              31.508014678955078,
+              -19.059778213500977,
+              -1.5622013807296753
+            ]
+          ],
+          "fully_hidden": true
+        },
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -10.866262435913086,
+              19.059778213500977,
+              -8.157963752746582
+            ],
+            [
+              31.508014678955078,
+              25.655548095703125,
+              -1.5621939897537231
+            ]
+          ],
+          "fully_hidden": true
+        }
+      ]
+    },
+    {
+      "pool": 1,
+      "asset": "MSP_mod_fck1_no_tank_p1_feedback1",
+      "removed_fuel_shells": [
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -10.866262435913086,
+              -25.655548095703125,
+              -8.157971382141113
+            ],
+            [
+              31.508012771606445,
+              -19.059778213500977,
+              -1.5622013807296753
+            ]
+          ],
+          "fully_hidden": true
+        },
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -10.866262435913086,
+              19.059778213500977,
+              -8.157963752746582
+            ],
+            [
+              31.508012771606445,
+              25.655548095703125,
+              -1.5621939897537231
+            ]
+          ],
+          "fully_hidden": true
+        }
+      ]
+    },
+    {
+      "pool": 2,
+      "asset": "MSP_mod_fck1_no_tank_p2_feedback1",
+      "removed_fuel_shells": [
+        {
+          "triangles": 1200,
+          "bounds": [
+            [
+              -0.6526985168457031,
+              -3.297884464263916,
+              -12.751241683959961
+            ],
+            [
+              41.72157669067383,
+              3.2978873252868652,
+              -6.1554718017578125
+            ]
+          ],
+          "fully_hidden": true
+        }
+      ]
+    }
+  ],
+  "disabled_profiles": [
+    "f08e",
+    "f08e_s01"
+  ],
+  "boundary": "LOD0参考姿态；油箱原完整部件逐面移除，非动态净空或实机验证",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

@@ -1,0 +1,105 @@
+{
+  "version": "2.27.1 beta7",
+  "channel": "candidate",
+  "date": "2026-11-06",
+  "source_commit": "694c22a9f90851b8c908cdd3fc909ec518891cb4",
+  "source_intake": "evidence/2.27.1-beta7-source-integration.json",
+  "research_sources": {
+    "models": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "630c54b9455981d5d441499726775761fef79390",
+      "new_commits": [
+        "3e2388b375989f3b28d1ab3a7314c77bc4b876bd",
+        "630c54b9455981d5d441499726775761fef79390"
+      ]
+    },
+    "skin_numbering": {
+      "thread": "01a1aeb1-a367-7440-a536-8348b7464baf",
+      "commit": "f125e08450a0308d843cfe3504ae41f0840e4ff2",
+      "exact_files": {
+        "src/quick_mission_panel.hpp": "06fae5644ff45af8ddd57f6f6c43c40814a81e6cdd074a15512dce988aa270ac",
+        "docs/user/interface/game.zh-CN.json": "b18bfb4f2e425594b104d947f0bd8ea5f3fd650862f9e956eed115a22df832ed",
+        "docs/user/interface/game.en.json": "8fef2712f44a4f370f7e3808358ed4f9ebd8026dec73aaf1a1ccbbe4a1c5ea4a",
+        "dist/DualSP/Scripts/user_texts.lua": "e132821682447bfc64bbb0b3049e363d990ad57cb712e1e4d5e27c968289a4b3",
+        "src/generated/user_texts.hpp": "31edbf74eb67d3e9500d62aa835eff6ff67c42d90ae61732bed5b3370f7ad65a"
+      }
+    }
+  },
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta7\\AC7MultiSP_Installer_2.27.1_beta7.exe",
+  "sha256": "e604c79d5f73d75c77d383ee197a61e9b24e7282560a3bb4609bbb8f9ec020bf",
+  "size": 282759168,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261106-2.27.1-beta7-build-r2\\delivery-receipt.json",
+  "build_receipt_sha256": "3a5b6a48bd0bf93fea2d54e765cae72d34a7f6f34f283a5d073772347d23b63f",
+  "author_signing": {
+    "release_id": "6e44478076524257b6c629ff596c9b49",
+    "release_verified": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "frozen_sources_match": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_player_documents_unchanged_and_packaged_exact": true,
+    "installer_bundle_logic_preserved": true,
+    "release_limit_fix_frozen": true,
+    "candidate_version_verified": true,
+    "mount_assets": 233,
+    "mount_members": 466,
+    "mount_pak_independently_read_back": true,
+    "all_previous217_resources_unchanged": true,
+    "debug_aircraft_protocol_v3_export_verified": true,
+    "protected_core_unchanged": true,
+    "copied_exe_matches": true,
+    "actual_exe_csharp_release_verifier_passed": true
+  },
+  "combined_table": {
+    "records": 93,
+    "active_layouts": 85,
+    "combination_decisions": 595,
+    "native_fallback_decisions": 4,
+    "assets": 233,
+    "members": 466,
+    "sha256": "f8a2b603e4c72d3c6543a7746735be628be1c6a6a7407d8d7d001459005fd677"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "changes": [
+    "J-15T第二套第7/8/10号皮肤，含LASM的混挂改借等位LAAM静态组件。",
+    "清除F-CK-1C挂架内嵌固定QAAM，保留独立弹体库存显隐。",
+    "Su-25TM1 UGB恢复原生位置并避开自带机炮；三SP的4AGM减为两枚。",
+    "Su-25TM2含SFFS的混挂统一两枚，调整完整炮舱/火箭巢分区。",
+    "ACTIVE含MGP+LAGM时左原生MGP、右原生LAGM，取消移点和额外姿态刷新。",
+    "F/A-18C第8/12号调整空空弹离架净空，第9至11号SAAM改外翼；第12号LASM+UGB双挂保四枚UGB。",
+    "F-5E含QAAM的混挂采用外侧一对；F/A-18E Block III模型方案封存。",
+    "任务内换机与快速任务皮肤显示为内部SkinNo+1，请求和配置仍用原编号；具体名称未接入。"
+  ],
+  "manual_checklist_file_added": false,
+  "manual_checklist_delivered_in_chat": true,
+  "tests_run": false,
+  "installed": false,
+  "game_operated": false,
+  "pushed": false,
+  "uploaded": false,
+  "limits": "J-15T显示停留根因未完全确证，新静态承载及所有飞行反馈修订仍待游戏复核；TM2 SFFS实际投放偏移未确证修复，皮肤具体名称尚无可靠映射。 本轮完整构建与包内核对不代替游戏验收。",
+  "delivery_limit_fix": {
+    "failure_receipt": "evidence/2.27.1-beta7-build-failure.json",
+    "files": [
+      "src/author_signing.py",
+      "src/delivery/setup/AuthorSignature.cs"
+    ],
+    "release_member_limit": 536870912,
+    "content_bundle_member_limit": 268435456,
+    "total_limit": 1073741824,
+    "fresh_output": "E:/AC7_MultiSP/Temp/tasks/20261106-2.27.1-beta7-build-r2"
+  },
+  "previous_failed_output_preserved": true
+}

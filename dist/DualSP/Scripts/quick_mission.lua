@@ -55,27 +55,6 @@ function Module.new(deps)
     local function license(dlc)
         return deps.aircraft:contentOwned(dlc)==true
     end
-    local function skinOptions(entry)
-        local options,seen={},{}
-        for _,row in ipairs(entry.skins or{})do
-            assert(integer(row.skin_no,0,99999),"皮肤目录编号无效")
-            local available=not row.reference_error and type(row.reference)=="string"and row.reference:sub(1,6)=="/Game/"
-            local permitted=license(row.dlc_id)
-            local previous=seen[row.skin_no]
-            if previous then
-                previous.available=previous.available and available and previous.reference==row.reference
-                previous.licensed=previous.licensed and permitted
-            else
-                local option={skin_no=row.skin_no,skin_id=row.skin_id,reference=row.reference,available=available==true,licensed=permitted}
-                seen[row.skin_no]=option;options[#options+1]=option
-            end
-        end
-        -- 原生0号是既有快速入口使用的基础皮肤；缺少额外皮肤行的Addon仍可用基础类核对。
-        if not seen[0]then options[#options+1]={skin_no=0,available=true,licensed=true}end
-        for _,option in ipairs(options)do option.reference=nil end -- 路径只用于冲突核对，不把长路径重复发布给F6。
-        table.sort(options,function(left,right)return left.skin_no<right.skin_no end)
-        return options
-    end
     function self:busy()return self.pending~=nil end
     function self:waiting()return self.pending and self.pending.stage~="weapons"end
     function self:startup()
@@ -150,7 +129,7 @@ function Module.new(deps)
             for _,option in ipairs(deps.aircraft.options)do
                 local entry=deps.catalogue()[tostring(option.plane_id)]
                 if entry and entry.supported and type(entry.weapons)=="table"and #entry.weapons==3 then
-                    self.planes[#self.planes+1]={plane_id=option.plane_id,label=option.label,code=option.code,weapons=WeaponNames.catalogueOptions(entry),dlc_id=entry.dlc_id,skins=skinOptions(entry)}
+                    self.planes[#self.planes+1]={plane_id=option.plane_id,label=option.label,code=option.code,weapons=WeaponNames.catalogueOptions(entry),dlc_id=entry.dlc_id,skins=option.skins}
                 end
             end
             self.dataError=nil

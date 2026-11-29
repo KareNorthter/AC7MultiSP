@@ -1,0 +1,54 @@
+{
+  "version": "2.27.1 beta1",
+  "date": "2026-11-01",
+  "baseline": "64a552f9674fae90af581dd37e910aa906e5233e",
+  "source_thread": "01a18c61-9193-7230-85fa-511f9a112400",
+  "source_branch": "codex/research-double-trigger-m15",
+  "source_worktree": "E:/AC7_MultiSP/Temp/worktrees/double-trigger-m15",
+  "source_commit": "fe9ccb15019c223478ce71f3e2308b9d74a22b42",
+  "received_runtime_files": {
+    "src/aircraft_bay_animation.hpp": "f80079c5d262e2765fb9c32eb523bb78caa0c4c9484d1a4a5c75eba03db8c42c",
+    "src/local_mount.hpp": "d5f2bca1974a5addce3c1adab99d27825d68f70abce4444cc51018f4f83a1527",
+    "src/mount_preview.hpp": "8f4f86bff5a7eeaa180b6a87ed1dd1da4a05d4eed3b828d611d4a866e4225724",
+    "src/native_weak_identity.hpp": "4238aa877873f9cfae38a91cd9be1c9afb8f68e02b931b7bf63ac347c7988c5c",
+    "src/su30sm_fixed_mount.hpp": "4aa430daf8a02a31b799d5d3a31f7a204e0ff8b63ef87639e054da2f51ea5cf2"
+  },
+  "native_fingerprints_match_evidence": {
+    "0xbd9030": {
+      "size": 59,
+      "sha256": "7c622b054070582009bfe1e28fc7cb363c4e577a67bb5e9a4203f00b4dc26854"
+    },
+    "0xbda870": {
+      "size": 151,
+      "sha256": "ba162b7f46e923adb6aa8df6a938a4cf84624c148cd583e078b8360748d6a6f2"
+    },
+    "0xbe2ee0": {
+      "size": 108,
+      "sha256": "2e52648341855b2c4e6b908bca79bd90c5573ddbf44d477c16a2cf1928cb2d0e"
+    }
+  },
+  "documents_unchanged": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "changelog_author_choice": "本次保留现有更新日志",
+  "scope": "完整接收fe9ccb1的五项运行源码及对应挂载正文、研究/证据索引；基线为已发布2.27.0，正式版本仍保持2.27.0，仅候选元数据为2.27.1 beta1。",
+  "changes": [
+    "首次保存玩家/激活器身份前，零序列号经已核对的原生弱引用接口取得正值；保持地址、索引、序列号及销毁标记校验。",
+    "局部姿态失败保留首个原因及阶段，在后续维护阶段记录日志。",
+    "同一机体实例的模型故障不能通过模型开关、任务重绑或补给预览清除；正常新实例可重新准入。"
+  ],
+  "checks": {
+    "source_runtime_bytes_identical": true,
+    "three_full_native_function_fingerprints_match": true,
+    "player_documents_preserved": true
+  },
+  "authorization": "作者要求合并该聊天，作为2.27.1 beta1并提供EXE安装包；明确保留现有更新日志。",
+  "limits": "修订为通用模型绑定候选，并非仅Double Trigger启用时运行；编译或签名通过不证明合作/无合作Mod、机库/补给/检查点或性能全部通过。未授权安装、操作游戏、测试模块、推送或上传。"
+}

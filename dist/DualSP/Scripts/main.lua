@@ -138,7 +138,7 @@ local overlay=loadExport("dualsp_overlay_start","DualSPUI.dll")
 local managementProtocol=loadExport("dualsp_management_supported","DualSPUI.dll")
 local shortcutProtocol=loadExport("dualsp_shortcuts_supported","DualSPUI.dll") -- 可配置组合键须搭配新UI。
 local debugLoadoutProtocol=loadExport("dualsp_debug_loadout_supported","DualSPUI.dll") -- 调试扩展须与界面成套安装。
-loadExport("dualsp_debug_aircraft_supported","DualSPUI.dll") -- 换机独立子协议，不改变现有管理设置。
+loadExport("dualsp_debug_aircraft_v3_supported","DualSPUI.dll") -- 换机皮肤子协议3，拒绝旧界面静默回退0号皮肤。
 loadExport("dualsp_quick_mission_v3_supported","DualSPUI.dll") -- 多SP/皮肤预设、原生核心与F6子协议3须成套。
 local debugLoadoutReady=loadExport("dualsp_debug_loadout_ready") -- 重建前只读检查正在飞行的武器。
 local debugFixedMount=loadExport("dualsp_debug_fixed_mount")
@@ -493,7 +493,8 @@ ensureMountAssets=function(code,sourcePlane,retry,profile)
     if profile then
         mask=0
         for _,field in ipairs({"a","b","c"})do if profile[field]>=0 then mask=mask | (1 << profile[field])end end
-        if mask&(mask-1)==0 then return true end -- 原生单挂不替换派生网格，也不预加载其他组合。
+        -- Su-27M单LGPB也需双枚机腹的分区挂架；其余单挂保持原生预加载边界。
+        if mask&(mask-1)==0 and not(code=="su27m"and mask==2)then return true end
     end
     local status=mountAssetStatus[code]or {};mountAssetStatus[code]=status
     if mountAssetFailureOwner[code]~=owner then
@@ -1383,11 +1384,13 @@ aircraftDebug=dofile(root.."Scripts/debug_aircraft.lua").new{
         local ok,err=nativeRuntimeGate(0);assert(ok,err)
         ok,err=nativeRuntimeGate(1);assert(ok,err)
         resetCheckpointState();resetFlightTracking()
-        local targetId,targetWeapon,resumeRequestedAt=nil,nil,nil
+        local targetId,targetWeapon,targetSkin,resumeRequestedAt=nil,nil,nil,nil
         local restartIssued=false
         return function(owner)
             assert(not restartIssued,"换机重开请求已发出，拒绝重复执行")
-            if not targetId then targetId,targetWeapon=instance:GetSelectedPlaneID(),instance:GetSelectedPlaneSWP()end
+            if not targetId then
+                targetId,targetWeapon,targetSkin=instance:GetSelectedPlaneID(),instance:GetSelectedPlaneSWP(),instance:GetSelectedPlaneSkinNo()
+            end
             if fromNativePause then
                 -- 仅明确换机才消费原生暂停菜单；普通关闭F6仍保留原菜单和暂停。
                 if not resumeRequestedAt then
@@ -1411,7 +1414,8 @@ aircraftDebug=dofile(root.."Scripts/debug_aircraft.lua").new{
                 end
                 note("DEBUG_AIRCRAFT_NATIVE_MENU_RESUMED world="..pause.world)
             end
-            assert(instance:GetSelectedPlaneID()==targetId and instance:GetSelectedPlaneSWP()==targetWeapon,
+            assert(instance:GetSelectedPlaneID()==targetId and instance:GetSelectedPlaneSWP()==targetWeapon
+                and instance:GetSelectedPlaneSkinNo()==targetSkin,
                 "关闭暂停菜单时目标机体选择已变化，未重开任务") -- 原生关菜单可能同步回调，不能让它撤回已核对的目标。
             -- 原生菜单已恢复后，重开失败交给外层恢复原机体选择；不能只用SetGamePaused(true)伪造旧菜单。
             restartIssued=true;owner:RestartLevel()
@@ -2135,7 +2139,7 @@ local function tick()
             weaponPresentation:reset()
             selectionAudio(0,0) -- 恢复前先隔离原生初始化提示。
             applyFixedMountSetting()
-            native("checkpoint_restore") -- 恢复快照自己的槽数、映射、弹药和冷却。
+            native("checkpoint_restore") -- 恢复检查点方案及各槽满载队列。
             instance:SetPlaneAndSWP(planeId,currentProfile.a)
             debugProfileActive=checkpointDebugProfile
             if not debugProfileActive then config.profiles[tostring(planeId)]=copyProfile(currentProfile);saveConfig()end
@@ -2255,9 +2259,14 @@ RegisterHook("/Script/Nimbus.Mission:OnStartNextPhaseHandler",function()end,func
 end)
 RegisterHook("/Script/Nimbus.PlayerPlane:RestoreWeaponFromCheckpoint",function()end,function(ctx)
     if not runtimeModEnabled then return end
-    if aircraftDebug:busy()then return end
+    if errorText or aircraftDebug:busy()then return end
     if not syncRuntime()or runtimeReason=="mission13_fixed_sp"then return end
     if configured and valid(plane)and ctx:get():GetAddress()==plane:GetAddress()then
+        if checkpointPending then
+            errorText="检查点保存尚未完成，无法确定重开方案，请退出任务 / Checkpoint capture is pending; the restart loadout is uncertain. Exit the mission."
+            note("CHECKPOINT_RESTORE_CAPTURE_PENDING "..errorText)
+            return
+        end
         releaseMountPreview(0) -- 重试不能继承补给候选的视觉上下文。
         -- 检查点重试中止尚未完成的返航草稿，恢复已捕获方案。
         if supplySession then nativeSupply:reset{clearError=false,releaseInput=false};ownSupplyInput(false);supplySession=nil;note("RESUPPLY_CANCELLED_CHECKPOINT")end

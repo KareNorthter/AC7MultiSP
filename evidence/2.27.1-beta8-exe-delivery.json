@@ -1,0 +1,111 @@
+{
+  "version": "2.27.1 beta8",
+  "channel": "candidate",
+  "date": "2026-11-07",
+  "source_commit": "adc622a53f6e05b0abccf4307654498122fee8c5",
+  "source_intake": "evidence/mod-f18c-x49-source-integration-20261106.json",
+  "research_sources": {
+    "x49_osl": {
+      "thread": "01a171a1-28f2-7202-b724-8f05cb28bed5",
+      "commit": "139d77137179c29eae107c15c6b99737bf3c90ac"
+    },
+    "f18c_racks": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "41ca9912a9c00df861f0d69a6adc917e4a3679ae"
+    }
+  },
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta8\\AC7MultiSP_Installer_2.27.1_beta8.exe",
+  "sha256": "6bf514070d9dbe0879fe76c5c9d327e4e99c6b0bba388b18d36ac2b2aaf8a078",
+  "size": 289046016,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261107-2.27.1-beta8-build\\delivery-receipt.json",
+  "build_receipt_sha256": "44043d8c490bca27f099c180cf0d38a2a13948b39f4e4a980929d7e75d9b23d9",
+  "author_signing": {
+    "release_id": "169fd93bc8a648259f3e9f9cff38f9d1",
+    "release_verified": true,
+    "actual_exe_csharp_release_verifier_passed": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "frozen_sources_match": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_player_documents_unchanged_and_packaged_exact": true,
+    "installer_bundle_logic_preserved": true,
+    "release_limit_fix_frozen": true,
+    "candidate_version_verified": true,
+    "mount_assets": 236,
+    "mount_members": 472,
+    "mount_pak_independently_read_back": true,
+    "all_previous233_resources_unchanged": true,
+    "debug_aircraft_protocol_v3_export_verified": true,
+    "protected_core_unchanged": true,
+    "copied_exe_matches": true
+  },
+  "combined_table": {
+    "matches_source_except_verified_f22_geometry": true,
+    "layout_change_scope": [
+      {
+        "code": "f18c_s07",
+        "mask": 3
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 5
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 6
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 7
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 3
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 5
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 6
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 7
+      }
+    ],
+    "records": 93,
+    "active_layouts": 85,
+    "combination_decisions": 595,
+    "assets": 236,
+    "members": 472,
+    "sha256": "a192c7cde82028f488fa30cad1b7e17180c026ee682b763601754d3dc5c599b6"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "changes": [
+    "登记X-49真实OSL类plwp_osl_x0_C，复用既有独立OSL六回调收尾契约，保留运行校验。",
+    "接收F/A-18C第8/12号挂架分区去重；第9至11号共用配装的静态复核记录。",
+    "只改八项挂架变体，全部弹体数量、选位、借位及原生挂点保持，第12号三SP仍2+2+2。"
+  ],
+  "tests_run": false,
+  "installed": false,
+  "game_operated": false,
+  "pushed": false,
+  "uploaded": false,
+  "limits": "X-49独立光效的退场、伤害、库存/冷却及再次发射未验证；同名效果资源实际覆盖顺序未知。F/A-18C挂架去重实际外观和离架表现待游戏验收；本次不扩大为已修复验证。 本轮完整构建与包内核对不代替游戏验收。",
+  "main_baseline": "b4757ed4ec7cfa707ff3cf0e6483ab98b6bab6b8",
+  "comparison_release_source": "b9c3f1a2fb0d558a7957fac28819a143b95cba85"
+}

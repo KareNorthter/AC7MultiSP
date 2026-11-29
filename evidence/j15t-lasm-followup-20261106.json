@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "status": "read_only_reproduction_and_static_source_fix_not_compiled",
+  "date": "2026-11-06",
+  "pid": 25332,
+  "installed_version": "2.27.1 beta6",
+  "installed_dll_sha256": "86e7cca1e52c98a549b9761958f3ef1e99a77b0c89895ad02613c15f6c156baa",
+  "build_receipt": {
+    "path": "E:/AC7_MultiSP/Temp/tasks/20261106-2.27.1-beta6-build/game-build/build-receipt.json",
+    "sha256": "769e877a152aeed399f9668d93784d15290cc675220988fe4276a3719aa633e2",
+    "carrier_source_sha256": "c15db7f057e796fcaf88c20d8bd84a3c76ff9b524682f37e9a9e125b558ce1ed"
+  },
+  "player": {
+    "class_name": "AcePlayerPawn_j15t_s07_C",
+    "skin_display_number": 8,
+    "controller_pawn_bidirectional_checked": true,
+    "active_weapon": "plwp_hcaa_c0_C",
+    "combination_mask": 7
+  },
+  "user_observation": "作者完成LASM切HCAA后继续前飞并暂停，确认LASM画面停在原处",
+  "parent_movement": [
+    -11620.328125,
+    24971.875,
+    0.0
+  ],
+  "lasm_components": [
+    {
+      "socket": "sp21",
+      "visible": false,
+      "movement": [
+        -11620.328125,
+        24971.875,
+        0.0
+      ],
+      "movement_error_from_parent": 0.0,
+      "current_distance_from_bone": 0.0047551003457875505
+    },
+    {
+      "socket": "sp22",
+      "visible": false,
+      "movement": [
+        -11620.328125,
+        24971.875,
+        0.0
+      ],
+      "movement_error_from_parent": 0.0,
+      "current_distance_from_bone": 0.0063920162977305186
+    },
+    {
+      "socket": "sp23",
+      "visible": true,
+      "movement": [
+        -11620.328125,
+        24971.875,
+        0.0
+      ],
+      "movement_error_from_parent": 0.0,
+      "current_distance_from_bone": 0.008952132222932929
+    },
+    {
+      "socket": "sp24",
+      "visible": true,
+      "movement": [
+        -11620.328125,
+        24971.875,
+        0.0
+      ],
+      "movement_error_from_parent": 0.0,
+      "current_distance_from_bone": 0.008604200069274962
+    }
+  ],
+  "carrier_state": {
+    "tick_enabled": true,
+    "no_skeleton_update": false,
+    "pause_anims": false,
+    "refresh_value": 0,
+    "animation_class": "j15t_SWP3_AnimBP_C",
+    "animation_instance_present": false,
+    "master_pose": [
+      -1,
+      0
+    ]
+  },
+  "same_mesh_enumeration": {
+    "registered_player_components": 4,
+    "additional_components": [
+      {
+        "name": "Static Mesh",
+        "owner": "Default__plwp_lasm_yj91_C",
+        "default_template": true
+      }
+    ]
+  },
+  "established": [
+    "beta6来源中的载体修订与当前研究树旧实现摘要一致；不是尚未安装该修订",
+    "HCAA活动时SWP3 Tick=1，NoSkeletonUpdate=false，AlwaysTickPoseAndRefreshBones=0",
+    "四个登记LASM组件的世界坐标前后移动量均与父架相同，当前骨点差为大世界单精度量级",
+    "同网格额外组件只有武器默认对象模板，未发现额外残留飞行组件"
+  ],
+  "not_established": [
+    "未读取渲染代理/GPU状态，不能把具体渲染脏标记或动画实例清理断言为根因",
+    "AnimScriptInstance为空是采样事实，单独不能证明它导致停留",
+    "原坐标正确不能证明屏幕模型连续跟随；新静态承载方案尚未游戏验证"
+  ],
+  "source_fix": {
+    "profile": "j15t_type2",
+    "skins": [
+      7,
+      8,
+      10
+    ],
+    "masks": [
+      5,
+      6,
+      7
+    ],
+    "static_provider_pool": 1,
+    "static_sockets": [
+      "sp43",
+      "sp44"
+    ],
+    "lasm_models": 2,
+    "original_mesh": "w_lasm_yj91_SM",
+    "new_assets": 0,
+    "original_skeletal_pool_hidden": true,
+    "legacy_carrier_lease_code_retained": true
+  },
+  "captures": [
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\initial\\manifest.json",
+      "sha256": "d30a8f6e53607a26bc177ed1b64f4b3953fcbf8bdef231457b4ef63465832d99"
+    },
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\paused-r1.json",
+      "sha256": "194ba37570e1baac97a97144f6d637ce9a1fb92fc2198d9d859793749fafcacb"
+    },
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\paused-r2.json",
+      "sha256": "641288d70f6d26af27404551e34340111ba33703f7db4086b78410bc04d47689"
+    },
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\update-r1.json",
+      "sha256": "af1413f97bd14384d38ecc258b04df2278ab823d6b9cdea426ea42a6b4bd5100"
+    },
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\update-r2.json",
+      "sha256": "4115b9501cbcf3e4f4d14700e899b62788f6d2df8d17e2767cc34da71f90398c"
+    },
+    {
+      "path": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-j15t-lasм-followup\\extra-components-r1.json",
+      "sha256": "4845175a33273abb9d50d59023e0db288233130dc7132bf8fc02b06906dc4eb5"
+    }
+  ],
+  "process_read_only": true,
+  "game_functions_called": false,
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_fix_verified": false
+}

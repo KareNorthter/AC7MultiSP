@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "date": "2026-11-02",
+  "status": "source_candidate_not_gameplay_validated",
+  "source_json_sha256": "7f84895ddb857d747c09271719201152ec726fa5fc743509f11f41b966a379e9",
+  "mesh": "f22a_SWP3",
+  "lods": [
+    {
+      "vertices": 7486,
+      "sections": 2,
+      "exterior_triangles": 4682,
+      "interior_triangles": 540
+    }
+  ],
+  "skeleton_json_sha256": "9cec1b9520f122c7a77a105818b1666a236b473709a8440728eca58a46e37ff8",
+  "belly_socket_bones": {
+    "sp42": "SWPCover_21",
+    "sp41": "SWPCover_21",
+    "sp40": "SWPCover_24",
+    "sp39": "SWPCover_24",
+    "sp44": "SWPCover_18",
+    "sp43": "SWPCover_18"
+  },
+  "exterior_bones": [
+    {
+      "index": 0,
+      "name": "Body"
+    },
+    {
+      "index": 1,
+      "name": "SWPCover_29"
+    },
+    {
+      "index": 2,
+      "name": "SWPCover_31"
+    },
+    {
+      "index": 3,
+      "name": "SWPCover_30"
+    },
+    {
+      "index": 4,
+      "name": "SWPCover_32"
+    },
+    {
+      "index": 8,
+      "name": "SWPCover_35"
+    },
+    {
+      "index": 9,
+      "name": "SWPCover_36"
+    },
+    {
+      "index": 10,
+      "name": "SWPCover_34"
+    },
+    {
+      "index": 11,
+      "name": "SWPCover_28"
+    },
+    {
+      "index": 12,
+      "name": "SWPCover_27"
+    },
+    {
+      "index": 13,
+      "name": "SWPCover_33"
+    },
+    {
+      "index": 14,
+      "name": "SWPCover_26"
+    },
+    {
+      "index": 15,
+      "name": "SWPCover_25"
+    },
+    {
+      "index": 16,
+      "name": "SWPCover_38"
+    },
+    {
+      "index": 17,
+      "name": "SWPCover_37"
+    }
+  ],
+  "interior_bones": [
+    {
+      "index": 5,
+      "name": "SWPCover_21"
+    },
+    {
+      "index": 6,
+      "name": "SWPCover_08"
+    },
+    {
+      "index": 7,
+      "name": "SWPCover_07"
+    },
+    {
+      "index": 18,
+      "name": "SWPCover_24"
+    },
+    {
+      "index": 19,
+      "name": "SWPCover_10"
+    },
+    {
+      "index": 20,
+      "name": "SWPCover_09"
+    },
+    {
+      "index": 21,
+      "name": "SWPCover_18"
+    },
+    {
+      "index": 22,
+      "name": "SWPCover_06"
+    },
+    {
+      "index": 23,
+      "name": "SWPCover_05"
+    },
+    {
+      "index": 24,
+      "name": "SWPCover_20"
+    },
+    {
+      "index": 25,
+      "name": "SWPCover_19"
+    },
+    {
+      "index": 26,
+      "name": "SWPCover_16"
+    },
+    {
+      "index": 27,
+      "name": "SWPCover_17"
+    },
+    {
+      "index": 28,
+      "name": "SWPCover_23"
+    },
+    {
+      "index": 29,
+      "name": "SWPCover_22"
+    }
+  ],
+  "rigid_vertices_only": true,
+  "single_bone_triangles_only": true,
+  "rule": "只在QAAM+XSDB(mask3)使用原SWP3供位时，令外部骨的已求值组件空间缩放为0；不递归隐藏Body，不改腹舱骨和Socket。",
+  "scene_evidence": {
+    "pid": 32440,
+    "version": "2.27.1 beta1",
+    "aircraft": "f22a",
+    "configs": [
+      0,
+      1,
+      -1
+    ],
+    "kinds_mask": 3,
+    "rack_mask": 4,
+    "raw_snapshot": "E:/AC7_MultiSP/Temp/tasks/20261101-f22-unselected-pods/racks-32440.json"
+  },
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "gameplay_validated": false
+}

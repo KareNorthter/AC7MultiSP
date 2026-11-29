@@ -1,0 +1,63 @@
+{
+  "version": "2.27.1 beta2",
+  "date": "2026-11-03",
+  "baseline": "43ab4dbd389a23feb3449789ffd08240ad70b75a",
+  "sources": {
+    "f22": {
+      "thread": "01a18c61-9193-7230-85fa-511f9a112400",
+      "commit": "8e7d44174ff86b761ac32557b4cb59cb492d9296",
+      "worktree": "E:/AC7_MultiSP/Temp/worktrees/f22-unselected-pods",
+      "runtime_source_hashes": {
+        "src/f22_pod_geometry.hpp": "151045c95024edd0edff0bb261d037a5b5cec5902ad565c5361be725d26c7b66",
+        "src/local_mount.hpp": "706fa4b298ae774478cffdb41ebd4e6604ab5f1f551fea503f6811ca919c878b",
+        "src/research/f22_internal_runtime_data.py": "5ebe5433458fe0a7673edac283571435a36d2e5aa66b7b24b244560fe7d3df32"
+      }
+    },
+    "mod_external": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "67d363100822c15a63a57f5fd13457855b7c9806",
+      "worktree": "C:/Users/83717/.codex/worktrees/mod-external-multi-sp/AC7_MultiSP",
+      "runtime_source_hashes": {
+        "src/mod_mount_pose.hpp": "f410250fd93284134b8277327cae1383376eb6ca22eb0adb6a9e41c42ff073a0",
+        "src/mount_animation_runtime.hpp": "e2f75ee9cb2666d8b817ddae7360c398de91587ef654604d955f38d2570fe236",
+        "src/mount_expansion.hpp": "2ab7871e9fba71f1bc446661dcfed58be031fa692d65e77ce3ed19deaade9835",
+        "src/mount_preview.hpp": "51d21238e8c7bc08a66dee2c7a49fc35881f6160e3371c60838ed30be0fb87cf",
+        "src/su30sm_fixed_mount.hpp": "e389b7f00af727b99fe024e3acff7a7e7dea063a4e0b4bc81f3f41210ab20fb4",
+        "src/x02_mount_pose.hpp": "8517a97b0d4a910125fd089fcf29665e29ea69368d1437173458c0885a5ae463",
+        "dist/DualSP/Scripts/mount_assets.lua": "e67f66ccbed041ec2f9912c4c588ab63591dd2317d24bee8f5e69e301c72a0c1"
+      }
+    }
+  },
+  "merge_resolution": [
+    "工作区索引保留两批责任行。",
+    "共用生成表从合并后的唯一数据源重新生成；前35架与F-22修订来源一致，后9架及121资源/碰撞表与Mod来源一致。",
+    "source_snapshot补登记F-22骨隔离证据及资格解析器，避免构建漏冻新依赖；不改运行行为。"
+  ],
+  "combined_table": {
+    "aircraft": 44,
+    "combination_decisions": 308,
+    "assets": 121,
+    "source_members": 242,
+    "f22_geometry_metadata_preserved": true,
+    "mod_aircraft_and_resource_table_preserved": true,
+    "generated_table_sha256": "cbfc7f24d40077e92c2666a52f26975eee2b849525b84d4680e04d766eddae39"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261103-mod-external-multi-sp\\runtime-resources\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261103-mod-external-multi-sp\\runtime-resources\\input-manifest.json",
+    "manifest_sha256": "17ee28b8992a5d70da259963590458690e8e073207c5c8d6522ade08831029a8"
+  },
+  "documents_unchanged": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "changelog_policy": "沿用本轮保留现有更新日志的选择，不改八份玩家正文。",
+  "authorization": "先合并F-22修复，随后作者追加合并首批Mod机体，合并完成后编译并提供2.27.1 beta2 EXE；后续编译授权替代最初暂不编译。",
+  "limits": "候选源码及资源静态核对，不代表F-22及九架Mod机体已实机通过。保持原35机编号、原92资源字节及正式2.27.0；不安装、运行测试模块、操作游戏、推送或上传。"
+}

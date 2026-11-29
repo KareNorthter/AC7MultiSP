@@ -181,14 +181,33 @@ void mountCfaMuzzlePrewarm(Addr plane,uint64_t request) noexcept {
 bool mountCfaMuzzleScope() {
     if(!fixedMountEnabled || !fixedMount.bound || fixedMountFailed)return false;
     if(fixedMount.aircraft==MountAircraft::Fa44)return fixedMount.light && (fixedMount.kindsMask&3u)==3u;
+    if(mountNextBatch(fixedMount.aircraft)) {
+        const auto& groups=mountExpansionDefinition(fixedMount.aircraft).at("groups");
+        for(int k=0;k<3;++k)if((fixedMount.kindsMask&(1u<<k)) && groups.at(k).value("gun_pod",false) &&
+            mountExpansionPlan(fixedMount.aircraft,fixedMount.kindsMask).at("selected").at(k).size()<groups.at(k).at("sockets").size())return true;
+    }
     return fixedMount.aircraft==MountAircraft::M21b && (fixedMount.kindsMask==3 || fixedMount.kindsMask==5);
 }
 MountIdentity mountMuzzleRack() {
     if(fixedMount.aircraft==MountAircraft::Fa44)return fixedMount.light->racks[1].component;
-    for(const auto& visual:fixedMount.visuals)if(visual.pool==0 && visual.index==-1)return visual.identity;
+    int pool=0;
+    if(mountNextBatch(fixedMount.aircraft))for(int k=0;k<3;++k)
+        if(mountExpansionDefinition(fixedMount.aircraft).at("groups").at(k).value("gun_pod",false))pool=k;
+    for(const auto& visual:fixedMount.visuals)if(visual.pool==pool && visual.index==-1)return visual.identity;
     throw std::runtime_error("MGP炮口：缺少原生SWP1挂架");
 }
-const char* mountMuzzleSocket() {return fixedMount.aircraft==MountAircraft::M21b?"sp12":"sp21";}
+bool mountMuzzleSocketMatches(unsigned index,const NativeReadBatch* memory=nullptr) {
+    auto name=memory?mountNameIndex(index,*memory):mountNameIndex(index);
+    if(!mountNextBatch(fixedMount.aircraft))return name==(fixedMount.aircraft==MountAircraft::M21b?"sp12":"sp21");
+    for(char& c:name)if(c>='A' && c<='Z')c+=32;
+    const auto& groups=mountExpansionDefinition(fixedMount.aircraft).at("groups");
+    for(int k=0;k<3;++k)if(groups.at(k).value("gun_pod",false)) {
+        const auto& sockets=groups.at(k).at("sockets");const auto& kept=mountExpansionPlan(fixedMount.aircraft,fixedMount.kindsMask).at("selected").at(k);
+        for(size_t i=0;i<sockets.size();++i)if(name==sockets.at(i).get<std::string>())
+            return std::none_of(kept.begin(),kept.end(),[&](const auto& v){return v.template get<int>()==static_cast<int>(i);});
+    }
+    return false;
+}
 MountAnimationReflection& mountMuzzleReflection() {
     if(fixedMount.aircraft==MountAircraft::Fa44)return fixedMount.light->reflection;
     static MountAnimationReflection api;api.bindSdk();return api;
@@ -231,7 +250,7 @@ CfaMuzzleVisual* mountCfaMuzzleFind(Addr object) {
     {
         const NativeReadBatch memory;
         if(memory.read<Addr>(object+0x100)!=rack.address || memory.read<unsigned>(object+0x10c)!=0 ||
-           mountNameIndex(memory.read<unsigned>(object+0x108),memory)!=mountMuzzleSocket())return nullptr;
+           !mountMuzzleSocketMatches(memory.read<unsigned>(object+0x108),&memory))return nullptr;
     } // 后续解析元数据及显隐调用不共享这份批次。
     // 非目标模板先快速退出；Outer和反射字段不再随每个持续特效请求从头扫描。
     if((!mountAlive(cfaMuzzleMetadata.componentClass) || read<Addr>(object+0x10)!=cfaMuzzleMetadata.componentClass.address) &&
@@ -239,14 +258,14 @@ CfaMuzzleVisual* mountCfaMuzzleFind(Addr object) {
     const auto& fields=mountCfaMuzzleFields(object,mountMuzzleReflection());
     const size_t offset=fields.particle.offset;
     const Addr particle=read<Addr>(object+offset);
-    if(!mountCfaMuzzleTemplate(particle,fixedMount.aircraft==MountAircraft::M21b))return nullptr;
+    if(!mountCfaMuzzleTemplate(particle,(fixedMount.aircraft==MountAircraft::M21b || mountNextBatch(fixedMount.aircraft))))return nullptr;
     require(mountAlive(fixedMount.plane) && mountAlive(rack) && mountOuterContains(object,fixedMount.plane.address),
         "CFA炮口：粒子不属于当前玩家机体");
     const auto inserted=cfaMuzzleVisuals.emplace(object,CfaMuzzleVisual{mountIdentity(object),fixedMount.plane,rack,mountIdentity(particle),offset,
         read<unsigned>(object+0x108),
         (read<unsigned char>(object+0x1bc)&0x10)!=0});
     cfaMuzzleDiscovery.ready=false;
-    nativeLog(fixedMount.aircraft==MountAircraft::M21b?"M21B_RIGHT_MGP_MUZZLE_SUPPRESSED sp12":"CFA_LEFT_EML_MUZZLE_SUPPRESSED sp21 FX_EML_Muzzleflash02");
+    nativeLog(mountNextBatch(fixedMount.aircraft)?"MOD_GUN_UNUSED_MUZZLE_SUPPRESSED":fixedMount.aircraft==MountAircraft::M21b?"M21B_RIGHT_MGP_MUZZLE_SUPPRESSED sp12":"CFA_LEFT_EML_MUZZLE_SUPPRESSED sp21 FX_EML_Muzzleflash02");
     return &inserted.first->second;
 }
 bool mountCfaMuzzleFilter(void* object,bool requested,unsigned char propagation,bool hidden) {
@@ -349,12 +368,12 @@ CfaMuzzleDiscovery mountCfaMuzzleDiscover() {
             child.socketIndex=identities.read<unsigned>(object+0x108);child.socketNumber=identities.read<unsigned>(object+0x10c);
         }
         bool expectedManaged=false;
-        if(child.parent==rack.address && !child.socketNumber && mountNameIndex(child.socketIndex)==mountMuzzleSocket() &&
+        if(child.parent==rack.address && !child.socketNumber && mountMuzzleSocketMatches(child.socketIndex) &&
            mountClassIs(object,"ParticleSystemComponent","/Script/Engine")) {
             child.particleField=mountCfaMuzzleFields(object,mountMuzzleReflection()).particle;
             const Addr particle=read<Addr>(object+child.particleField.offset);
             if(particle)child.particle=mountIdentity(particle);
-            expectedManaged=mountCfaMuzzleTemplate(particle,fixedMount.aircraft==MountAircraft::M21b);
+            expectedManaged=mountCfaMuzzleTemplate(particle,(fixedMount.aircraft==MountAircraft::M21b || mountNextBatch(fixedMount.aircraft)));
         }
         child.managed=mountCfaMuzzleFind(object)!=nullptr;
         // 分类依据先入快照，再核对账本结果，不能把识别失败后的新Template记成稳定的非目标。

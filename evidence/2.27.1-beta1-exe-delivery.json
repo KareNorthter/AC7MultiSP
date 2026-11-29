@@ -1,0 +1,54 @@
+{
+  "version": "2.27.1 beta1",
+  "channel": "candidate",
+  "source_commit": "6df1ff081c98135892d15afb8de1584deedc23f5",
+  "research_source": "fe9ccb15019c223478ce71f3e2308b9d74a22b42",
+  "source_intake": "evidence/2.27.1-beta1-source-integration.json",
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta1\\AC7MultiSP_Installer_2.27.1_beta1.exe",
+  "sha256": "5e573c522068b043ae89e685210d29a00b4175182ab11f3edfcb7865b10b6c69",
+  "size": 74822144,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-2.27.1-beta1-build\\delivery-receipt.json",
+  "build_receipt_sha256": "ade90be7f8aa289223c54acb814ed4b8feb054f10f436d43bc66e7b0fbc1f9c4",
+  "author_signing": {
+    "release_id": "f1f0de7f710d4b19ac7d7ef5ec83c176",
+    "release_signature_verified": true,
+    "actual_embedded_bundle_signature_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "native_weak_header_frozen": true,
+    "all_five_changed_headers_match_source_and_snapshot": true,
+    "required_exports_verified": true,
+    "candidate_version_and_channel": true,
+    "exe_embedded_resources_verified": 58,
+    "assembly_version": "2.27.1.65534",
+    "all_eight_player_documents_unchanged": true,
+    "all_packaged_scripts_match_source": true,
+    "changelog_unchanged": true,
+    "changelog_members": [
+      "ReadMe_zhCN请读我/更新日志.txt",
+      "ue4ss/Mods/DualSP/docs/更新日志.txt",
+      "ReadMe_EN/Changelog.txt",
+      "ue4ss/Mods/DualSP/docs/Changelog.txt"
+    ],
+    "copied_exe_matches": true,
+    "protected_core_sha256": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339"
+  },
+  "documents": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "changelog_author_choice": "本次保留现有更新日志",
+  "changes": [
+    "首次保存玩家/激活器身份前，零序列号经已核对的原生弱引用接口取得正值；保持地址、索引、序列号及销毁标记校验。",
+    "局部姿态失败保留首个原因及阶段，在后续维护阶段记录日志。",
+    "同一机体实例的模型故障不能通过模型开关、任务重绑或补给预览清除；正常新实例可重新准入。"
+  ],
+  "limits": "通用模型身份与故障处理候选，未安装、运行测试模块、操作游戏、推送或上传。Double Trigger加入方两机、无合作Mod、机库/补给/检查点、模型开关及新实例恢复均待作者实机验收；不据完整构建和签名通过宣称全面兼容。"
+}

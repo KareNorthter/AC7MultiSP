@@ -1,0 +1,67 @@
+{
+  "version": "2.27.1 beta2",
+  "channel": "candidate",
+  "date": "2026-11-03",
+  "source_commit": "41c1a5fc2c91bbd868682976f162fbba5078fa8c",
+  "source_intake": "evidence/2.27.1-beta2-source-integration.json",
+  "research_sources": {
+    "f22": "8e7d44174ff86b761ac32557b4cb59cb492d9296",
+    "mod_external": "67d363100822c15a63a57f5fd13457855b7c9806"
+  },
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta2\\AC7MultiSP_Installer_2.27.1_beta2.exe",
+  "sha256": "58ba58ed2fa8a754915eb9ddd5173fcadda7f5510ddf843a5126c7e8e1293c28",
+  "size": 92780032,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261103-2.27.1-beta2-build\\delivery-receipt.json",
+  "build_receipt_sha256": "91f7c33ee39e98823ca079db3554156cb0415069e943b9d5351623e93de0e90f",
+  "author_signing": {
+    "release_id": "4b52c6d6a4f9458086de4c943aa7c035",
+    "release_verified": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "source_headers_and_f22_dependency_frozen": true,
+    "candidate_version_verified": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_documents_unchanged": true,
+    "changelog_unchanged": true,
+    "changelog_members": [
+      "ReadMe_zhCN请读我/更新日志.txt",
+      "ue4ss/Mods/DualSP/docs/更新日志.txt",
+      "ReadMe_EN/Changelog.txt",
+      "ue4ss/Mods/DualSP/docs/Changelog.txt"
+    ],
+    "mount_asset_count": 121,
+    "mount_member_count": 242,
+    "mount_pak_independently_read_back": true,
+    "packaged_pak_matches_build": true,
+    "protected_core_sha256": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "copied_exe_matches": true
+  },
+  "combined_table": {
+    "aircraft": 44,
+    "combination_decisions": 308,
+    "assets": 121,
+    "source_members": 242,
+    "f22_geometry_metadata_preserved": true,
+    "mod_aircraft_and_resource_table_preserved": true,
+    "generated_table_sha256": "cbfc7f24d40077e92c2666a52f26975eee2b849525b84d4680e04d766eddae39"
+  },
+  "documents": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "changes": [
+    "F-22仅QAAM＋XSDB隐藏翼下箱形吊舱，保留腹舱架、挂点与动画；含8AAM组合保持。",
+    "新增Su-27、F-14B、Rafale C、Su-27M、Su-27MKS、F-15CX、F-15D、Su-27UB、Su-35SX九机多SP模型。",
+    "Su-35SX含EML时静态展示展开炮体，保持原生兵装效果与发射机制。"
+  ],
+  "limits": "未运行测试模块、安装、操作游戏、推送或上传。编译和签名通过不等于F-22任务/预览归还、九机全部皮肤、发射/补给/检查点、特殊效果与性能实机通过；原EXE及历史回执保持。"
+}

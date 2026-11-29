@@ -527,7 +527,7 @@
     "quick.loadout_invalid": "测试组合未通过当前机体的多挂资格，未初始化兵装。请回主菜单调整快速任务预设。",
     "quick.intro_failed": "自动跳过开场未完成，保留原生过场；继续等待飞控与兵装就绪。",
     "quick.skin": "皮肤",
-    "quick.skin_default": "默认皮肤（0）",
+    "quick.skin_default": "默认皮肤（1）",
     "quick.skin_number": "皮肤 %d",
     "quick.skin_unavailable": "该皮肤不在当前可用目录中、引用无效或DLC许可未确认，请重新选择。",
     "quick.skin_help": "皮肤按游戏实际编号显示；替换同一编号的第三方皮肤也使用该编号。不会修改解锁或购买记录。",

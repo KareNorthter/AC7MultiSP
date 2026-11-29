@@ -81,6 +81,7 @@ struct Session {
     std::array<int,3> maximum{}; // 每个逻辑槽独立的配弹上限。
     Group main;
     std::array<Group,3> special; // 每槽的弹药、装填队列和捕获时间。
+    std::array<Group,3> fullSpecial; // 各槽按本方案初始化后的满载原生队列。
 } session;
 Session checkpoint;
 bool checkpointValid=false;
@@ -691,6 +692,9 @@ void syncPlaneWeaponSelection(Addr plane,int index) {
 }
 #endif
 #include "continuous_sp.hpp"
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+#include "external_sp_input.hpp"
+#endif
 #include "seeker_rebuild.hpp"
 #include "cfa_fire_transition.hpp"
 #include "cfa_weapon_diagnostics.hpp"
@@ -997,6 +1001,10 @@ void execute(const Command& command) {
     require(!session.gameThread || session.gameThread==GetCurrentThreadId(),"武器事务必须在绑定的游戏线程执行");
     continuousRequireRuntime(command.plane,command.activator);
     require(read<Addr>(command.plane+0x11a8)==command.activator,"Activator is not owned by this plane");
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+    if((command.op=="switch" || command.op=="checkpoint_save") && !externalSpInputs.empty())
+        externalSpValidate(); // 实际保存或切换前再次核对，不能只依赖周期检查。
+#endif
     // 在任何兵装重建前确认内部切换入口，拒绝不匹配版本时不先改动弹池。
     if(command.op!="snapshot" && command.op!="checkpoint_save")nativeWeaponSelectionQualified();
     if(command.op=="switch" || command.op=="checkpoint_save" || command.op=="snapshot") {
@@ -1034,6 +1042,9 @@ void execute(const Command& command) {
         session={}; session.plane=command.plane; session.activator=command.activator; session.active=0;
         session.gameThread=GetCurrentThreadId();
         session.count=command.count;session.configs=command.configs;session.ratio=command.ratio;
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+        externalSpBind(command.plane); // 先隔离已核对的作者换装输入，再修改任何兵装。
+#endif
         if(command.op=="setup")checkpointValid=false;
         // 第一槽与其余槽走同一初始化入口，包含单挂；重建次数与原 Lua 路径相同。
         initialize(command,session.configs[0],debugLoadout);
@@ -1041,6 +1052,8 @@ void execute(const Command& command) {
         scaleAmmo(command.activator,session.count,session.ratio);
         session.special[0]=capture(command.activator,true,command.time);
         session.maximum[0]=scalarInt(session.special[0],0);
+        session.fullSpecial[0]=session.special[0];
+        session.fullSpecial[0].debugRecycled=false;
         const bool armed=read<unsigned char>(command.activator+0x2a1)!=0;
         // 单挂不重建第二份；多挂依次捕获每个实际配置，再回到 SP1。
         for(int index=1;index<session.count;++index) {
@@ -1048,6 +1061,8 @@ void execute(const Command& command) {
             scaleAmmo(command.activator,session.count,session.ratio);
             session.special[index]=capture(command.activator,true,command.time);
             session.maximum[index]=scalarInt(session.special[index],0);
+            session.fullSpecial[index]=session.special[index];
+            session.fullSpecial[index].debugRecycled=false;
         }
         if(session.count>1)initialize(command,session.configs[0]);
         restore(command.activator,false,session.main,command.time);
@@ -1078,7 +1093,13 @@ void execute(const Command& command) {
         checkpoint=session; checkpointTime=command.time; checkpointValid=true;
     } else if(command.op=="checkpoint_restore") {
         require(checkpointValid,"No captured checkpoint");
-        require(command.configs==checkpoint.configs && command.count==checkpoint.count,"检查点方案与控制器不一致");
+        require(command.configs==checkpoint.configs && command.count==checkpoint.count &&
+            std::abs(command.ratio-checkpoint.ratio)<.000001,"检查点方案与控制器不一致");
+        for(int index=0;index<checkpoint.count;++index) {
+            const auto& full=checkpoint.fullSpecial[index];
+            require(full.valid && full.weaponClass==checkpoint.special[index].weaponClass &&
+                scalarInt(full,0)==checkpoint.maximum[index],"检查点SP满载队列无效");
+        }
 #ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
         fixedMountRelease(); // 检查点可能来自补给前的另一组合，重建前先归还旧布局。
 #endif
@@ -1086,9 +1107,15 @@ void execute(const Command& command) {
         // spawned plane of the same class. restore() validates weapon identities.
         const bool armed=read<unsigned char>(command.activator+0x2a1)!=0;
         session=checkpoint; session.plane=command.plane; session.activator=command.activator;
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+        externalSpBind(command.plane); // 检查点换代后重新核对当前玩家的输入责任。
+#endif
         const double rebase=command.time-checkpointTime;
         session.main.capturedTime+=rebase;
-        for(int index=0;index<session.count;++index)session.special[index].capturedTime+=rebase;
+        for(int index=0;index<session.count;++index) {
+            session.special[index]=session.fullSpecial[index];
+            session.special[index].capturedTime=command.time; // 不让检查点前的时间推进新队列。
+        }
         initialize(command,session.configs[session.active]);
         restore(command.activator,false,session.main,command.time);
         restore(command.activator,true,session.special[session.active],command.time);
@@ -1105,6 +1132,8 @@ void execute(const Command& command) {
             scaleAmmo(command.activator,session.count,session.ratio);
             session.special[index]=capture(command.activator,true,command.time);
             session.maximum[index]=scalarInt(session.special[index],0);
+            session.fullSpecial[index]=session.special[index];
+            session.fullSpecial[index].debugRecycled=false;
         }
         session.main=capture(command.activator,false,command.time);
         if(active!=session.count-1)initialize(command,session.configs[active],false);
@@ -1149,6 +1178,9 @@ extern "C" __declspec(dllexport) int dualsp_runtime_gate(void* luaState) {
         require(allowed==0 || allowed==1,"Invalid runtime gate value");
         runtimeEnabled=allowed!=0;
         if(!runtimeEnabled) {
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+            externalSpRelease(); // 已销毁的输入组件不再解引用；活对象必须归还原动作。
+#endif
             debugWeapons={};debugInfiniteAmmo=false;debugFastReload=false;
             viewTarget.clear();
             salvoNeedRelease=salvoNeedRelease || gunSalvo.gun;salvoStopExtra();gunSalvo={};
@@ -1423,7 +1455,12 @@ extern "C" __declspec(dllexport) int dualsp_selection_audio(void* luaState) {
         const int op=static_cast<int>(api->readInteger(luaState,3)); // 绑定、提交或解绑。
         const int target=static_cast<int>(api->readInteger(luaState,4)); // MSL/SP1/SP2 分别为 0/1/2。
         require(op>=0 && op<=2 && target>=0 && target<=3,"选择音效动作无效");
-        if(op==2){selectionAudio={};selectionWave.close();switchInputAllowed=false;emptySwitchRequested=false;cycleSwitchRequested=false;} // 世界销毁时不读取旧玩家对象。
+        if(op==2){
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+            externalSpRelease(); // 出错或换世界时先归还当前实例的作者输入。
+#endif
+            selectionAudio={};selectionWave.close();switchInputAllowed=false;emptySwitchRequested=false;cycleSwitchRequested=false;
+        }
         else {
             require(runtimeEnabled,"Mod disabled outside single-player");
             verifyVersion();
@@ -1528,6 +1565,10 @@ extern "C" __declspec(dllexport) int dualsp_custom_audio_update(void* luaState) 
         if(allowed && !padSwitch)require(weaponPadReader()!=nullptr,"手柄观察接口接入失败");
         padXWeaponSwitchEnabled=padSwitch!=0;
         require(runtimeEnabled || allowed==0,"Mod disabled outside single-player");
+#ifdef DUALSP_SU30SM_MOUNT_PROTOTYPE
+        // 暂停、补给和F6期间仍保有已建立的多SP会话，不按输入许可提前归还。
+        if(!externalSpInputs.empty() && GetTickCount64()-externalSpInputs.front().checked>=250)externalSpValidate();
+#endif
         switchInputAllowed=runtimeEnabled && allowed!=0 && selectionAudio.plane!=0;
         if(!switchInputAllowed){emptySwitchRequested=false;cycleSwitchRequested=false;}
         if(selectionAudio.plane) {

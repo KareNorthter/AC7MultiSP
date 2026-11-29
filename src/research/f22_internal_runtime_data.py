@@ -54,5 +54,15 @@ def append_f22_internal(data, root):
                 for p in rack_pose)):
         raise ValueError('F-22腹部供位架端点、骨序或关键点改变')
     plane['feedback_rack_belly_pose'] = racks['rack_belly_pose']
+    pods = json.loads((root/'evidence/f22-unselected-pods-20261102.json').read_text(encoding='utf-8'))
+    if (pods['schema'] != 1 or pods['mesh'] != 'f22a_SWP3' or not pods['rigid_vertices_only']
+            or not pods['single_bone_triangles_only'] or len(pods['exterior_bones']) != 15
+            or {b['index'] for b in pods['exterior_bones']} != side_indices | {0}
+            or set(pods['belly_socket_bones']) != {f'sp{i}' for i in range(39,45)}
+            or not set(pods['belly_socket_bones'].values()) <= {b['name'] for b in rack_pose}
+            or any(plane['groups'][2]['bones'][b['index']]['name'] != b['name'] for b in pods['exterior_bones'])):
+        raise ValueError('F-22翼下几何的刚性骨隔离资格改变')
+    plane['external_pod_bones'] = pods['exterior_bones']
+    plane['belly_socket_bones'] = pods['belly_socket_bones']
     data['planes'].append(plane)
     return data

@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-01",
+  "scope": "安装件及加载器离线静态核对，加作者主菜单只读采集；未执行游戏函数",
+  "double_trigger": {
+    "version": "0.4.0+eef8254b",
+    "sha256": "0d5544ab43a86dc8cd78fe5e3c96b9c294e39b6ca5e39faf94b5e05822884456",
+    "init_validation_function_rva": "0x1fb20",
+    "assign": {
+      "name": "FWeakObjectPtr_Assign",
+      "game_rva": "0xbd9030",
+      "crc_bytes": 32,
+      "crc32": "f15559f6",
+      "initializer_xref_rva": "0x23f7c"
+    },
+    "get": {
+      "name": "FWeakObjectPtr_Get",
+      "game_rva": "0xbe2ee0",
+      "crc_bytes": 32,
+      "crc32": "b5310818",
+      "initializer_xref_rva": "0x23fd8"
+    }
+  },
+  "loader": {
+    "sha256": "7c6219d0b13b7fcffce59f5b62111a783eb64e02b206dbf8d43517e7eb540acd",
+    "weak_assignment_export": "??4FWeakObjectPtr@Unreal@RC@@QEAAXPEAVUObject@12@@Z",
+    "weak_assignment_rva": "0x3bf470",
+    "non_null_branch_rva": "0x3bf48d",
+    "observation": "只读取UObject索引并复制FUObjectItem已有序列号，不能据此保证零序列号已被分配"
+  },
+  "limits": [
+    "主菜单PID仍为11072；此前根据未显示进程信息而判断退出不准确，已更正",
+    "磁盘EXE代码加密，未以其反汇编作为原生实现证据",
+    "零序列号修复候选已静态完成；Su-57原先被吞掉的姿态异常仍不能追认为唯一原因",
+    "未编译、运行测试、安装或实机验证新源码"
+  ],
+  "compiled": false,
+  "tests_run": false,
+  "game_functions_called": false,
+  "process_write": false,
+  "live_readback": {
+    "pid": 11072,
+    "same_process_as_ex02": true,
+    "author_authorized_menu_read": true,
+    "functions": {
+      "0xbd9030": {
+        "size": 59,
+        "sha256": "7c622b054070582009bfe1e28fc7cb363c4e577a67bb5e9a4203f00b4dc26854"
+      },
+      "0xbe2ee0": {
+        "size": 108,
+        "sha256": "2e52648341855b2c4e6b908bca79bd90c5573ddbf44d477c16a2cf1928cb2d0e"
+      },
+      "0xbda870": {
+        "size": 151,
+        "sha256": "ba162b7f46e923adb6aa8df6a938a4cf84624c148cd583e078b8360748d6a6f2"
+      }
+    },
+    "raw_files": {
+      "native-weak-functions-11072.json": {
+        "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\native-weak-functions-11072.json",
+        "sha256": "4245e70bf1bcc232ebf1a4424400c18e3ef3eb19ad3d894ba06e724b392a0c5c"
+      },
+      "native-weak-allocator-11072.json": {
+        "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\native-weak-allocator-11072.json",
+        "sha256": "00dfe1a543433514700f7f874174c814b15999a98c9310887cdd9eda5e16ab9b"
+      }
+    },
+    "native_assignment_calls_allocator": true,
+    "allocator_uses_engine_atomic_serial_allocation": true,
+    "native_get_checks_serial_and_destroy_flags": true,
+    "game_functions_called": false
+  }
+}

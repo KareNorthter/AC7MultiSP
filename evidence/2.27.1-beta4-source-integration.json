@@ -1,0 +1,109 @@
+{
+  "version": "2.27.1 beta4",
+  "date": "2026-11-05",
+  "baseline": "8df022849f6ae03ca36331c2b4bb75c30a2037fd",
+  "sources": {
+    "mod_models": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "afb2e43a6a04e3719877bf66ba0ce33e1b2c43f4",
+      "new_commits": [
+        "9b697de",
+        "c122189",
+        "afb2e43a6a04e3719877bf66ba0ce33e1b2c43f4"
+      ],
+      "runtime_files": {
+        "dist/DualSP/Scripts/mount_assets.lua": "cb7bb54e8af1a33802a4860f74907cdf001ad9229c00565615de996b95d90627",
+        "src/build_mount_assets.py": "4529feb2e9f3bc957d77572e0f64c8a173760c461ad57dae231b30c863086ec3",
+        "src/cfa_muzzle_visual.hpp": "c981602e3f9cb3b3bf4406482aff6100d18ecdec03627e67e37dcd21301f0829",
+        "src/mod_mount_pose.hpp": "acc89d4d36c4766d2cf1d8936abfa0d9823752bea0edecaeda7c467ef8d90530",
+        "src/mount_expansion.hpp": "c2fdaee3ae37bdb41ba1190da40831b7573f91572532924d38705960dec4ddb6",
+        "src/mount_mesh_override.hpp": "de09b725613a119a5050b212e9f7002c3f34c3afe8f0e0f99a079e9bc4fc01cb",
+        "src/mount_preview.hpp": "03a1b1abe07ec8ed40b4746d7ba9a00236fb67b78b3a1a633178e74fd02f311f",
+        "src/mount_rack_collision.hpp": "592a59eee87ad2472cba960a4e8594e4a314013edb2912310d05124a95cd1022",
+        "src/research/build_runtime_mount_data.py": "826ccd10cd87dcb8dd996fc79e39a16c3489204c47a26d9e50892ad6b9638e73",
+        "src/research/inspect_mod_external_mounts.py": "c11694ef0f78be66a610485655aea20156f0d22291b746331c614f8e9442f34c",
+        "src/research/mod_next_catalog.py": "ffee56a577b4fd1d550415702c9fdb3a0307cd51d3348ba35aa6e718a09ce2de",
+        "src/research/mod_next_geometry.py": "b911b06bbcbaf11a1050d9d5eb02febc860c2cdb80fc25877b79c749ff3dcbf4",
+        "src/research/mod_next_layouts.py": "f67ea85bec9ed44ceab90e7a55ad4810b8aa0358796a86c3578c9b8bf23d52ea",
+        "src/research/mod_next_source.py": "0fe0cdad1768e632df176c1f203c99f095fee710d326b73d4610936e352ceb75",
+        "src/research/mod_next_symmetry.py": "82300da671c8450caef35ffd067134548dbe034678df5b6b7a466835a6686729",
+        "src/research/prepare_mod_next_mounts.py": "95364c261b031760f9db8b8dbabbe9089bc6f79845fb2aa060d97051fd0d8d70",
+        "src/research/prepare_mount_feedback.py": "02898f0ce74909c5a3fcf81c660e8fd582bfc9ef0f1302c6bf99193a4258f0aa",
+        "src/research/read_cooked_skeletal_mount.py": "0f1390cafa6572f70fe1e6e61698c23ba93b420568bf8c44ebabddc894bbd10c",
+        "src/research/review_mod_next_mounts.py": "66b79e1dc078a8e03250eeb8d3350db1c394d4fb278d0c502ca67e833f6d42d3",
+        "src/research/split_static_mount_asset.py": "7bd927d85400d80c001a7e384baac901ed4fed1f1c74a533e22d1427b9ebbb5c",
+        "src/su30sm_fixed_mount.hpp": "90442cf8bee27e7dffd81583d63e0d54646ca7c87bbc2c04431345acc835cb8b",
+        "src/x02_mount_pose.hpp": "cdbdf7731bfba5347dd290bf34c334b801d4c8002a58d00338682808ab14cf3b"
+      }
+    },
+    "installer": {
+      "thread": "01a1a6c7-9310-7741-9c2a-dcb9dc6111bb",
+      "commit": "6e50243f476c39c2fb78678e47b0692671cd0762",
+      "files": {
+        "src/delivery/setup/Bundle.cs": "d0012c40f53307c7802a2d9d4e4b8c5b0d6d081d50dbb0e111d0f9a84479d9ac",
+        "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+        "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b"
+      }
+    }
+  },
+  "chinese_approval": {
+    "thread": "01a1a6c7-9310-7741-9c2a-dcb9dc6111bb",
+    "author_reply": "仅同意②，①先不加",
+    "accepted": "仅原作者批准的Vortex/手动鼠标飞控共存段落；安装说明与来源原字节一致，EXE说明未新增。"
+  },
+  "changes": [
+    "J-15T第二套任务参考姿态改用已发布骨姿态校验；含EML组合清空机腹导弹。",
+    "Su-27M四枚XLAA及双机腹LGPB游标轮转，投放/显隐/补装共用映射。",
+    "第二批17组、47套配装、61份新资源，优先对称MGP/HGP及局部固定姿态；完整200资源输入。",
+    "EXE合并共享mods.txt：DualSP唯一启用条目排首个有效位置，保留其他条目、备份与管理器边界，卸载只移除本条目。"
+  ],
+  "merge_resolution": [
+    "生成表从合并唯一数据源生成；除已核证的F-22两项几何附加资格外，与afb2e43全部93套及资源数据一致。",
+    "F-22附加资格严格规范化集中到既有j15t_runtime_data.py辅助函数，供J-15T/反馈/第二批三个历史基线核验使用，旧回执摘要不改。",
+    "保留main的作者换装输入隔离及F-22运行源码；安装器及两份安装说明与6e50243原字节一致。"
+  ],
+  "combined_table": {
+    "profiles": 93,
+    "combination_decisions": 651,
+    "assets": 200,
+    "members": 400,
+    "new_profiles": 47,
+    "new_exact_classes": 195,
+    "native_fallback_decisions": 6,
+    "sha256": "a33f9524d86e1daa74c067c75f9084aabbeab64184d76d0d8386723332852036"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\input-manifest.json",
+    "manifest_sha256": "16feb2e55c32a630ed9c8dd9e27e2cbf50c05e9db8cddfb689eb9a54b9f75ede",
+    "all400_members_qualified": true
+  },
+  "documents": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "unchanged_changelog": true,
+  "static_checks": {
+    "data_matches_source_except_verified_f22_metadata": true,
+    "first35_layouts_preserved": true,
+    "all400_input_member_hashes_verified": true,
+    "old136_member_bytes_preserved": true,
+    "installer_approved_chinese_bytes_exact": true
+  },
+  "integration_generation_files": {
+    "src/research/j15t_runtime_data.py": "ae0d042e945c67f5eb9b8c94fbbea8d73ababdd2df8bbf18d7894230b266eba4",
+    "src/research/mount_feedback_data.py": "126f1207fb114ed7f60640648a6a952b36637f8562e17c3bfaf0b9f84ee2a3f8",
+    "src/research/mod_next_runtime_data.py": "30d8d9e632f8a6e1720beef273f7a1946be80d009a384fff063d085b8e4ff344",
+    "src/mount_expansion_data.hpp": "a33f9524d86e1daa74c067c75f9084aabbeab64184d76d0d8386723332852036",
+    "src/release_tools.py": "cef336068a957079328f9939f6cce8b511f1a6f25e4b154e03f3044192697377"
+  },
+  "manual_checklist": "docs/engineering/aircraft-fault-testing.md#2271-beta4手工验收参考待执行",
+  "authorization": "作者要求合并两个指定聊天，完整编译并提供2.27.1 beta4 EXE及测试参考清单。",
+  "limits": "不运行测试模块、安装、操作游戏、推送或上传；测试参考均待作者执行。飞控全屏提示未据此宣称修复，Arkbird锁定音仍待研究。"
+}

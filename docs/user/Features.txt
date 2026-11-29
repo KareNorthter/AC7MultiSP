@@ -37,6 +37,9 @@ III. Multi-SP weapon model layouts
 • MiG-21bis, MiG-29A, MiG-31B, MiG-35D, Su-30M2, Su-30SM, Su-33, Su-34, Su-35S, Su-37, Su-57, Su-57 TGM
 • X-02S, XFA-27, ADFX-01, ADF-01 FALKEN, ADF-11F, CFA-44
 (F-104C and MiG-21bis have dual-SP model layouts only because of their limited mounting points. X-02S weapon-bay animations are not fully handled.)
+Su-27, Su-27M, Su-27MKS, Su-27UB, Su-35SX, Su-34K, Su-30MKM, Su-33UBM, Su-37U and Su-25TM A/B;
+F-14B, F-15CX, F-15D, F-15N, F-15NJ, F-15M and F-15 ACTIVE;
+Rafale C, J-15T, F-CK-1C, F/A-18C+, A-4NK, MiG-31M2, Yak-141, F-5E and F-20A.
 
 2. No model layouts currently available:
 ASF-X, Su-47, FB-22, YF-23, DarkStar

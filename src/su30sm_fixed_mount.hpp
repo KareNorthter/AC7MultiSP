@@ -4,9 +4,9 @@
 
 struct MountIdentity { Addr address{}; int index{},serial{}; }; // 地址和对象序列号共同标识实例。
 bool mountSameIdentity(const MountIdentity&,const MountIdentity&);
-enum class MountAircraft { Unsupported, Su30sm, F35c, F15e, F02a, F15c, F15j, F15m, F16c, Fa27, Mr2k, Mrgn, Rflm, Typn, F22a, Su47, Su57tg, Pkfa, Dark, Zoef, Adf11f, Fa44, Su35, Su37, F04e, F14atg, J39e, Su30, Su34, M29a, F16x, M35d, F14a, F18e, F18etg, M31b, F14d, F18f, Su33, F18x, A10a, F02x, F104, M21b, X02s }; // 新机只追加索引，既有机体编号保持。
+enum class MountAircraft { Unsupported, Su30sm, F35c, F15e, F02a, F15c, F15j, F15m, F16c, Fa27, Mr2k, Mrgn, Rflm, Typn, F22a, Su47, Su57tg, Pkfa, Dark, Zoef, Adf11f, Fa44, Su35, Su37, F04e, F14atg, J39e, Su30, Su34, M29a, F16x, M35d, F14a, F18e, F18etg, M31b, F14d, F18f, Su33, F18x, A10a, F02x, F104, M21b, X02s, ModSu27, ModF14b, ModRflc, ModSu27m, ModSu27mks, ModF15cx, ModF15d, ModSu27ub, ModSu35sx, ModJ15t, ModJ15tType2, ModNextBegin }; // 第二批从同源表46号起连续追加，旧枚举保持。
 struct MountSpecification {
-    const char* code; // 原版资源前缀。
+    const char* code; // 布局标识；同机体的不同皮肤配装可以分开。
     std::array<const char*,3> weaponClasses; // 真实武器类；空项表示该组合未适配。
     std::array<int,3> logicalCounts,poolCounts; // 逻辑队列与持久组件池分别核对。
     std::array<size_t,3> rackOffsets; // 各机型现场反射确认的字段位置。
@@ -16,13 +16,20 @@ struct MountSpecification {
 };
 #include "mount_expansion_data.hpp"
 #include "animated_mount_data.hpp"
+bool mountNextBatch(MountAircraft aircraft) {
+    const int offset=static_cast<int>(aircraft)-static_cast<int>(MountAircraft::ModNextBegin);
+    return offset>=0 && static_cast<size_t>(offset)+46<mountExpansionData().at("planes").size();
+}
 bool mountExpanded(MountAircraft aircraft) {
     return aircraft==MountAircraft::Pkfa || aircraft==MountAircraft::F22a || aircraft==MountAircraft::Su57tg || (aircraft>=MountAircraft::F02a && aircraft<=MountAircraft::Typn) ||
-        (aircraft>=MountAircraft::Su35 && aircraft<=MountAircraft::M21b);
+        (aircraft>=MountAircraft::Su35 && aircraft<=MountAircraft::M21b) ||
+        (aircraft>=MountAircraft::ModSu27 && aircraft<=MountAircraft::ModJ15tType2) || mountNextBatch(aircraft);
 }
+bool mountModExternal(MountAircraft aircraft) { return (aircraft>=MountAircraft::ModSu27 && aircraft<=MountAircraft::ModJ15tType2) || mountNextBatch(aircraft); }
 bool mountLocal(MountAircraft aircraft) { return aircraft==MountAircraft::Pkfa || aircraft==MountAircraft::F22a || (aircraft>=MountAircraft::F14d && aircraft<=MountAircraft::F18x); }
 int mountExpansionIndex(MountAircraft aircraft) {
     require(mountExpanded(aircraft),"扩展挂载：机型未登记");
+    if(mountModExternal(aircraft))return 35+static_cast<int>(aircraft)-static_cast<int>(MountAircraft::ModSu27);
     if(aircraft==MountAircraft::Pkfa)return 32;
     if(aircraft==MountAircraft::F22a)return 33;
     if(aircraft==MountAircraft::Su57tg)return 34;
@@ -31,6 +38,10 @@ int mountExpansionIndex(MountAircraft aircraft) {
 }
 MountAircraft mountExpansionAircraft(size_t index) {
     require(index<mountExpansionData().at("planes").size(),"扩展挂载：机型索引越界");
+    if(index>=35) {
+        require(index<256,"Mod挂载：机型索引超出登记范围");
+        return static_cast<MountAircraft>(static_cast<int>(MountAircraft::ModSu27)+static_cast<int>(index)-35);
+    }
     if(index==32)return MountAircraft::Pkfa;
     if(index==33)return MountAircraft::F22a;
     if(index==34)return MountAircraft::Su57tg;
@@ -95,14 +106,19 @@ struct MountVisual {
     bool nativeVisible{},nativeHidden{}; // 原生最后请求的状态，用于明确退出时归还显示。
     uint64_t physicalBit{}; // 完整绑定后的首个物理位置位；随状态复制/移动，不保存元素指针。
     bool fixedEmitter{}; // 同一绑定内武器角色不变，避免逐组件重复查询JSON。
+    bool fixedLauncher{}; // 完整火箭巢常驻；巢内弹体仅在所选炮管保留原生显隐。
 };
 struct MountMeshOverride {
     MountIdentity component,original,replacement; // 只替换现成组件的弹体网格，保留原生挂点和父链。
     bool preserveCollision{}; // 仅完整碰撞数据已核验的静态挂架，实际换网格前后复核配置。
+    bool changedSockets{}; // 登记挂点调整后，换入/归还时刷新原生子组件世界缓存。
+    std::vector<std::string> changedSocketNames{},unchangedSocketNames{}; // 未改动挂点不触碰；未知挂点仍拒绝。
 };
 struct MountExteriorBones;
 struct LightMountOwnership;
 struct LocalMountOwnership;
+struct ModMountPoseOwnership;
+struct J15tCarrierOwnership;
 struct FixedMountState {
     bool bound{},rebuilding{}; // 重建期间仅固定外观，不改变原生临时武器池取位。
     MountIdentity plane,manager,meshManager; // 限定当前玩家，其他飞机全部直通。
@@ -116,6 +132,8 @@ struct FixedMountState {
     unsigned kindsMask{}; // 每种真实武器占一位，组合变化时重新绑定布局。
     std::array<int,256> order=[] {std::array<int,256> result{};for(int i=0;i<256;++i)result[i]=i;return result;}(); // 当前原生槽对应的持久挂点序号。
     std::array<Addr,64> physical{};
+    std::array<std::array<int,3>,2> sffsTraceLast{std::array<int,3>{-1,-1,-1},std::array<int,3>{-1,-1,-1}};
+    unsigned sffsTraceCount{}; // 每次绑定最多16条静态取位诊断，不读取投射物Actor。
     std::array<size_t,3> rackOffsets{};
     std::array<int,3> poolCounts{};
     std::array<std::vector<int>,3> expansionPositions,expansionSockets,expansionPools; // 逻辑兵装、物理位置和原生供位池分别记录；借位不改变父链。
@@ -133,6 +151,9 @@ struct FixedMountState {
     uint64_t f22InternalMask{},f22SideMask{}; // 按逻辑兵装分别门禁，不能按同一SWP3池一刀切。
     std::array<int,6> f22XsdbPositions{}; // 六槽共用四点时，按当前待发窗口维护持久序号到挂点的映射。
     bool f22XsdbPositionsReady{};
+    std::array<int,3> su27mGpbPositions{}; // 三逻辑槽共用机腹两点，跟随待发游标持续前后轮转。
+    bool su27mGpbPositionsReady{};
+    std::array<std::vector<int>,3> nextPositions; // 第二批非整除压缩布局，按持久槽维护轮转相位。
     uint64_t readyMask{}; // 实际物理位置的聚合就绪状态。
     ULONGLONG animatedVisualAudit{}; // 无状态变化时只周期核对显隐，骨骼/附着位置仍由原生逐帧更新。
     ULONGLONG localAnimationAudit{}; // 局部机构资格巡检独立计时，不被弹药显隐刷新延后。
@@ -144,12 +165,16 @@ struct FixedMountState {
     std::shared_ptr<MountExteriorBones> exteriorBones; // 任务/补给共享同组件时共用一份骨显隐恢复记录。
     std::shared_ptr<LightMountOwnership> light; // 四机独立轻量外观账本，绝不接管完整公共弹舱。
     std::shared_ptr<LocalMountOwnership> local; // 新四机共享实例租约，只维持原生SWP3局部机构。
+    std::shared_ptr<ModMountPoseOwnership> modPose; // Su-35SX/J-15T炮体固定姿态；任务/补给共用同一实例租约。
+    std::array<std::shared_ptr<ModMountPoseOwnership>,3> nextPoses; // 第二批各兵装局部独立租约，不冻结整机。
+    std::shared_ptr<J15tCarrierOwnership> j15tCarrier; // 第二套LASM架保留骨挂点更新，不切换动画或改骨姿态。
     std::bitset<256> pendingReadyMask{}; // 已就绪但等待新池完成原生装填事件的逻辑槽。
     std::string error; // 钩子错误交回 Lua，不能在游戏调用栈中抛出异常。
 } fixedMount;
 bool fixedMountEnabled=false; // Lua 启动时明确启用；默认完全使用原生单 SP 外观。
 bool fixedMountFailed=false; // 实验接入失败后，本次玩家会话保持原生回退。
 std::string fixedMountWarning; // 回退提示独立于兵装事务错误。
+CompatibilityFailures fixedMountFailures; // 同一实例的视觉故障不能靠模型开关清除。
 
 struct MountPreviewState {
     bool active{},nativeOnly{},failed{},pending{}; // 单选/失败仍持有视觉所有权，阻止旧任务布局覆盖原生。
@@ -195,6 +220,21 @@ void mountLocalBind(FixedMountState&,Addr);
 void mountLocalMaintain(FixedMountState&);
 void mountLocalRelease(FixedMountState&);
 void mountLocalBeforeRebuild(FixedMountState&);
+void mountModPoseBind(FixedMountState&);
+void mountNextPoseBind(FixedMountState&,int,MountIdentity,Addr);
+bool mountHasModPose(const FixedMountState&);
+void mountJ15tCarrierBind(FixedMountState&,int,MountIdentity,Addr);
+void mountJ15tCarrierCurrent(const FixedMountState&);
+void mountJ15tCarrierMaintain(FixedMountState&);
+void mountJ15tCarrierBeforeRebuild(FixedMountState&);
+void mountJ15tCarrierRelease(FixedMountState&);
+void mountJ15tCarrierRemember(void*,unsigned,bool) noexcept;
+void mountAnimationInstallHooks();
+extern unsigned mountAnimationNativeDepth;
+void mountModPoseMaintain(FixedMountState&);
+void mountModPoseRelease(FixedMountState&);
+void mountModPoseBeforeRebuild(FixedMountState&);
+void mountModPoseRemember(void*,unsigned,bool=false) noexcept;
 void mountLocalRemember(void*,unsigned,bool=false) noexcept;
 bool mountLocalCopyTransform(void*,const FixedMountState&,int);
 bool mountLightDesired(const FixedMountState&,const MountVisual&,bool);
@@ -270,6 +310,7 @@ bool mountAlive(const MountIdentity& identity) {
     const Addr entry=memory.read<Addr>(base+0x3bcfdb0)+static_cast<Addr>(identity.index)*24; // 当前条目。
     return memory.read<Addr>(entry)==identity.address && memory.read<int>(entry+16)==identity.serial;
 }
+#include "native_weak_identity.hpp"
 // 同一段只读循环复用对象表头，条目仍逐个核对地址和序列号；不缓存跨帧内存页。
 // 作用域内不能调用ProcessEvent、生成/回收对象或其他可能重入引擎的接口。
 struct MountIdentityBatch {
@@ -318,7 +359,13 @@ MountAircraft mountAircraft(Addr plane) {
         const std::string name=mountName(cls);
         for(size_t i=0;i<mountExpansionData().at("planes").size();++i) {
             const auto code=mountExpansionData().at("planes").at(i).at("code").get<std::string>();
-            if(name=="AcePlayerPawn_"+code+"_C" && mountName(read<Addr>(cls+0x20))=="/Game/Blueprint/Player/Pawn/AcePlayerPawn_"+code)
+            const auto& definition=mountExpansionData().at("planes").at(i);
+            if(definition.contains("pawn_classes")) {
+                // J-15T皮肤可平级继承通用Pawn；只准入最派生的精确类，不借父类接受未知皮肤。
+                if(depth==0)for(const auto& pawn:definition.at("pawn_classes"))if(name==pawn.at("name").get<std::string>() &&
+                    mountName(read<Addr>(cls+0x20))==pawn.at("package").get<std::string>())
+                    return definition.value("models_disabled",false)?MountAircraft::Unsupported:mountExpansionAircraft(i);
+            } else if(name=="AcePlayerPawn_"+code+"_C" && mountName(read<Addr>(cls+0x20))=="/Game/Blueprint/Player/Pawn/AcePlayerPawn_"+code)
                 return mountExpansionAircraft(i);
         } // 只有已知类名才进一步检查所属资源包。
         if(name=="AcePlayerPawn_su30sm_C" && mountName(read<Addr>(cls+0x20))=="/Game/Blueprint/Player/Pawn/AcePlayerPawn_su30sm")return MountAircraft::Su30sm;
@@ -361,8 +408,11 @@ float fixedMountElapsed(int index,float duration,float elapsed) {
 // 所有取位及F-15E换位完成后建立反向表，保留原线性查找的首个匹配语义。
 void mountBindVisualPositions(FixedMountState& state) {
     require(state.physicalCount>=0 && state.physicalCount<=static_cast<int>(state.physical.size()),"固定挂载：物理位置表越界");
-    std::array<bool,3> emitters{};
-    for(int pool=0;pool<3;++pool)emitters[pool]=mountFixedEmitter(state.aircraft,pool);
+    std::array<bool,3> emitters{},launchers{};
+    for(int pool=0;pool<3;++pool) {
+        emitters[pool]=mountFixedEmitter(state.aircraft,pool);
+        launchers[pool]=mountNextBatch(state.aircraft) && mountExpansionDefinition(state.aircraft).at("groups").at(pool).value("fixed_launcher",false);
+    }
     state.f22InternalMask=state.f22SideMask=0;
     if(state.aircraft==MountAircraft::F22a)for(int kind=0;kind<3;++kind)
         for(int position:state.expansionPositions[kind]) {
@@ -370,7 +420,7 @@ void mountBindVisualPositions(FixedMountState& state) {
             (kind==2?state.f22SideMask:state.f22InternalMask)|=uint64_t{1}<<position;
         }
     for(auto& visual:state.visuals) {
-        visual.physicalBit=0;visual.fixedEmitter=emitters[visual.pool];
+        visual.physicalBit=0;visual.fixedEmitter=emitters[visual.pool];visual.fixedLauncher=launchers[visual.pool];
         if(visual.index<0)continue;
         for(int position=0;position<state.physicalCount;++position)
             if(state.physical[position]==visual.identity.address) {
@@ -397,6 +447,8 @@ bool mountDesired(const FixedMountState& state,const MountVisual& visual,bool gr
     }
     if(mountAnimated(state.aircraft) && !(animationGate<0?mountAnimationShow(state,visual):animationGate!=0))return false;
     if(state.aircraft==MountAircraft::F15e && visual.pool==2)return (state.kindsMask&4)!=0; // 空 TLS 发射组件与炮体同寿命。
+    if(visual.fixedLauncher)
+        return (state.kindsMask&(1u<<visual.pool)) && visual.physicalBit && visual.nativeVisible && !visual.nativeHidden;
     if(visual.fixedEmitter)
         return (state.kindsMask&(1u<<visual.pool)) && visual.nativeVisible; // 固定炮口/效果源不套用消耗弹模型规则。
     if((state.aircraft==MountAircraft::Pkfa || state.aircraft==MountAircraft::Su57tg) &&
@@ -478,6 +530,11 @@ bool fixedMountRelease() {
     catch(const std::exception& error) { pending.aircraft=fixedMount.aircraft;pending.light=fixedMount.light;failure(error); }
     try { mountLocalRelease(fixedMount); }
     catch(const std::exception& error) { pending.aircraft=fixedMount.aircraft;pending.local=fixedMount.local;failure(error); }
+    try { mountModPoseRelease(fixedMount); }
+    catch(const std::exception& error) {
+        pending.aircraft=fixedMount.aircraft;pending.modPose=fixedMount.modPose;pending.nextPoses=fixedMount.nextPoses;
+        pending.j15tCarrier=fixedMount.j15tCarrier;failure(error);
+    }
     for(const auto& item:fixedMount.meshOverrides)try {
         mountApplyMesh(item,false);
     }catch(const std::exception& error) { pending.meshOverrides.push_back(item);failure(error); }
@@ -511,6 +568,11 @@ bool fixedMountRelease() {
 void fixedMountFail(const char* message) noexcept {
     const std::string failure=message; // 清理会销毁状态字符串，先取得独立副本。
     fixedMountFailed=true;fixedMountWarning="多 SP 挂载已回退为原生单 SP："+failure;
+    if(fixedMount.plane.address) {
+        const CompatibilityContext context{compatibilityIdentity(fixedMount.plane),
+            compatibilityIdentity(fixedMount.animationActivator),{}};
+        fixedMountFailures.recordLocal(context,"visual",fixedMountWarning.c_str());
+    } // 先保存原实例及首个原因，归还会清空布局；没有身份时不牵连旧机体。
     try {
         nativeLog(std::string("FIXED_MOUNT_ERROR ")+failure);
         fixedMountRelease();
@@ -580,15 +642,47 @@ void mountF22UpdateXsdbPositions(FixedMountState& state,int cursor,int window,co
         state.f22XsdbPositions[order[(cursor+distance)%6]]=(anchor+distance)%4;
     state.f22XsdbPositionsReady=true;
 }
-// 同一个映射同时用于显示和发射；QAAM 四槽、6AAM/LAGM 六槽均按原生顺序轮转。
+bool mountSu27mCompactGpb(const FixedMountState& state,int kind) {
+    return state.aircraft==MountAircraft::ModSu27m && kind==1;
+}
+void mountSu27mUpdateGpbPositions(FixedMountState& state,int cursor,int window,const std::array<int,3>& order) {
+    require(state.logicalCounts[1]==3 && state.expansionPositions[1].size()==2 && cursor>=0 && cursor<3 && window==2,
+        "Su-27M：双枚LGPB的三槽双窗口契约改变");
+    std::array<bool,3> seen{};
+    for(int ordinal:order) {
+        require(ordinal>=0 && ordinal<3 && !seen[ordinal],"Su-27M：LGPB持久槽序无效");seen[ordinal]=true;
+    }
+    const int head=order[cursor];
+    const int anchor=state.su27mGpbPositionsReady?state.su27mGpbPositions[head]:0;
+    require(anchor>=0 && anchor<2,"Su-27M：LGPB机腹位置无效");
+    for(int distance=0;distance<3;++distance)state.su27mGpbPositions[order[(cursor+distance)%3]]=(anchor+distance)%2;
+    state.su27mGpbPositionsReady=true;
+}
+// 显示与发射共用映射；不改变原生逻辑槽和轮转顺序。
+void mountNextUpdatePositions(FixedMountState& state,int kind,int cursor,int window,const int* order,int count) {
+    if(!mountNextBatch(state.aircraft))return;
+    const int physical=static_cast<int>(state.expansionPositions[kind].size());
+    if(physical<=0 || count%physical==0 || window>physical) {state.nextPositions[kind].clear();return;}
+    require(count>0 && count<=256 && count==state.logicalCounts[kind] && cursor>=0 && cursor<count && window>0,
+        "压缩挂载：原生槽或装填窗口改变");
+    std::bitset<256> seen;
+    for(int i=0;i<count;++i) {require(order[i]>=0 && order[i]<count && !seen[order[i]],"压缩挂载：持久槽序无效");seen.set(order[i]);}
+    auto& positions=state.nextPositions[kind];const int anchor=positions.empty()?0:positions.at(order[cursor]);
+    positions.resize(count);
+    for(int distance=0;distance<count;++distance)positions[order[(cursor+distance)%count]]=(anchor+distance)%physical;
+}
 int mountPhysical(const FixedMountState& state,int kind,int ordinal) {
     require(kind>=0 && kind<3,"固定挂载：未知武器种类");
     if(mountExpanded(state.aircraft) || mountAnimated(state.aircraft) || mountLight(state.aircraft)) {
         require(ordinal>=0 && ordinal<(mountAnimated(state.aircraft)?256:state.logicalCounts[kind]),"扩展挂载：持久序号越界");
         const auto& positions=state.expansionPositions[kind];
         require(!positions.empty(),"扩展挂载：未登记发射位置");
+        if(mountNextBatch(state.aircraft) && !state.nextPositions[kind].empty())
+            return positions.at(state.nextPositions[kind].at(ordinal));
         if(mountF22CompactXsdb(state,kind) && state.f22XsdbPositionsReady)
             return positions.at(static_cast<size_t>(state.f22XsdbPositions[ordinal]));
+        if(mountSu27mCompactGpb(state,kind) && state.su27mGpbPositionsReady)
+            return positions.at(static_cast<size_t>(state.su27mGpbPositions[ordinal]));
         return positions.at(static_cast<size_t>(ordinal)%positions.size());
     }
     const int count=state.logicalCounts[kind]; // 逻辑数量不因物理位置减少而改变。
@@ -612,7 +706,42 @@ int mountPhysical(const FixedMountState& state,int kind,int ordinal) {
 }
 int mountPhysical(int kind,int ordinal) { return mountPhysical(fixedMount,kind,ordinal); }
 // 逻辑槽映射物理位置，不修改原生隐藏/恢复索引，也不改变六发数量。
-bool mountCopyTransform(void* output,int slot) {
+void mountTraceSffs(int site,int slot,int ordinal,int physical,Addr component) noexcept {
+    try {
+        if(!mountNextBatch(fixedMount.aircraft) || fixedMount.sffsTraceCount>=16 ||
+            mountExpansionDefinition(fixedMount.aircraft).at("code")!="su25b" || fixedMount.weaponKinds[session.active]!=2)return;
+        const Addr nativeGroup=groupOf(session.activator,true);
+        const int cursor=read<int>(nativeGroup+0x14);
+        const std::array<int,3> key{slot,ordinal,cursor};
+        if(fixedMount.sffsTraceLast[site]==key)return;
+        fixedMount.sffsTraceLast[site]=key;++fixedMount.sffsTraceCount;
+        auto pose=[](Addr address) {
+            checkMemory(address,48);std::array<float,4> rotation{};std::array<float,3> position{},scale{};
+            std::memcpy(rotation.data(),reinterpret_cast<void*>(address),16);
+            std::memcpy(position.data(),reinterpret_cast<void*>(address+16),12);
+            std::memcpy(scale.data(),reinterpret_cast<void*>(address+32),12);
+            return Json{{"rotation",rotation},{"position",position},{"scale",scale}};
+        };
+        Json trace{{"event","SU25TM2_SFFS_MOUNT_ROUTE"},{"site",site==0?"mesh":"selection"},
+            {"mask",fixedMount.kindsMask},{"logical_slot",slot},{"ordinal",ordinal},{"cursor",cursor},
+            {"physical",physical},{"component_index",mountIdentity(component).index},
+            {"socket",mountNameIndex(read<unsigned>(component+0x108))},{"mapped_world",pose(component+0x180)}};
+        // 与原生0x8a0960同一路由，仅记录已有组件的世界姿态；不调用游戏取位函数。
+        try {
+            const Addr routes=read<Addr>(fixedMount.meshManager.address+0xf0);
+            const int groups=read<int>(fixedMount.meshManager.address+0xf8);
+            if(routes && groups>2 && groups<=16) {
+                const Addr route=routes+2*16;const Addr data=read<Addr>(route);const int count=read<int>(route+8);
+                if(data && count>0 && count<=256) {
+                    const Addr original=read<Addr>(data+(slot%count)*32);
+                    if(original && mountAlive(mountIdentity(original)))trace["native_route_world"]=pose(original+0x180);
+                }
+            }
+        }catch(...) {trace["native_route_unavailable"]=true;}
+        nativeLog(trace.dump());
+    }catch(...) {} // 诊断失败不影响已经核验的发射取位。
+}
+bool mountCopyTransform(void* output,int slot,int traceSite=0) {
     const int count=fixedMount.logicalCounts[fixedMount.weaponKinds[session.active]]; // 当前武器自己的逻辑槽数。
     require(slot>=0 && slot<count,"固定挂载：发射槽超出原生范围");
     const int ordinal=fixedMount.order[slot],kind=fixedMount.weaponKinds[session.active]; // 已重排的持久序号。
@@ -631,7 +760,16 @@ bool mountCopyTransform(void* output,int slot) {
         std::copy_n(fixedMount.order.begin(),6,order.begin());
         mountF22UpdateXsdbPositions(fixedMount,read<int>(group+0x14),read<int>(group+0x10),order);
     }
-    if(fixedMount.aircraft==MountAircraft::M21b && kind==0)mountCfaMuzzleSync(); // 单吊舱开火时维护右侧火光，保留两发。
+    if(mountSu27mCompactGpb(fixedMount,kind)) {
+        const Addr group=groupOf(session.activator,true);std::array<int,3> order{};
+        std::copy_n(fixedMount.order.begin(),3,order.begin());
+        mountSu27mUpdateGpbPositions(fixedMount,read<int>(group+0x14),read<int>(group+0x10),order);
+    }
+    if(mountNextBatch(fixedMount.aircraft)) {
+        const Addr group=groupOf(session.activator,true);
+        mountNextUpdatePositions(fixedMount,kind,read<int>(group+0x14),read<int>(group+0x10),fixedMount.order.data(),count);
+    }
+    if((fixedMount.aircraft==MountAircraft::M21b && kind==0) || (mountNextBatch(fixedMount.aircraft) && mountExpansionDefinition(fixedMount.aircraft).at("groups").at(kind).value("gun_pod",false)))mountCfaMuzzleSync(); // 单吊舱开火时维护右侧火光，保留两发。
     const int physical=mountPhysical(kind,ordinal); // 与显隐聚合共用映射。
     if(mountLight(fixedMount.aircraft))return mountLightCopyTransform(output,fixedMount,physical);
     if(mountAnimated(fixedMount.aircraft))return mountAnimationCopyTransform(output,fixedMount,physical);
@@ -641,6 +779,7 @@ bool mountCopyTransform(void* output,int slot) {
     require(visual!=fixedMount.visuals.end() && mountAlive(visual->identity),"固定挂载：目的模型身份失效");
     checkMemory(component+0x180,48);checkMemory(reinterpret_cast<Addr>(output),48);
     std::memcpy(output,reinterpret_cast<void*>(component+0x180),48);
+    mountTraceSffs(traceSite,slot,ordinal,physical,component);
     return true;
 }
 // 原生显示和实际发射都可能使用逻辑槽取位；普通导弹、其他飞机及重建过程保持原生。
@@ -665,7 +804,7 @@ void mountSelection(void* manager,unsigned char group,void* output,int* selected
         const int count=read<int>(nativeGroup+0x70); // 活动索引表长度。
         require(*selected<count && count<=fixedMount.logicalCounts[fixedMount.weaponKinds[session.active]],"固定挂载：原生选槽索引无效");
         const int slot=read<int>(read<Addr>(nativeGroup+0x68)+static_cast<Addr>(*selected)*4); // 转换为逻辑槽。
-        mountCopyTransform(output,slot);
+        mountCopyTransform(output,slot,1);
     }catch(const std::exception& error) { fixedMountFail(error.what()); }
 }
 // 原生总显隐只遍历当前路由；补充更新未激活 SP 的固定模型。
@@ -745,8 +884,9 @@ void mountBindVisuals(FixedMountState& state,Addr plane,Addr activator) {
     const auto& specification=mountSpecification(aircraft);
     const bool single=aircraft==MountAircraft::Su30sm && (kindsMask==1 || kindsMask==2 || kindsMask==4);
     if(single)state.physicalCount=specification.logicalCounts[kindsMask==1?0:kindsMask==2?1:2];
-    state.plane=mountIdentity(plane);
-    state.animationActivator=mountIdentity(activator);
+    require(read<Addr>(plane+0x11a8)==activator,"固定挂载：激活器不属于当前玩家");
+    state.plane=mountRetainedIdentity(plane);
+    state.animationActivator=mountRetainedIdentity(activator);
     state.manager=mountIdentity(read<Addr>(activator+0x260));
     state.meshManager=mountIdentity(read<Addr>(state.manager.address+0x150));
     state.root=mountIdentity(read<Addr>(plane+0x160));
@@ -816,6 +956,7 @@ void mountBindVisuals(FixedMountState& state,Addr plane,Addr activator) {
 #include "static_mount_collision.hpp"
 #include "mount_rack_collision.hpp"
 #include "light_mount.hpp"
+#include "mod_mount_pose.hpp"
 #include "cfa_muzzle_visual.hpp"
 #include "f22_exterior_bones.hpp"
 #include "mount_exterior.hpp"
@@ -833,6 +974,8 @@ bool mountLocalBayQualified(const FixedMountState& state, Addr engine) {
     const auto& bay=aircraftBayAnimation;
     const char* body=state.aircraft==MountAircraft::F22a?"f22a":
         state.aircraft==MountAircraft::Pkfa?"pkfa":nullptr;
+    if(body && aircraftBayFailures.find(compatibilityIdentity(state.plane)))
+        throw std::runtime_error("共用舱门已停止，当前机体不能重启多SP模型；请退出任务 / Bay animation has stopped; leave the mission before restoring multi-SP models");
     return body && bay.bound && bay.profile && bay.engine==engine &&
         mountSameIdentity(bay.plane,state.plane) &&
         mountSameIdentity(bay.activator,state.animationActivator) &&
@@ -879,6 +1022,9 @@ void fixedMountRefresh(double time) {
     if(mountLocal(fixedMount.aircraft) && GetTickCount64()-fixedMount.localAnimationAudit>=100) {
         mountLocalMaintain(fixedMount);fixedMount.localAnimationAudit=GetTickCount64();
     }
+    if(mountHasModPose(fixedMount) && GetTickCount64()-fixedMount.localAnimationAudit>=100) {
+        mountModPoseMaintain(fixedMount);fixedMount.localAnimationAudit=GetTickCount64();
+    }
     if(mountLight(fixedMount.aircraft)) {
         if(GetTickCount64()-fixedMount.animatedVisualAudit<100)return;
         mountLightMaintain(fixedMount);
@@ -900,10 +1046,22 @@ void fixedMountRefresh(double time) {
         require(group.slots.size()==static_cast<size_t>(count) && dualsp::validAmmoCount(ammo) && window>=0 && window<=count && cursor>=0 && cursor<count,"固定挂载：逻辑队列无效");
         const int kind=fixedMount.weaponKinds[weapon];
         const bool compactXsdb=mountF22CompactXsdb(fixedMount,kind);
+        const bool compactGpb=mountSu27mCompactGpb(fixedMount,kind);
         if(compactXsdb) {
             std::array<int,6> order{};
             for(int i=0;i<6;++i)order[i]=group.slots[i].mountOrdinal;
             mountF22UpdateXsdbPositions(fixedMount,cursor,window,order);
+        }
+        if(compactGpb) {
+            require(count==3,"Su-27M：LGPB原生逻辑槽数改变");
+            std::array<int,3> order{};
+            for(int i=0;i<3;++i)order[i]=group.slots[i].mountOrdinal;
+            mountSu27mUpdateGpbPositions(fixedMount,cursor,window,order);
+        }
+        if(mountNextBatch(fixedMount.aircraft)) {
+            std::array<int,256> order{};require(count<=256,"压缩挂载：逻辑槽超出容量");
+            for(int i=0;i<count;++i)order[i]=group.slots[i].mountOrdinal;
+            mountNextUpdatePositions(fixedMount,kind,cursor,window,order.data(),count);
         }
         require(time+0.001>=group.capturedTime,"固定挂载：游戏时间回退，等待检查点恢复");
         const double delta=std::max(0.0,time-group.capturedTime); // 与现有冷却缓存使用相同的时间校验。
@@ -927,8 +1085,8 @@ void fixedMountRefresh(double time) {
                 const Slot& loading=group.slots[(cursor+distance)%count]; // 新进入待发窗口的槽。
                 if(dualsp::advanceReload(loading.duration,loading.elapsed,delta,true)>=loading.duration)continue;
                 const Slot& fired=group.slots[(cursor+distance+count-window)%count]; // 由原生轮转关系确定空位，不另外计时。
-                // 四点窗口中新补装槽与刚发射槽共享同一物理点；不能按六槽环绕的静态余数回推。
-                vacancies|=uint64_t{1}<<mountPhysical(kind,compactXsdb?loading.mountOrdinal:fired.mountOrdinal);
+                // 压缩布局按当前装填槽确定空位，不能按逻辑槽环绕的静态余数回推。
+                vacancies|=uint64_t{1}<<mountPhysical(kind,(compactXsdb || compactGpb || !fixedMount.nextPositions[kind].empty())?loading.mountOrdinal:fired.mountOrdinal);
             }
             weaponMask=(weaponMask&~vacancies)|readyWindow; // 共用位置已有真实待发弹时，真实待发状态优先。
         }
@@ -946,6 +1104,19 @@ void fixedMountRefresh(double time) {
 // 在完整兵装事务后绑定；静态组合先匹配真实类，再检查各机体现场核对的布局。
 void fixedMountCommit(const Command& command) {
     if(!fixedMountEnabled || fixedMountFailed) { mountPreviewRelease(0,false);fixedMountRelease();return; }
+    if(!fixedMountFailures.empty()) {
+        const auto player=mountIdentity(command.plane);
+        {
+            const MountIdentityBatch identities;
+            fixedMountFailures.forgetDestroyedContexts([&](const auto& old) {
+                return !identities.alive({old.player.address,old.player.index,old.player.serial});
+            });
+        }
+        if(const auto* fault=fixedMountFailures.find(compatibilityIdentity(player))) {
+            fixedMountFailed=true;fixedMountWarning=fault->message.data();
+            fixedMountRelease();return;
+        }
+    }
     CfaWorkScope admission(5);
     if(command.op=="checkpoint_save" || command.op=="snapshot") { fixedMountRefresh(command.time);return; }
     if(session.count<1) { fixedMountRelease();return; }
@@ -960,6 +1131,9 @@ void fixedMountCommit(const Command& command) {
         for(int candidate=0;candidate<3;++candidate)
             if(specification.weaponClasses[candidate] && name==specification.weaponClasses[candidate])kind=candidate;
         if(kind<0) { fixedMountRelease();return; }
+        if(mountModExternal(aircraft))require(mountName(read<Addr>(session.special[index].weaponClass+0x20))==
+            mountExpansionDefinition(aircraft).at("groups").at(kind).at("class_package").get<std::string>(),
+            "Mod挂载：兵装类包与已核原包不同");
         if(aircraft==MountAircraft::X02s) {
             const auto shortName=name.substr(0,name.size()-2);
             if(mountName(read<Addr>(session.special[index].weaponClass+0x20))!=
@@ -972,15 +1146,17 @@ void fixedMountCommit(const Command& command) {
         require(!(kindsMask&(1u<<kinds[index])),"固定挂载：武器类重复");
         kindsMask|=1u<<kinds[index];
     }
-    // 单QAAM保留四处库存外观；X-02S单EML也固定炮体，其余单挂仍由原生管理。
+    // 单QAAM保库存外观，限定EML固定炮体，Su-27M单LGPB按作者指定保双枚机腹。
     const bool singleQaam=session.count==1 && aircraft==MountAircraft::Su30sm && kindsMask==4;
     admission.stop();
     const bool singleX02Eml=session.count==1 && aircraft==MountAircraft::X02s && kindsMask==4;
-    if(session.count==1 && !singleQaam && !singleX02Eml) { fixedMountRelease();return; }
+    const bool singleModEml=session.count==1 && (aircraft==MountAircraft::ModSu35sx || aircraft==MountAircraft::ModJ15t) && kindsMask==4;
+    const bool singleModGpb=session.count==1 && aircraft==MountAircraft::ModSu27m && kindsMask==2;
+    if(session.count==1 && !singleQaam && !singleX02Eml && !singleModEml && !singleModGpb) { fixedMountRelease();return; }
     if(mountExpansionNative(aircraft,kindsMask)) { fixedMountRelease();return; }
     if(mountExterior(aircraft) && !(kindsMask&4u)) { fixedMountRelease();return; } // 无8AAM/PLSL的组合完全原生。
     if(mountLight(aircraft) && mountLightNative(aircraft,kindsMask)) { fixedMountRelease();return; }
-    require(singleQaam || singleX02Eml || (session.count==2 && (kindsMask==3 || kindsMask==5 || kindsMask==6)) ||
+    require(singleQaam || singleX02Eml || singleModEml || singleModGpb || (session.count==2 && (kindsMask==3 || kindsMask==5 || kindsMask==6)) ||
         (session.count==3 && kindsMask==7),"固定挂载：已识别兵装组合与槽数不符");
         if(!fixedMount.bound || fixedMount.plane.address!=command.plane || fixedMount.aircraft!=aircraft || fixedMount.kindsMask!=kindsMask) {
         const auto order=fixedMount.order; // restore 可能已为检查点的新实例重建顺序。
@@ -1005,7 +1181,11 @@ void fixedMountCommit(const Command& command) {
     }
     fixedMount.weaponKinds=kinds;
     for(int index=0;index<session.count;++index)fixedMount.weaponClasses[index]=session.special[index].weaponClass;
-    if(command.op=="setup" || command.op=="resupply_setup" || command.op=="debug_setup" || command.op=="resupply")for(size_t i=0;i<fixedMount.order.size();++i)fixedMount.order[i]=static_cast<int>(i);
+    if(command.op=="setup" || command.op=="resupply_setup" || command.op=="debug_setup" || command.op=="resupply") {
+        for(size_t i=0;i<fixedMount.order.size();++i)fixedMount.order[i]=static_cast<int>(i);
+        fixedMount.su27mGpbPositionsReady=false;
+        for(auto& positions:fixedMount.nextPositions)positions.clear();
+    }
     if(aircraft==MountAircraft::F35c && (kindsMask&4) &&
        (command.op=="setup" || command.op=="resupply_setup" || command.op=="debug_setup" || command.op=="resupply" ||
         command.op=="switch" || command.op=="checkpoint_restore" || command.op=="debug_mount")) {
@@ -1018,6 +1198,7 @@ void fixedMountCommit(const Command& command) {
     }
     fixedMount.rebuilding=false;
     if(mountLocal(aircraft))mountLocalMaintain(fixedMount);
+    if(mountHasModPose(fixedMount))mountModPoseMaintain(fixedMount);
     { CfaWorkScope cost(6);mountLightAnimationCommit(); } // CFA公共进度仍由原生推进。
     { CfaWorkScope cost(7);mountCfaMuzzlePrune();mountCfaMuzzleSync(true); } // 重建提交必须重新发现炮口，不复用旧组件资格。
     fixedMount.animatedVisualAudit=0; // 兵装重建后所有布局立即刷新，不能被稳定期巡检限频挡住。
@@ -1035,6 +1216,7 @@ MountRebuildSnapshot fixedMountBeforeRebuild(const Command& command,int nativeCo
         if(mountExterior(fixedMount.aircraft))mountExteriorBeforeRebuild(fixedMount);
         if(mountLight(fixedMount.aircraft))mountLightBeforeRebuild(command); // CFA同布局保骨租约，动画调度仍归还后重采。
         if(mountLocal(fixedMount.aircraft))mountLocalBeforeRebuild(fixedMount); // Init期间以真实原生请求形成下一次恢复基线。
+        mountModPoseBeforeRebuild(fixedMount);
         mountLightAnimationBeforeRebuild(command,nativeConfig);
         require(!mountAnimationPendingSwitch.valid,"动画挂载：上一切换尚未完成，拒绝覆盖快照");
         if(mountAnimationHost.controller.active() && mountAnimationHost.binding.scene==1 &&

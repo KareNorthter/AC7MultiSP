@@ -1,0 +1,67 @@
+{
+  "version": "2.27.1 beta5",
+  "channel": "candidate",
+  "date": "2026-11-06",
+  "source_commit": "0a159f960965d79fe0e17860c06c4901c9c0d5fb",
+  "source_intake": "evidence/2.27.1-beta5-source-integration.json",
+  "research_source": "7127dd7d8d6ac6fb026d4fd35d5c79776362a23b",
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta5\\AC7MultiSP_Installer_2.27.1_beta5.exe",
+  "sha256": "f845845f5c85513ac31fe624336e0527258445e0059b94b14123a18c367034f9",
+  "size": 261923328,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261106-2.27.1-beta5-build\\delivery-receipt.json",
+  "build_receipt_sha256": "048c9386e1c0827e5635b6d3c7e45dd0dea756b034a07e3b4ce3f4e249c410ff",
+  "author_signing": {
+    "release_id": "96915569c64c46a7ab1b454cd1cd7a28",
+    "release_verified": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "frozen_sources_match": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_player_documents_unchanged_and_packaged_exact": true,
+    "installer_preserved": true,
+    "candidate_version_verified": true,
+    "mount_assets": 217,
+    "mount_members": 434,
+    "mount_pak_independently_read_back": true,
+    "all_old200_resources_unchanged": true,
+    "protected_core_unchanged": true,
+    "copied_exe_matches": true
+  },
+  "combined_table": {
+    "records": 93,
+    "active_layouts": 91,
+    "combination_decisions": 637,
+    "native_fallback_decisions": 4,
+    "assets": 217,
+    "members": 434,
+    "sha256": "04c4dd1bb42af99cd98acf7186348e1eefc9ae36870c591b633b6f12c8d8c91d"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "changes": [
+    "J-15T第二套LASM骨架载体更新租约及归还。",
+    "ACTIVE仅位置刷新及容差姿态回读，失败保留补偿责任。",
+    "Su-37U准确HGP持久占位网格与包别名；不修改投射物。",
+    "MKM带GPB时导弹与架移出机腹，避让完整Damocles。",
+    "F-15M后腹两枚HVAA及8AGM扩容；F-CK-1C混挂隐藏油箱；F-8E撤除模型接入。",
+    "两套Su-25TM完整巢分区、TM1四枚4AGM及UGB内侧挂位、TM2双挂八站、SFFS限量取位诊断。"
+  ],
+  "manual_checklist_added": false,
+  "tests_run": false,
+  "installed": false,
+  "game_operated": false,
+  "pushed": false,
+  "uploaded": false,
+  "limits": "Su-25TM2 SFFS实际投放偏移尚未确证修复，仅加入取位诊断；本轮完整构建与包内核对不代替游戏验收。"
+}

@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "status": "source_and_inputs_prepared_not_compiled",
+  "task_date": "2026-11-04",
+  "branch": "codex/research-mod-external-layouts",
+  "pre_change_head": "1273f2f0627c20cb1da0f76cefc250620d6279b4",
+  "main_observed": "8df022849f6ae03ca36331c2b4bb75c30a2037fd",
+  "source_version": "2.27.1 beta1",
+  "observed_game_version": "2.27.1 beta3",
+  "current": {
+    "layout_profiles": 46,
+    "combination_decisions": 322,
+    "assets": 139,
+    "members": 278,
+    "new_assets": 3
+  },
+  "changed_layouts": [
+    "su27m",
+    "j15t"
+  ],
+  "baseline_preserved": {
+    "other44_profiles": true,
+    "all136_asset_ids_and_bytes": true,
+    "old_collision_entries": true,
+    "j15t_type2_layout_unchanged": true
+  },
+  "su27m_capacities": {
+    "1": [
+      4,
+      0,
+      0
+    ],
+    "2": [
+      0,
+      2,
+      0
+    ],
+    "3": [
+      4,
+      2,
+      0
+    ],
+    "4": [
+      0,
+      0,
+      10
+    ],
+    "5": [
+      4,
+      0,
+      6
+    ],
+    "6": [
+      0,
+      2,
+      8
+    ],
+    "7": [
+      4,
+      2,
+      4
+    ]
+  },
+  "lgpb_source_review": {
+    "source_contract": "3逻辑槽/2窗口/2物理位置",
+    "mapping": "当前待发持久序号作锚，游标前移时连续前后轮转",
+    "copy_transform_and_visibility_share_mapping": true,
+    "reload_vacancy_uses_loading_slot_mapping": true,
+    "setup_resupply_resets_phase": true,
+    "ordinary_sp_switch_retains_phase": true,
+    "runtime_firing_verified": false
+  },
+  "j15t_eml_belly_empty_masks": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "diagnosis": {
+    "file": "evidence/mount-feedback-diagnosis-20261104.json",
+    "sha256": "b757b68cea529efa7512ea6e351ccb28bb2c1179f452fa46829ab6b968bfc19e",
+    "live_capture_read_only": true,
+    "runtime_verified_after_source_fix": false
+  },
+  "static_geometry": {
+    "receipt": "mount-feedback-geometry-review-20261104.json",
+    "sha256": "ffff7325f832b41ca3cfdef134d3373845b89b457b391a4ed96a6ddae2ffbeb7",
+    "combinations": 21,
+    "contacts": 0,
+    "borrowed_xlaa_body_contacts": 0,
+    "boundary": "静态参考姿态，不证明动态投放、补装、恢复与性能"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-live\\resources-r1\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-live\\resources-r1\\input-manifest.json",
+    "manifest_sha256": "6e9aeebf39d950bec39bbc819fc2ed9553796d1d5cb97ab343291aeefaed447f",
+    "all_members_qualified": true,
+    "members_sha256": "45acea3e4ee76150a94ef33646aea19c96d62ebd45e437d67651033622156607"
+  },
+  "generated_sources": {
+    "cpp_matches": true,
+    "lua_matches": true
+  },
+  "frozen_source_inventory": {
+    "file_count": 562,
+    "sha256": "007378b33c7094fec2e1d6928f6ab2fe39b3e9561d49f777962ab8460a43d421",
+    "algorithm": "source_snapshot()结果按键排序、UTF-8紧凑JSON后SHA256"
+  },
+  "source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "3e072871d535d36639cdee83003d311be3da7580f823f657d241c34e2fbc493e",
+    "src/build_mount_assets.py": "8bf481954e739c86d335315138084830593b3f314b3523bc535b92d41857bf68",
+    "src/mod_mount_pose.hpp": "11231ef138581dac949a9af20ba6c4a67dc78b954a937ff1d70afafe1b9ae763",
+    "src/mount_expansion.hpp": "4b721bd875074878d95696c59b411b82f065870a489c553048b97bc73e6bf659",
+    "src/mount_expansion_data.hpp": "0f241e70362be4a47d206162ff47345648772d75c660d16c78ba9ae7772c6d86",
+    "src/release_tools.py": "5e6adff369959180bc633c8a1e71e5117e0ecb7d615f4ebf6ef96495960c1535",
+    "src/research/build_runtime_mount_data.py": "21f239427e45cf8c1ad0c102266c94b33ff46a59eb88760ff5a215f78d0589c8",
+    "src/su30sm_fixed_mount.hpp": "2d5fd9301b9560ba85fe8b97ca0ee251edfef6ddb186aa7852af8565f64bc87a",
+    "evidence/mount-feedback-diagnosis-20261104.json": "b757b68cea529efa7512ea6e351ccb28bb2c1179f452fa46829ab6b968bfc19e",
+    "evidence/mount-feedback-geometry-review-20261104.json": "ffff7325f832b41ca3cfdef134d3373845b89b457b391a4ed96a6ddae2ffbeb7",
+    "evidence/mount-feedback-runtime-source-20261104.json": "39b5d767c3b9db3e97bf8012743de3847e77c09876be870654521a46b15668a8",
+    "src/research/mount_feedback_data.py": "f587f10225e3f9c353754cee71dd9976fcc36eb7a3a297fc4967fba3a202ab82",
+    "src/research/prepare_mount_feedback.py": "02898f0ce74909c5a3fcf81c660e8fd582bfc9ef0f1302c6bf99193a4258f0aa"
+  },
+  "python_ast_parsed": [
+    "src/build_mount_assets.py",
+    "src/release_tools.py",
+    "src/research/build_runtime_mount_data.py",
+    "src/research/mount_feedback_data.py",
+    "src/research/prepare_mount_feedback.py"
+  ],
+  "dependency_files": {
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang++.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\test-python\\lupa\\lua54.cp313-win_amd64.pyd": "2dff1bb749845297321e8fe1693853040b8a5daa2992ddae728b50e4bbc32323",
+    "E:\\AC7_MultiSP\\tools\\pefile.py": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345",
+    "E:\\AC7_MultiSP\\tools\\test-python\\cryptography\\__init__.py": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a"
+  },
+  "protected_files": {
+    "dist/DualSP/bin/DualSP.dll": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "dist/DualSP/cores/1.0.1/DualSP.dll": "ea3c9c17456eae89289621e40225f7d4cc2f192ae051e97725febfddb9ba27af",
+    "dist/DualSP/cores/1.1.0/DualSP.dll": "da449197f3c2ee7a375589ab9475d454d6da72d4419b652c1464d3ce388fa597",
+    "dist/DualSP/cores/2.0/DualSP.dll": "ff21e6818b74446ccc93a2303ccf13d0fd1ef0b9be68df301aecd49fbcaad678"
+  },
+  "reserved_output": {
+    "directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-su27m-feedback-build",
+    "not_created": true
+  },
+  "cpp_manual_review": [
+    "J-15T第二套直接比对已发布组件空间骨姿态，容差保持，不使用世界坐标往返",
+    "MasterPose必须为空；采样前后骨数组/读索引/发布帧一致，实际骨数与精确骨架一致",
+    "LGPB投放取位和逐帧显隐都更新同一三槽两点映射",
+    "原生队列、冷却和库存不改；补装空位随当前装填槽取位",
+    "新增XLAA借位限定Su-27M的mask3/7及HCAA原生SP33/SP34，两池位置不得复占"
+  ],
+  "compiler_invoked": false,
+  "compiled": false,
+  "lua_syntax_compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "installed": false,
+  "pak_built": false,
+  "game_functions_called": false,
+  "game_memory_written": false,
+  "game_input_injected": false,
+  "pushed_or_uploaded": false,
+  "limitations": [
+    "J-15T失败API当时返回值未调用复测，数值转换机制为推断",
+    "后续按用户要求静态研究，未采集Su-27M投弹现场",
+    "未实际编译、运行测试模块或验证修订后的动态效果，当前安装未改"
+  ]
+}

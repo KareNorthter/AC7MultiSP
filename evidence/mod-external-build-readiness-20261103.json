@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "status": "source_and_inputs_prepared_not_compiled",
+  "recorded_at": "2026-11-03T11:57:48.173119+00:00",
+  "branch": "codex/research-mod-external-layouts",
+  "base_main": "43ab4dbd389a23feb3449789ffd08240ad70b75a",
+  "pre_change_head": "d338e0ec15c4a4f230120d14b8454897f19feff3",
+  "product_version": "2.27.1 beta1",
+  "aircraft": [
+    "su27",
+    "f14b",
+    "rflc",
+    "su27m",
+    "su27mks",
+    "f15cx",
+    "f15d",
+    "su27ub",
+    "su35sx"
+  ],
+  "baseline": {
+    "aircraft": 35,
+    "assets": 92,
+    "table_exactly_preserved": true,
+    "resource_pairs_byte_identical_to_old92": true,
+    "collision_entries_preserved": true
+  },
+  "current": {
+    "aircraft": 44,
+    "combination_decisions": 308,
+    "assets": 121,
+    "members": 242,
+    "added_aircraft": 9,
+    "added_combinations": 63,
+    "added_assets": 29,
+    "existing_native_fallbacks": 2
+  },
+  "generated_sources": {
+    "cpp_matches_runtime_data": true,
+    "lua_matches_runtime_data": true
+  },
+  "static_geometry": {
+    "receipt": "evidence/mod-external-geometry-review-r2-20261103.json",
+    "sha256": "64ba28e25623a0fd548d52de65be81fdb77b394631f344177066c72810a631d6",
+    "body_complete_count": 9,
+    "combinations_without_cross_weapon_contacts": 63,
+    "boundary": "仅原生参考姿态；Su-35SX另含固定EML蒙皮。不替代动态离架、支撑贴合、皮肤、名称及实机验收。"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261103-mod-external-multi-sp\\runtime-resources\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261103-mod-external-multi-sp\\runtime-resources\\input-manifest.json",
+    "manifest_sha256": "17ee28b8992a5d70da259963590458690e8e073207c5c8d6522ade08831029a8",
+    "all_members_qualified": true,
+    "members_sha256": "addde74dacb7c8f79f2575c12776b78484db6d28166021560a2dd7a7e37647e2"
+  },
+  "frozen_source_inventory": {
+    "file_count": 547,
+    "sha256": "3c6f58c29fab9d0bf4e0857df082576177e1795567bb2e181a0cc5ff1a2f443e",
+    "algorithm": "对source_snapshot()结果按键排序、UTF-8紧凑JSON后SHA256"
+  },
+  "source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "e67f66ccbed041ec2f9912c4c588ab63591dd2317d24bee8f5e69e301c72a0c1",
+    "src/build_mount_assets.py": "f3bc512a17c327da9ade5ec543ea2ef8d4ff70a59d3c19bd8d714203ecb13f38",
+    "src/mount_animation_runtime.hpp": "e2f75ee9cb2666d8b817ddae7360c398de91587ef654604d955f38d2570fe236",
+    "src/mount_expansion.hpp": "2ab7871e9fba71f1bc446661dcfed58be031fa692d65e77ce3ed19deaade9835",
+    "src/mount_expansion_data.hpp": "28f6705923a2ac4f6469994c5568aceff664ea77c9028b4283dbc80a4f84766a",
+    "src/mount_preview.hpp": "51d21238e8c7bc08a66dee2c7a49fc35881f6160e3371c60838ed30be0fb87cf",
+    "src/release_tools.py": "400a25293fdea7c45dc97777d620016cdd01cc5244b4ece74b76f3cfb754a97f",
+    "src/research/build_runtime_mount_data.py": "f295dfd26254cd26c148ee978fadcf2c2c6b8aaaccc9ea29636830af7bb072fc",
+    "src/research/read_cooked_skeletal_mount.py": "97d5b90f2fbc15e25d5f63322503d36a2528bfc32c076998a7826eba362b312b",
+    "src/research/split_static_mount_asset.py": "1f21704579465d807ada38d201f6f42828ce65b5b333af508e6bf1d07932c3c8",
+    "src/su30sm_fixed_mount.hpp": "e389b7f00af727b99fe024e3acff7a7e7dea063a4e0b4bc81f3f41210ab20fb4",
+    "src/x02_mount_pose.hpp": "8517a97b0d4a910125fd089fcf29665e29ea69368d1437173458c0885a5ae463",
+    "evidence/mod-external-geometry-review-r2-20261103.json": "64ba28e25623a0fd548d52de65be81fdb77b394631f344177066c72810a631d6",
+    "evidence/mod-external-runtime-source-r2-20261103.json": "dea2f43cbf413abb7cf43262c8d5d6ba922db54dec465967c154f66a63fb243f",
+    "src/mod_mount_pose.hpp": "f410250fd93284134b8277327cae1383376eb6ca22eb0adb6a9e41c42ff073a0",
+    "src/research/mod_external_runtime_data.py": "2aad97a262ea9127be6dd741981b89e40fab608be83e9b7ce95a9123801cc844",
+    "src/research/prepare_mod_external_mounts.py": "5aad1ab5cb3201c1a42e8c805b96fc9f705790112e2fd50589040e99d2bb1341",
+    "src/research/review_mod_external_geometry.py": "e98182530952588603d77db3a3f82ba65e06b94f66702c4e9cf162d87f6f37ab"
+  },
+  "python_ast_parsed": [
+    "src/build_mount_assets.py",
+    "src/release_tools.py",
+    "src/research/build_runtime_mount_data.py",
+    "src/research/read_cooked_skeletal_mount.py",
+    "src/research/split_static_mount_asset.py",
+    "src/research/mod_external_runtime_data.py",
+    "src/research/prepare_mod_external_mounts.py",
+    "src/research/review_mod_external_geometry.py"
+  ],
+  "dependency_files": {
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang++.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\test-python\\lupa\\lua54.cp313-win_amd64.pyd": "2dff1bb749845297321e8fe1693853040b8a5daa2992ddae728b50e4bbc32323",
+    "E:\\AC7_MultiSP\\tools\\pefile.py": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345",
+    "E:\\AC7_MultiSP\\tools\\test-python\\cryptography\\__init__.py": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a"
+  },
+  "protected_files": {
+    "dist/DualSP/bin/DualSP.dll": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "dist/DualSP/cores/1.0.1/DualSP.dll": "ea3c9c17456eae89289621e40225f7d4cc2f192ae051e97725febfddb9ba27af",
+    "dist/DualSP/cores/1.1.0/DualSP.dll": "da449197f3c2ee7a375589ab9475d454d6da72d4419b652c1464d3ce388fa597",
+    "dist/DualSP/cores/2.0/DualSP.dll": "ff21e6818b74446ccc93a2303ccf13d0fd1ef0b9be68df301aecd49fbcaad678"
+  },
+  "reserved_output": {
+    "directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261103-mod-external-multi-sp-build",
+    "not_created": true
+  },
+  "cpp_manual_review": [
+    "九机枚举和表索引追加，原编号保持",
+    "任务/预览精确类包与原生池身份核对",
+    "Su-35SX单EML和混挂固定末端，速率0",
+    "任务与预览共享同组件姿态恢复基线",
+    "重建先归还更新许可，提交后维持末姿态",
+    "关闭、取消EML、换机和异常分别归还；失败账本保留"
+  ],
+  "compiler_invoked": false,
+  "compiled": false,
+  "lua_syntax_compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "pak_built": false,
+  "installed": false,
+  "game_process_access": false,
+  "pushed_or_uploaded": false,
+  "limitations": [
+    "未实际编译，不能保证编译器零诊断",
+    "未运行测试或游戏，未宣称名称、皮肤、动态行为和性能通过"
+  ]
+}

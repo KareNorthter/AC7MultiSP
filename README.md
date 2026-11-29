@@ -13,7 +13,7 @@ The author's code and other original works that the author is entitled to publis
 | 项目 | 状态与依据 |
 |---|---|
 | 正式版本 | **2.27.0，作者已确认发布成功**（2026-11-01），见[发布确认](evidence/2.27.0-publication-confirmation-20261101.json)。beta7运行源码转正式版，使用作者最新中文及同步英文，见[发布准备](evidence/2.27.0-release-preparation-20261031.json)和[交付](evidence/2.27.0-release-delivery-20261031.json)。本次依作者反馈登记，未独立下载或部署核验。 |
-| 本轮候选阶段 | **2.27.0 beta7**运行功能已纳入本次正式版；原[候选EXE及回执](evidence/2.27.0-beta7-exe-delivery.json)保持。20ms目标仍待实测，不以正式编号代替性能验收。 |
+| 2.28.0本地材料 | EXE、通用ZIP与网页材料已构建并签名；作者反馈测试没问题，具体场景未逐项提供。见[交付](evidence/2.28.0-delivery-20261129.json)与[反馈](evidence/2.28.0-user-acceptance-20261129.json)。尚未确认发布平台上传。 |
 | 上一正式版本 | **2.26.1**，已发布交付记录及旧包保持原样；2.26.0等更早版本见证据及归档入口。 |
 | 正式源码入口 | 公开仓库main；清理后的公开工作区E:/AC7_MultiSP-public。E:/AC7_MultiSP及其旧工作树保留私有历史、原料和正式产物，后续公开接收须按[仓库说明](docs/project/repository.md)操作 |
 | GitHub源码仓库 | [KareNorthter/AC7MultiSP](https://github.com/KareNorthter/AC7MultiSP)，公开；保留脱敏后的主线历史、正式标签及研究恢复锚。原仓库另名私有保存；[源码许可](LICENSE.txt)及[仓库说明](docs/project/repository.md)分别维护授权和同步边界 |
@@ -23,8 +23,8 @@ The author's code and other original works that the author is entitled to publis
 | Mod机体实机反馈 | 作者于2026-10-28确认X-02R A/B、J-20A/B/S及RH-172六个机体入口功能正常，见[用户验收](evidence/mod-aircraft-user-acceptance-20261028.json)。正式版本不变；此前ZSD组合冲突不据此记为已修复。 |
 | 当前真实冲突测试环境 | 作者授权启用XFA-36A包、F-17V、Gleipnir，与B组X-02R/UI-4054混装，目录179条；已核对6个资源成员内容差异。作者确认F-17V、Gleipnir、X-02R A/B及UI-4054三SP正常，XFA-36激光收尾修复已编译，作者确认 OSL 正常。真实武器表冲突测试未触发错误，不能据此证明所有冲突可检测；作者已停止测试并恢复兼容表。见[作者反馈](evidence/real-conflict-user-feedback-20261028.json)和[检测/恢复流程](docs/engineering/aircraft-fault-testing.md#2026-10-28真实冲突测试组)。 |
 | 主页与发布流程 | 作者已确认发布完成；site/stable.json已原字节同步[2.27.0完整Pages包](Release/2.27.0/AC7MultiSP-Pages-homepage.zip)的清单，保留R2唯一入口及历史签名。[原交付](evidence/2.27.0-release-delivery-20261031.json)保留制作时待上传、远端未核事实；后续作者反馈见[发布确认](evidence/2.27.0-publication-confirmation-20261101.json)，本轮未独立联网核验部署。 |
-| 当前主线源码 | VERSION为**2.27.0**，candidate=false；beta7运行源码不变，姿态v3、管理协议26、配置19保持。正式构建来源b9c3f1a，正文及签名核对记录保持；本轮仅同步已发布清单、作者发布确认及GitHub源码，不重编、不安装或操作游戏。 |
-| 最近验收安装包 | **2.27.0 beta5**，作者于2026-10-31反馈“功能都没问题”，见[验收记录](evidence/2.27.0-beta5-user-acceptance-20261031.json)。原[交付回执](evidence/2.27.0-beta5-exe-delivery.json)及旧包保持，不把未编译的新源码视为已安装。 |
+| 当前主线源码 | VERSION为**2.28.0**；包括此前2.27.1 beta8改动及检查点SP补满修订。构建来源为私有开发树df49768；公开仓库按文件差异接收，不带入私有历史。 |
+| 最近作者测试反馈 | 作者对2.28.0反馈“测试没问题”，未逐项提供测试范围；不将其扩大为所有机型、异常恢复或线上部署均已验证。见[反馈](evidence/2.28.0-user-acceptance-20261129.json)。 |
 
 旧研究曾使用2.25/2.26等编号，不代表当时正式发布；2.25.2以本次来源锚和用户发布确认为准。原构建元数据中的candidate仍保留当时事实，后续构建由整合任务统一处理。判断新旧看Git祖先关系、正式标签和回执，不按目录名排序。
 

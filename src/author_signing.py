@@ -230,6 +230,8 @@ def validate_manifest(value, purpose, version=None):
     if not isinstance(files, dict) or not 1 <= len(files) <= 256:
         raise ValueError('签名成员数量无效')
     resources = set()
+    # 最终EXE同时内嵌运行资源和ZIP，单文件可大于包内单项；总量上限保持。
+    member_limit = 536870912 if purpose == 'release' else 268435456
     for name, record in files.items():
         valid_path(name)
         lower = name.upper()
@@ -238,7 +240,7 @@ def validate_manifest(value, purpose, version=None):
         folded.add(lower)
         fields = {'size', 'sha256'} | ({'kind', 'resource'} if purpose == 'bundle' else set())
         if (not isinstance(record, dict) or set(record) != fields or type(record['size']) is not int or
-                not 0 <= record['size'] <= 268435456 or not isinstance(record['sha256'], str) or
+                not 0 <= record['size'] <= member_limit or not isinstance(record['sha256'], str) or
                 not re.fullmatch(r'[0-9a-f]{64}', record['sha256'])):
             raise ValueError('签名成员字段无效')
         total += record['size']

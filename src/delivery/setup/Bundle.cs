@@ -67,6 +67,7 @@ namespace AC7MultiSP.Setup {
         internal const string Mod = "ue4ss/Mods/DualSP/";
         internal const string Pak = "Game/Content/Paks/~mods/AC7MultiSP_Mounts_P.pak";
         internal const string StateName = "AC7MultiSP-install.json";
+        internal const string ModsList = "ue4ss/Mods/mods.txt";
         internal static readonly UTF8Encoding Utf8 = new UTF8Encoding(false, true);
         internal readonly BundleInfo Info;
         internal readonly JavaScriptSerializer Json = new JavaScriptSerializer { MaxJsonLength = 1048576, RecursionLimit = 30 };
@@ -175,7 +176,7 @@ namespace AC7MultiSP.Setup {
                 new[] { Mod + "VERSION", Mod + "enabled.txt", Mod + "install-receipt.json", Mod + "vortex-package.json", Mod + "Audio/SP2.wav",
                     Mod + "author-content.json", Mod + "author-content.sig.json" }.Contains(relative);
             return program || relative == Pak || relative == StateName ||
-                (shared && new[] { "dwmapi.dll", "ue4ss/UE4SS.dll", "ue4ss/UE4SS-settings.ini" }.Contains(relative));
+                (shared && new[] { "dwmapi.dll", "ue4ss/UE4SS.dll", "ue4ss/UE4SS-settings.ini", ModsList }.Contains(relative));
         }
         internal T Read<T>(string file) { return Json.Deserialize<T>(File.ReadAllText(file, Utf8).TrimStart('\uFEFF')); }
         internal void Save(string path, object value) {
@@ -239,6 +240,7 @@ namespace AC7MultiSP.Setup {
                     // 改过的已登记程序同样移入备份，防止停用后继续被加载；个人数据和共享前置保留。
                 }
                 AddChange(plan, StateName, null);
+                PlanModsList(plan, false);
                 return plan;
             }
             string oldVersionFile = Safe(game, Mod + "VERSION");
@@ -281,9 +283,70 @@ namespace AC7MultiSP.Setup {
                 CheckTree(game, folder, owned.Keys.Concat(oldFiles.Keys).ToArray());
             }
             var state = new OwnedState { schema = 1, product = Info.product, version = Info.version, manager = "exe", files = owned };
+            PlanModsList(plan, true);
             AddChange(plan, StateName, Utf8.GetBytes(Json.Serialize(state)));
             plan.Before[Mod + "profiles.json"] = Hash(Safe(game, Mod + "profiles.json"));
             return plan;
+        }
+        // 共享列表只合并本产品条目，不进入产品独占文件清单；每次卸载都读取当时的最新内容。
+        private static void PlanModsList(Plan plan, bool enable) {
+            foreach (string file in Directory.GetFiles(plan.Game, "vortex.deployment.*.json")) {
+                string text = File.ReadAllText(Safe(plan.Game, Path.GetFileName(file)), Utf8)
+                    .Replace("\\\\", "/").Replace('\\', '/');
+                if (text.IndexOf(ModsList, StringComparison.OrdinalIgnoreCase) >= 0)
+                    throw UiText.Error("error.vortexManaged");
+            }
+            string target = Safe(plan.Game, ModsList);
+            byte[] before = File.Exists(target) ? File.ReadAllBytes(target) : null;
+            if (before == null && !enable) { plan.Before[ModsList] = null; return; }
+            byte[] after = MergeModsList(before ?? new byte[0], enable);
+            // 摘要绑定实际参与合并的字节，不能在读取后重新取摘要而接受期间发生的外部改写。
+            plan.Before[ModsList] = before == null ? null : Digest(before);
+            if (before == null || !before.SequenceEqual(after)) plan.Changes.Add(ModsList, after);
+        }
+        internal static byte[] MergeModsList(byte[] original, bool enable) {
+            // 无BOM时用单字节映射作无损文本视图：UTF-8或本地代码页的非目标字节不转码。
+            Encoding encoding = Encoding.GetEncoding(28591);
+            int preamble = 0;
+            if (original.Length >= 4 && original[0] == 0xff && original[1] == 0xfe && original[2] == 0 && original[3] == 0) {
+                encoding = new UTF32Encoding(false, false, true); preamble = 4;
+            } else if (original.Length >= 4 && original[0] == 0 && original[1] == 0 && original[2] == 0xfe && original[3] == 0xff) {
+                encoding = new UTF32Encoding(true, false, true); preamble = 4;
+            } else if (original.Length >= 2 && original[0] == 0xff && original[1] == 0xfe) {
+                encoding = new UnicodeEncoding(false, false, true); preamble = 2;
+            } else if (original.Length >= 2 && original[0] == 0xfe && original[1] == 0xff) {
+                encoding = new UnicodeEncoding(true, false, true); preamble = 2;
+            } else if (original.Length >= 3 && original[0] == 0xef && original[1] == 0xbb && original[2] == 0xbf) preamble = 3;
+            string text = encoding.GetString(original, preamble, original.Length - preamble);
+            Match ending = Regex.Match(text, "\\r\\n|\\r|\\n");
+            string newline = ending.Success ? ending.Value : "\r\n";
+            var kept = new StringBuilder();
+            int insertAt = -1;
+            foreach (Match line in Regex.Matches(text, @"[^\r\n]*(?:\r\n|\r|\n|$)")) {
+                if (line.Length == 0) continue;
+                string body = line.Value.TrimEnd('\r', '\n');
+                string suffix = line.Value.Substring(body.Length);
+                if (Regex.IsMatch(body, @"^[ \t]*DualSP[ \t]*:", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)) {
+                    // 条目后的人工注释原位保留为独立注释行，重复条目也不丢失注释。
+                    int comment = body.IndexOf(';');
+                    if (comment >= 0) kept.Append(body.Substring(comment)).Append(suffix);
+                    continue;
+                }
+                if (insertAt < 0 && !Regex.IsMatch(body, @"^[ \t]*(?:;.*)?$")) insertAt = kept.Length;
+                kept.Append(line.Value);
+            }
+            if (enable) {
+                if (insertAt < 0) {
+                    if (kept.Length > 0 && kept[kept.Length - 1] != '\r' && kept[kept.Length - 1] != '\n') kept.Append(newline);
+                    insertAt = kept.Length;
+                }
+                kept.Insert(insertAt, "DualSP : 1" + newline);
+            }
+            byte[] content = encoding.GetBytes(kept.ToString());
+            var result = new byte[preamble + content.Length];
+            Buffer.BlockCopy(original, 0, result, 0, preamble);
+            Buffer.BlockCopy(content, 0, result, preamble, content.Length);
+            return result;
         }
         private Dictionary<string, string> LegacyFiles(string game) {
             var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);

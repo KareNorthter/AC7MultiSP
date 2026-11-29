@@ -527,7 +527,7 @@
     "quick.loadout_invalid": "The test loadout failed this aircraft’s multi-SP compatibility checks. Weapons were not initialized. Return to the main menu and adjust the quick-mission preset.",
     "quick.intro_failed": "Intro skipping did not complete. The native sequence continues while waiting for flight controls and weapons.",
     "quick.skin": "Skin",
-    "quick.skin_default": "Default skin (0)",
+    "quick.skin_default": "Default skin (1)",
     "quick.skin_number": "Skin %d",
     "quick.skin_unavailable": "This skin is absent from the current catalogue, has an invalid reference or lacks verified DLC ownership. Select another skin.",
     "quick.skin_help": "Skins use their actual in-game numbers. A mod replacing an existing skin uses that same number. Unlock and purchase records are not changed.",

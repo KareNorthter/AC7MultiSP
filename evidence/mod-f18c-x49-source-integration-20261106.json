@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-06",
+  "version_unchanged": "2.27.1 beta7",
+  "baseline": "b7dba0cc7be6d802452f9adc729293b0442ef434",
+  "sources": {
+    "x49_osl": {
+      "thread": "01a171a1-28f2-7202-b724-8f05cb28bed5",
+      "commit": "139d77137179c29eae107c15c6b99737bf3c90ac"
+    },
+    "f18c_racks": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "41ca9912a9c00df861f0d69a6adc917e4a3679ae"
+    }
+  },
+  "changes": [
+    "登记X-49真实OSL类plwp_osl_x0_C，复用既有独立OSL六回调收尾契约，保留运行校验。",
+    "接收F/A-18C第8/12号挂架分区去重；第9至11号共用配装的静态复核记录。",
+    "只改八项挂架变体，全部弹体数量、选位、借位及原生挂点保持，第12号三SP仍2+2+2。"
+  ],
+  "exact_source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "4f493613f2bef42284738922cc34d03bf975ef2c30e7a51691b817e9f1232500",
+    "src/build_mount_assets.py": "b8e8ad66862de46a5d268c7ee06ad5b6de35689748759720669e297b4d5a08cf",
+    "src/research/prepare_f18c_rack_review.py": "26de5c8ef58717278cac26f3641838edab61c43162218b84e20bda7baea1abcd",
+    "src/research/review_f18c_racks.py": "6bfd1a40dd5da24b01fd99398ccaa07018a2bfd6d9012146bf4c70cad1bf43d5",
+    "src/continuous_sp_profiles.hpp": "a668431fe6d81d4662bf37f38a6b5decc9f64f4f2d9324bc8fbf5b5af14fb8f8"
+  },
+  "retained_main_files": {
+    "VERSION": "7bd828fc99daf5e5bfad010b6cd27c1d03121ae81414f0102db454493a3ad528",
+    "src/product.json": "ba7e78d10b9f869681fc3fc0c95d3a56915d9b5e786ff8056ae2541f5ce0a235",
+    "src/continuous_sp.hpp": "59463490ecd02f60a2a3c961d2dfae9ad20f9ecfcff374299e20f9e79ae95aa8",
+    "src/author_signing.py": "38a2fafd74519bd8fdad83e718a973a778af59418782655a3b84aa9d21479893",
+    "src/delivery/setup/AuthorSignature.cs": "428570934ccacd9afa214e788ffbdd04570efbcda6580a225239e3949d349726",
+    "src/delivery/setup/Bundle.cs": "d0012c40f53307c7802a2d9d4e4b8c5b0d6d081d50dbb0e111d0f9a84479d9ac",
+    "src/local_mount.hpp": "706fa4b298ae774478cffdb41ebd4e6604ab5f1f551fea503f6811ca919c878b",
+    "src/f22_pod_geometry.hpp": "151045c95024edd0edff0bb261d037a5b5cec5902ad565c5361be725d26c7b66",
+    "src/mod_mount_pose.hpp": "c15db7f057e796fcaf88c20d8bd84a3c76ff9b524682f37e9a9e125b558ce1ed",
+    "src/external_sp_input.hpp": "272679fdae26d815d2a770bfe92fb603265e9bf05b037819b48d6c184bcc5844",
+    "src/weapon_bridge.cpp": "53d870e486feeacdba98d07e0a3ec7f79a88eef4c27e6c7fb243273cc0237a9b",
+    "src/quick_mission_panel.hpp": "06fae5644ff45af8ddd57f6f6c43c40814a81e6cdd074a15512dce988aa270ac",
+    "src/overlay.cpp": "61b0ea43dae5ffd0a4fefd3fe73aa968732e9059c02fc948eb1b72ffe1643ade",
+    "dist/DualSP/Scripts/main.lua": "f8473e8c221465caebabc3bef97ec1827f10d1c62bfe40e533124efce86b8ad2",
+    "dist/DualSP/Scripts/debug_aircraft.lua": "afeed7d9d0831d19a291c1c5c259de5915ee6e176f33af3e4659e7eed243d387",
+    "dist/DualSP/Scripts/quick_mission.lua": "d3cbc1b7c5ec35275ebed437c0dc89b6e3709d9e8e2fdcaee73c48d4549a751e",
+    "dist/DualSP/Scripts/user_texts.lua": "e132821682447bfc64bbb0b3049e363d990ad57cb712e1e4d5e27c968289a4b3",
+    "src/generated/user_texts.hpp": "31edbf74eb67d3e9500d62aa835eff6ff67c42d90ae61732bed5b3370f7ad65a"
+  },
+  "player_documents_and_interface": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "docs/user/interface/author-links.json": "0be0dbadedbb528827d0a04feefd63ab0c91b22acbafcb0a889e4cc15ce92239",
+    "docs/user/interface/game-inventory.json": "45f059da7848061860d9cd66453f763b6114d3b609a2a33fac25a5483394e434",
+    "docs/user/interface/game.en.json": "8fef2712f44a4f370f7e3808358ed4f9ebd8026dec73aaf1a1ccbbe4a1c5ea4a",
+    "docs/user/interface/game.zh-CN.json": "b18bfb4f2e425594b104d947f0bd8ea5f3fd650862f9e956eed115a22df832ed",
+    "docs/user/interface/installer-inventory.json": "abc18430128e164396a4e8f15f71186f76548798aa83606c00457ec580f1f6f0",
+    "docs/user/interface/installer.en.json": "82c9e48342eb40a5b74875480f5577c0abdaa1ca1467f82638f8fd1982582eb1",
+    "docs/user/interface/installer.zh-CN.json": "8ba2fbde5b04f38bb6218947ff527e628f07de37cee0054045a1a7843c4d5716",
+    "docs/user/interface/README.md": "dcf0e9bd55c9b2992a91bac7aaf9334839d6a8485b6fe6bbe5c408b11bf7ac6b",
+    "docs/user/interface/site.en.json": "1bce14ded27a477135df75d8e2ac82ad89eb388ae3f1bd9b75cc7ba822ba8d43",
+    "docs/user/interface/site.zh-CN.json": "6526cd4fc022cca1f55793f110b21172928e1787959a495bc3f115807871cf27"
+  },
+  "generated_data": {
+    "matches_source_except_verified_f22_geometry": true,
+    "layout_change_scope": [
+      {
+        "code": "f18c_s07",
+        "mask": 3
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 5
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 6
+      },
+      {
+        "code": "f18c_s07",
+        "mask": 7
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 3
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 5
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 6
+      },
+      {
+        "code": "f18c_s11",
+        "mask": 7
+      }
+    ],
+    "records": 93,
+    "active_layouts": 85,
+    "combination_decisions": 595,
+    "assets": 236,
+    "members": 472,
+    "sha256": "a192c7cde82028f488fa30cad1b7e17180c026ee682b763601754d3dc5c599b6"
+  },
+  "merge_resolution": [
+    "新F/A-18C接续模块沿用已有F-22两项几何资格严格规范化核对；实际运行数据保留F-22资格，历史回执不改。",
+    "保留主线换机/输入/签名容量修订，文档按源码与既有beta7产物分别说明。"
+  ],
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-f18c-rack-review\\resources-r2\\input-manifest.json",
+    "manifest_sha256": "ca1a1ac9859ecc27d3fd73a73068bbff648bab9e67876f0663d244c40ae56a42",
+    "all472_members_verified": true,
+    "old233_resources_unchanged": true
+  },
+  "existing_exe": {
+    "path": "E:\\AC7_MultiSP\\Release\\2.27.1-beta7\\AC7MultiSP_Installer_2.27.1_beta7.exe",
+    "sha256": "e604c79d5f73d75c77d383ee197a61e9b24e7282560a3bb4609bbb8f9ec020bf",
+    "contains_this_change": false
+  },
+  "boundaries": {
+    "compiled": false,
+    "pak_built": false,
+    "tests_written": false,
+    "tests_run": false,
+    "installed": false,
+    "game_operated": false,
+    "version_changed": false,
+    "player_documents_changed": false,
+    "pushed": false,
+    "uploaded": false
+  },
+  "unresolved": "X-49独立光效的退场、伤害、库存/冷却及再次发射未验证；同名效果资源实际覆盖顺序未知。F/A-18C挂架去重实际外观和离架表现待游戏验收；本次不扩大为已修复验证。"
+}

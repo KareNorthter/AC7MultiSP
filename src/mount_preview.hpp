@@ -104,7 +104,11 @@ void mountPreviewRestoreVisuals() {
     catch(const std::exception& item) { if(!error.empty())error+="；";error+=item.what(); }
     try { mountLocalRelease(mountPreview.layout); }
     catch(const std::exception& item) { if(!error.empty())error+="；";error+=item.what(); }
+    try { mountModPoseRelease(mountPreview.layout); }
+    catch(const std::exception& item) { if(!error.empty())error+="；";error+=item.what(); }
     if(mountPreviewOwnsTask())try { mountLocalBeforeRebuild(fixedMount); }
+    catch(const std::exception& item) { if(!error.empty())error+="；";error+=item.what(); }
+    if(mountPreviewOwnsTask())try { mountModPoseBeforeRebuild(fixedMount); }
     catch(const std::exception& item) { if(!error.empty())error+="；";error+=item.what(); }
     if(!mountAnimationRelease(mountPreview.layout.plane.address,2))error="多 SP 动画控制仍待归还";
     for(const auto& item:mountPreview.layout.meshOverrides)try {
@@ -131,6 +135,7 @@ bool mountPreviewRelease(Addr owner,bool resumeTask) {
             if(mountLight(fixedMount.aircraft))mountLightMaintain(fixedMount);
             if(mountExterior(fixedMount.aircraft))mountExteriorMaintain(fixedMount);
             if(mountLocal(fixedMount.aircraft))mountLocalMaintain(fixedMount);
+            if(mountHasModPose(fixedMount))mountModPoseMaintain(fixedMount);
             if(fixedMount.animatedRack.address && mountAlive(fixedMount.animatedRack))mountSetRackAnimation(fixedMount.animatedRack.address,false,true);
             mountApply();
         } // 恢复本次仍有效任务的实际模型，不覆盖任何弹药缓存。
@@ -167,6 +172,7 @@ void mountPreviewRetryRestore() {
 }
 void mountPreviewAnimate() {
     auto& state=mountPreview.layout;
+    if(mountHasModPose(state)) {mountModPoseMaintain(state);return;}
     const Addr plane=state.plane.address;const unsigned mask=state.kindsMask;
     if(mountLight(state.aircraft)) { mountLightMaintain(state);return; }
     if(mountExterior(state.aircraft)) { mountExteriorMaintain(state);return; }
@@ -268,6 +274,7 @@ bool mountPreviewRebindHangar() {
     if(mountLight(prior.aircraft) && mountLightLayoutChanged(prior))mountLightRelease(prior);
     mountPreviewInheritNative(next,prior);
     mountLocalRelease(prior); // 新绑定已按实例继承租约；旧组件不再共享时逐项归还。
+    mountModPoseRelease(prior);
     mountRestoreUnusedMeshes(prior,next);
     // 只归还已脱离本轮模型池的旧组件，复用组件不经过单挂状态。
     for(const auto& old:prior.visuals) {
@@ -387,7 +394,14 @@ bool mountPreviewFilter(void* object,bool requested,unsigned char propagation,bo
 // 验证完成才绑定；失败锁定本次场景/机体身份，候选变化不触发重新接入。
 void mountPreviewUpdate(Addr owner,Addr plane,Addr activator,int mode,const std::array<int,3>& configs,const std::array<int,3>& ammo) {
     if(!fixedMountEnabled || !runtimeEnabled) { mountPreviewRelease(0,false);return; }
-    const auto ownerIdentity=mountIdentity(owner),planeIdentity=mountIdentity(plane),activatorIdentity=mountIdentity(activator);
+    mountInstallHooks(); // 稳定身份只在已确认的游戏线程取得，不在后面的纯读取批次中调用原生接口。
+    require(read<Addr>(plane+0x11a8)==activator,"模型预览：激活器不属于当前机体");
+    const auto planeIdentity=mountRetainedIdentity(plane),activatorIdentity=mountRetainedIdentity(activator);
+    const auto ownerIdentity=mountIdentity(owner);
+    if(const auto* fault=fixedMountFailures.find(compatibilityIdentity(planeIdentity))) {
+        mountPreviewRelease(0,false);
+        fixedMountFailed=true;fixedMountWarning=fault->message.data();return;
+    } // 同实例的补给/过渡预览也不能借页面或开关绕过已记录的视觉故障。
     const bool same=mountPreview.active && mountSameIdentity(mountPreview.owner,ownerIdentity) &&
         mountSameIdentity(mountPreview.layout.plane,planeIdentity) && mountSameIdentity(mountPreview.activator,activatorIdentity) && mountPreview.mode==mode;
     if(!same) {
@@ -488,7 +502,8 @@ void mountPreviewUpdate(Addr owner,Addr plane,Addr activator,int mode,const std:
             const std::string expected=std::string("/Game/Blueprint/Weapons/Player/")+(aircraft==MountAircraft::Su30sm?"Variation/":"Base/")+std::string(specification.weaponClasses[kind]).substr(0,std::strlen(specification.weaponClasses[kind])-2);
             const auto actual=mountName(package);
             const auto shortName=std::string(specification.weaponClasses[kind]).substr(0,std::strlen(specification.weaponClasses[kind])-2);
-            const bool packageMatches=aircraft==MountAircraft::X02s?
+            const bool packageMatches=mountModExternal(aircraft)?
+                actual==mountExpansionDefinition(aircraft).at("groups").at(kind).at("class_package").get<std::string>():aircraft==MountAircraft::X02s?
                 actual=="/Game/Blueprint/Weapons/Player/Variation/"+shortName:
                 actual==expected || ((mountExpanded(aircraft) || mountAnimated(aircraft) || mountExterior(aircraft) || mountLight(aircraft)) && actual=="/Game/Blueprint/Weapons/Player/Variation/"+shortName);
             if(!packageMatches)mountPreviewWeaponDiagnostic(plane,weaponClass,mode,slot,configs[slot],specification,"package_mismatch",expected);
@@ -497,11 +512,15 @@ void mountPreviewUpdate(Addr owner,Addr plane,Addr activator,int mode,const std:
             kinds[count++]=kind;mask|=1u<<kind;
         }
         require(count>0,"模型预览：没有有效兵装");
+        if(mountPreviewOwnsTask() && !(mask&4u)) {
+            mountModPoseRelease(mountPreview.layout);mountModPoseRelease(fixedMount);
+        }
         if(aircraft==MountAircraft::X02s && (mask&4u) && read<int>(meshManager+0x178)==0) {
             mountPreview.pending=true;mountPreview.nativeOnly=true;mountPreviewRestoreVisuals();return;
         } // EML效果源池尚未建立时等待下一次预览，非空池再严格核对。
         if(((mountExpanded(aircraft) || mountAnimated(aircraft) || mountExterior(aircraft) || mountLight(aircraft)) && count==1 &&
-            !(aircraft==MountAircraft::X02s && mask==4)) ||
+            !(((aircraft==MountAircraft::X02s || aircraft==MountAircraft::ModSu35sx || aircraft==MountAircraft::ModJ15t) && mask==4) ||
+              (aircraft==MountAircraft::ModSu27m && mask==2))) ||
            mountExpansionNative(aircraft,mask) ||
            (mountLight(aircraft) && mountLightNative(aircraft,mask)) ||
            (mountExterior(aircraft) && !(mask&4u))) {
@@ -520,6 +539,7 @@ void mountPreviewUpdate(Addr owner,Addr plane,Addr activator,int mode,const std:
             mountPreviewInheritNative(next,mountPreview.layout);
             mountRestoreUnusedMeshes(mountPreview.layout,next);
             mountLocalRelease(mountPreview.layout);
+            mountModPoseRelease(mountPreview.layout);
             next.bound=true;mountPreview.layout=std::move(next);
         }
         auto& state=mountPreview.layout;

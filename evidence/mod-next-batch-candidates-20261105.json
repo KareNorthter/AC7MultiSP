@@ -1,0 +1,2064 @@
+{
+  "schema": 1,
+  "status": "candidate_screening_only",
+  "date": "2026-11-05",
+  "source_commit": "9b697de5681fc7f269dd34b34f00969771120926",
+  "source_directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch",
+  "survey_status_sha256": "37ae54085a2071da0f45eb338b71fd08a2feebbbd01f2487d03f6b85e6ce3830",
+  "scanned_entries": 23,
+  "inspected_entries": 19,
+  "blocked_entries": 4,
+  "primary_projects": [
+    "su34k",
+    "su30mkm",
+    "su33ubm",
+    "f15n",
+    "f15n2",
+    "fck1",
+    "f18c",
+    "a4nk",
+    "active",
+    "su37u",
+    "su25a+su25b",
+    "m31m"
+  ],
+  "rows": [
+    {
+      "code": "f15n",
+      "label": "F-15N / F-15NJ",
+      "archive": "F-15N 2382.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2382",
+      "page_checked": "2026-11-05",
+      "page_header_version": "2.0",
+      "page_body_version": "2.0",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f15n\\manifest.json",
+      "manifest_sha256": "972e283c77f490e82533088ff34d1984d9e76eb76d59a1489aa3610810d29102",
+      "inspection_sha256": "19d075135b6a044f0c7a2634a309ed7169424266162d39e7511e706014d0cf22",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f15n",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 16,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15n_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/f15n/f15n_SWP1_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP11",
+            "SP12",
+            "SP13",
+            "SP14"
+          ],
+          "weapon_class": {
+            "name": "plwp_laam_e0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_laam_e0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_laam",
+            "LoadTime": 8.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15c_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/f15c/f15c_SWP2_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24",
+            "sp25",
+            "sp26"
+          ],
+          "weapon_class": {
+            "name": "plwp_4aam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4aam",
+            "LoadTime": 11.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15n_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/f15n/f15n_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP31",
+            "SP32"
+          ],
+          "weapon_class": {
+            "name": "plwp_lasm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lasm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "f15n2",
+      "label": "F-15M Sea Eagle II",
+      "archive": "F-15M 3592.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3592",
+      "page_checked": "2026-11-05",
+      "page_header_version": "V1",
+      "page_body_version": "更新记录V1.5",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f15n2\\manifest.json",
+      "manifest_sha256": "5d61e3752e29a3e62b80b3e9da471e1df2b496e7a2a659e14fe6b34513e3f79a",
+      "inspection_sha256": "187fadb0ecb2ad42c693a4b6e3fc3e1059fde1a4a86e7ec47efafdc9311fc412",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f15n2",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 16,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15n2_HVAA_SM",
+            "package": "/Game/Vehicles/Aircraft/f15n2/SPWLoadouts/f15n2_HVAA_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp11",
+            "sp12",
+            "sp13",
+            "sp14"
+          ],
+          "weapon_class": {
+            "name": "plwp_hvaa_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_hvaa_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hvaa",
+            "MaxLoadedCount": 2,
+            "LoadTime": 6.5
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15n2_HCAA_SM",
+            "package": "/Game/Vehicles/Aircraft/f15n2/SPWLoadouts/f15n2_HCAA_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "sp23",
+            "sp24",
+            "sp26",
+            "sp25",
+            "sp21",
+            "sp22"
+          ],
+          "weapon_class": {
+            "name": "plwp_hcaa_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_hcaa_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hcaa",
+            "LoadTime": 3.5,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f15n2_8AGM_SM",
+            "package": "/Game/Vehicles/Aircraft/f15n2/SPWLoadouts/f15n2_8AGM_SM"
+          },
+          "socket_count": 12,
+          "socket_names": [
+            "sp31",
+            "sp32",
+            "sp33",
+            "sp34",
+            "sp35",
+            "sp36",
+            "sp37",
+            "sp38",
+            "sp39",
+            "sp310",
+            "sp312",
+            "sp311"
+          ],
+          "weapon_class": {
+            "name": "plwp_8agm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_8agm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_8agm",
+            "LoadTime": 15.0,
+            "MaxLoadedCount": 8,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "active",
+      "label": "F-15 ACTIVE",
+      "archive": "F-15 ACTIVE 2548.zip",
+      "category": "炮舱专项",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2548",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.1",
+      "page_body_version": "1.1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\active\\manifest.json",
+      "manifest_sha256": "17802279d4ff36dc6233ba4e7ed996d3c9b473b7ffb23379bc2e50cdb2521578",
+      "inspection_sha256": "428ad225977766f4e46395c0b7792e974faa8adaa549ca9350f7a36c98d51eda",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_active",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 15,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "active_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/active/active_SWP1_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp1",
+            "sp2"
+          ],
+          "weapon_class": {
+            "name": "plwp_mgp_active_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_mgp_active"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mgp",
+            "LoadTime": 0.05000000074505806,
+            "MaxLoadedCount": 2,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "active_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/active/active_SWP2_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp31",
+            "sp32",
+            "sp33",
+            "sp34"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_active_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_qaam_active"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 12.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "active_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/active/active_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp1",
+            "sp2"
+          ],
+          "weapon_class": {
+            "name": "plwp_lagm_active_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_lagm_active"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lagm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "fck1",
+      "label": "F-CK-1C",
+      "archive": "F-CK-1C 2870.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2870",
+      "page_checked": "2026-11-05",
+      "page_header_version": "V3.1.",
+      "page_body_version": "3.1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\fck1\\manifest.json",
+      "manifest_sha256": "ef3fa0e6299166645421259e86a1c2fa4f769d9b92269f8f8c6680d4c949bcf2",
+      "inspection_sha256": "29ce789e16a92b3874b828338b37be2277c579c618150041420cf2048dba3a1c",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_fck1",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 18,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "fck1_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/fck1/fck1_SWP1_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP12",
+            "SP11"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_qaam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 9.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "fck1_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/fck1/fck1_SWP2_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP21",
+            "SP22"
+          ],
+          "weapon_class": {
+            "name": "plwp_laam_AMRAAM_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_laam_AMRAAM"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_laam",
+            "LoadTime": 8.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "fck1_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/fck1/fck1_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP31",
+            "SP32"
+          ],
+          "weapon_class": {
+            "name": "plwp_lacm_e0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_lacm_e0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lacm",
+            "LoadTime": 13.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "f18c",
+      "label": "F/A-18C+",
+      "archive": "FA-18C 3065.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3065",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0.",
+      "page_body_version": "1.0",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f18c\\manifest.json",
+      "manifest_sha256": "126ea9191725d8603724a490fd2d0a0b4edcf0e857c5e95010be0637ba6d2eb0",
+      "inspection_sha256": "a64a223dc5f9c641a10a14637c5c71231319398c72825a15893e5989af781379",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f18c",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 17,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f18c_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP1_SM"
+          },
+          "socket_count": 8,
+          "socket_names": [
+            "SP11",
+            "SP13",
+            "SP15",
+            "SP17",
+            "SP18",
+            "SP14",
+            "SP12",
+            "SP16"
+          ],
+          "weapon_class": {
+            "name": "plwp_4aam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4aam",
+            "LoadTime": 11.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f18c_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP2_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "SP21",
+            "SP23",
+            "SP26",
+            "SP25",
+            "SP24",
+            "SP22"
+          ],
+          "weapon_class": {
+            "name": "plwp_saam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_saam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_saam",
+            "LoadTime": 8.5,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f18c_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/f18c/f18c_SWP3_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP31",
+            "SP33",
+            "SP34",
+            "SP32"
+          ],
+          "weapon_class": {
+            "name": "plwp_ugbl_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_ugbl_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_ugb",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "f18b3",
+      "label": "F/A-18E Block III",
+      "archive": "FA-18E 3518.zip",
+      "category": "静态机构条件候选",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3518",
+      "page_checked": "2026-11-05",
+      "page_header_version": "2.0",
+      "page_body_version": "2.0",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f18b3\\manifest.json",
+      "manifest_sha256": "d02c3ed9438444aca487b9157ae01d4809bcd14ab59d5b5204b3f27911ddaf05",
+      "inspection_sha256": "1acafae974c9605207173d261bdb94679683059e4fc7ee5d7513487e430a301f",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f18b3",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 20,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "SkeletalMeshComponent",
+          "rack": {
+            "name": "f18b3_SWP1",
+            "package": "/Game/Vehicles/Aircraft/f18b3/f18b3_SWP1"
+          },
+          "socket_count": 0,
+          "socket_names": [],
+          "weapon_class": {
+            "name": "plwp_xsdb_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_xsdb_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_xsdb",
+            "LoadTime": 7.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f18b3_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/f18b3/f18b3_SWP2_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp201",
+            "sp202",
+            "sp203",
+            "sp204"
+          ],
+          "weapon_class": {
+            "name": "plwp_4agm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4agm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4agm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "SkeletalMeshComponent",
+          "rack": {
+            "name": "f18b3_SWP3",
+            "package": "/Game/Vehicles/Aircraft/f18b3/f18b3_SWP3"
+          },
+          "socket_count": 0,
+          "socket_names": [],
+          "weapon_class": {
+            "name": "plwp_laam_x0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_laam_x0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_laam",
+            "LoadTime": 8.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "a4nk",
+      "label": "A-4NK Skyhawk II",
+      "archive": "A-4NK 2563.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2563",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.1",
+      "page_body_version": "1.1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\a4nk\\manifest.json",
+      "manifest_sha256": "e9414bda1e63cc1e7765d981ce59e2e68c91f1611f8e67c40a17ac8ccdc9738d",
+      "inspection_sha256": "4e6ab88688222981b417a32fc85e47994c2a9e8d7abbd865472aed09a2f5a2c0",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_a4nk",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 18,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "a4nk_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/a4nk/a4nk_SWP1_SM"
+          },
+          "socket_count": 12,
+          "socket_names": [
+            "sp101",
+            "sp102",
+            "sp103",
+            "sp104",
+            "sp105",
+            "sp106",
+            "sp107",
+            "sp108",
+            "sp109",
+            "sp110",
+            "sp111",
+            "sp112"
+          ],
+          "weapon_class": {
+            "name": "plwp_ugb_a1_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_ugb_a1"
+          },
+          "defaults": {
+            "MaxLoadedCount": 12,
+            "WeaponID": "EWeaponID::WID_ugb",
+            "LoadTime": 7.0
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "a4nk_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/a4nk/a4nk_SWP2_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24",
+            "sp25",
+            "sp26"
+          ],
+          "weapon_class": {
+            "name": "plwp_4agm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4agm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4agm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "a4nk_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/a4nk/a4nk_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp31",
+            "sp32"
+          ],
+          "weapon_class": {
+            "name": "plwp_lagm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_lagm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lagm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "f05e",
+      "label": "F-5E Tiger II",
+      "archive": "F-5 2246.zip",
+      "category": "挂位条件候选",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2246",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0",
+      "page_body_version": "1.0",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f05e\\manifest.json",
+      "manifest_sha256": "442e309428eb09aced8d68df6090c08a1f576e38e9302488cb1a817103664a12",
+      "inspection_sha256": "f529a4f229477d1086552e60af05f067eba05bfa374056e419b85a490536397f",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f05e",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 16,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f05e_SWP1",
+            "package": "/Game/Vehicles/Aircraft/f05e/f05e_SWP1"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_qaam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 9.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f05e_SWP2",
+            "package": "/Game/Vehicles/Aircraft/f05e/f05e_SWP2"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_4aam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4aam",
+            "LoadTime": 11.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f05e_SWP3",
+            "package": "/Game/Vehicles/Aircraft/f05e/f05e_SWP3"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_4agm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4agm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4agm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "f20a",
+      "label": "F-20A Tigershark",
+      "archive": "F-5 2246.zip",
+      "category": "挂位条件候选",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2246",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0",
+      "page_body_version": "1.0",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f20a\\manifest.json",
+      "manifest_sha256": "6d0fc2f703d51e6653738ecf91b18c38b33f68bdd2bfd92509043910e5df97aa",
+      "inspection_sha256": "4126815f2ad64924ed0114ded512a4e07afa699202659921f213c121f1051ea8",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f20a",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 17,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f20a_SWP_LACM_SM",
+            "package": "/Game/Vehicles/Aircraft/f20a/f20a_SWP_LACM_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp11",
+            "sp12"
+          ],
+          "weapon_class": {
+            "name": "plwp_lacm_a1_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_lacm_a1"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lacm",
+            "LoadTime": 13.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f20a_SWP_4AGM_SM",
+            "package": "/Game/Vehicles/Aircraft/f20a/f20a_SWP_4AGM_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_4agm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4agm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4agm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f20a_SWP_4AAM_SM",
+            "package": "/Game/Vehicles/Aircraft/f20a/f20a_SWP_4AAM_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_4aam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_4aam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4aam",
+            "LoadTime": 11.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "f08e",
+      "label": "F-8E Crusader",
+      "archive": "F-8E Crusader 3213.zip",
+      "category": "仅双挂后备",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3213",
+      "page_checked": "2026-11-05",
+      "page_header_version": "2",
+      "page_body_version": "更新记录2.1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f08e\\manifest.json",
+      "manifest_sha256": "4e77bc555726914e33c14c8e4c5f8ad2d6eb7934078bfe946ac63a499cff9afe",
+      "inspection_sha256": "779884ebaf6dcacdfa792947794bcf25504047302a260f0878d5325724f39e47",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f08e",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 16,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f08e_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/f08e/f08e_SWP1_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp01",
+            "sp02"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_a1_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_qaam_a1"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 9.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f08e_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/f08e/f08e_SWP2_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp01",
+            "sp02"
+          ],
+          "weapon_class": {
+            "name": "plwp_mstm_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_mstm_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mstm",
+            "LoadTime": 5.5,
+            "MaxLoadedCount": 4
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f08e_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/f08e/f08e_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "sp01",
+            "sp02"
+          ],
+          "weapon_class": {
+            "name": "plwp_hpaa_a1_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hpaa_a1"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hpaa",
+            "LoadTime": 15.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "m144",
+      "label": "MiG-1.44",
+      "archive": "MiG-1.44 2231.zip",
+      "category": "选件待明确",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2231",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.5-Alpha",
+      "page_body_version": "1.5 Alpha",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "blocked",
+      "reason": "该原包内存在同名不同内容，需明确选件：/Game/Vehicles/Aircraft/m144/00/m144_00_D"
+    },
+    {
+      "code": "m31m",
+      "label": "MiG-31M2",
+      "archive": "MiG-31M2 2381.zip",
+      "category": "炮舱专项",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2381",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.2a",
+      "page_body_version": "1.2a",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\m31m\\manifest.json",
+      "manifest_sha256": "ef782c29fd2282a4fe1ed4b599ba16d34fcd30045b2b1e7fdbe3fcc4c9e51acb",
+      "inspection_sha256": "e19ea37fda627dc539fb6bf5bb117755689401fb7ac73a3fec17f96bc621472a",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_m31m",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 18,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "m31m_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/m31m/m31m_SWP1_SM"
+          },
+          "socket_count": 8,
+          "socket_names": [
+            "sp12",
+            "sp13",
+            "sp14",
+            "sp15",
+            "sp16",
+            "sp17",
+            "sp18",
+            "sp11"
+          ],
+          "weapon_class": {
+            "name": "plwp_laam_31mr_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_laam_31mr"
+          },
+          "defaults": {
+            "MaxLoadedCount": 10,
+            "bFireAllInOneShot": false,
+            "WeaponID": "EWeaponID::WID_laam",
+            "LoadTime": 8.0
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "m31m_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/m31m/m31m_SWP2_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "weapon_class": {
+            "name": "plwp_lacm_31m_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_lacm_31m"
+          },
+          "defaults": {
+            "MaxLoadedCount": 6,
+            "bFireAllInOneShot": false,
+            "WeaponID": "EWeaponID::WID_lacm",
+            "LoadTime": 13.0
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "m31m_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/m31m/m31m_SWP3_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp31",
+            "sp32",
+            "sp33",
+            "sp34"
+          ],
+          "weapon_class": {
+            "name": "plwp_mgp_31m_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_mgp_31m"
+          },
+          "defaults": {
+            "MaxLoadedCount": 4,
+            "WeaponID": "EWeaponID::WID_mgp",
+            "LoadTime": 0.05000000074505806,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "su25a",
+      "label": "Su-25TM A",
+      "archive": "Su-25TM 2216.zip",
+      "category": "炮舱专项",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2216",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0",
+      "page_body_version": "1.0；作者页未逐项列出SP",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su25a\\manifest.json",
+      "manifest_sha256": "b3306a4f242df718fa8da560f3c9e672ff4271bb49e1fbf29f0d187a58b2f226",
+      "inspection_sha256": "aeb8c2b8becc34b922c058002012d1b2283bf9576bb11fbd4893e56ba7b19857",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su25a",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 15,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_a10a_SWP1",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_a10a_SWP1"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4",
+            "sp5",
+            "sp6"
+          ],
+          "weapon_class": {
+            "name": "plwp_ugb_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_ugb"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_ugb",
+            "LoadTime": 6.0,
+            "MaxLoadedCount": 6
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_a10a_SWP2",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_a10a_SWP2"
+          },
+          "socket_count": 120,
+          "socket_names": [
+            "sp101",
+            "sp102",
+            "sp103",
+            "sp104",
+            "sp105",
+            "sp106",
+            "sp107",
+            "sp108",
+            "sp109",
+            "sp110",
+            "sp111",
+            "sp112",
+            "sp113",
+            "sp114",
+            "sp115",
+            "sp116",
+            "sp117",
+            "sp118",
+            "sp119",
+            "sp120",
+            "sp201",
+            "sp202",
+            "sp203",
+            "sp204",
+            "sp205",
+            "sp206",
+            "sp207",
+            "sp208",
+            "sp209",
+            "sp210",
+            "sp211",
+            "sp212",
+            "sp213",
+            "sp214",
+            "sp215",
+            "sp216",
+            "sp217",
+            "sp218",
+            "sp219",
+            "sp220",
+            "sp301",
+            "sp302",
+            "sp303",
+            "sp304",
+            "sp305",
+            "sp306",
+            "sp307",
+            "sp308",
+            "sp309",
+            "sp310",
+            "sp311",
+            "sp312",
+            "sp313",
+            "sp314",
+            "sp315",
+            "sp316",
+            "sp317",
+            "sp318",
+            "sp319",
+            "sp320",
+            "sp401",
+            "sp402",
+            "sp403",
+            "sp404",
+            "sp405",
+            "sp406",
+            "sp407",
+            "sp408",
+            "sp409",
+            "sp410",
+            "sp411",
+            "sp412",
+            "sp413",
+            "sp414",
+            "sp415",
+            "sp416",
+            "sp417",
+            "sp418",
+            "sp419",
+            "sp420",
+            "sp501",
+            "sp502",
+            "sp503",
+            "sp504",
+            "sp505",
+            "sp506",
+            "sp507",
+            "sp508",
+            "sp509",
+            "sp510",
+            "sp511",
+            "sp512",
+            "sp513",
+            "sp514",
+            "sp515",
+            "sp516",
+            "sp517",
+            "sp518",
+            "sp519",
+            "sp520",
+            "sp601",
+            "sp602",
+            "sp603",
+            "sp604",
+            "sp605",
+            "sp606",
+            "sp607",
+            "sp608",
+            "sp609",
+            "sp610",
+            "sp611",
+            "sp612",
+            "sp613",
+            "sp614",
+            "sp615",
+            "sp616",
+            "sp617",
+            "sp618",
+            "sp619",
+            "sp620"
+          ],
+          "weapon_class": {
+            "name": "plwp_rkt_a10a_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_rkt_a10a"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_rkt",
+            "MaxLoadedCount": 20,
+            "bFireAllInOneShot": true,
+            "LoadTime": 6.5
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_a10a_SWP3",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_a10a_SWP3"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4"
+          ],
+          "weapon_class": {
+            "name": "plwp_agm_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_agm"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_4agm",
+            "LoadTime": 6.0,
+            "MaxLoadedCount": 4,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "su25b",
+      "label": "Su-25TM B",
+      "archive": "Su-25TM 2216.zip",
+      "category": "炮舱专项",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2216",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0",
+      "page_body_version": "1.0；作者页未逐项列出SP",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su25b\\manifest.json",
+      "manifest_sha256": "3444e4c847dec07b150218a37337a534212482d07ecc05a3956454fe8170c4f6",
+      "inspection_sha256": "c51e1a954ca03fbb5d9e6d81b17333ad69fcba5d9d359f45bb0789196f9eceb2",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su25b",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 13,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_m21b_SWP1",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_m21b_SWP1"
+          },
+          "socket_count": 8,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4",
+            "sp5",
+            "sp6",
+            "sp7",
+            "sp8"
+          ],
+          "weapon_class": {
+            "name": "plwp_mgp_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_mgp"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mgp",
+            "LoadTime": 0.019999999552965164,
+            "MaxLoadedCount": 8,
+            "bFireAllInOneShot": false
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_m21b_SWP2",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_m21b_SWP2"
+          },
+          "socket_count": 40,
+          "socket_names": [
+            "sp11",
+            "sp12",
+            "sp13",
+            "sp14",
+            "sp15",
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24",
+            "sp25",
+            "sp31",
+            "sp32",
+            "sp33",
+            "sp34",
+            "sp35",
+            "sp41",
+            "sp42",
+            "sp43",
+            "sp44",
+            "sp45",
+            "sp51",
+            "sp52",
+            "sp53",
+            "sp54",
+            "sp55",
+            "sp61",
+            "sp62",
+            "sp63",
+            "sp64",
+            "sp65",
+            "sp71",
+            "sp72",
+            "sp73",
+            "sp74",
+            "sp75",
+            "sp81",
+            "sp82",
+            "sp83",
+            "sp84",
+            "sp85"
+          ],
+          "weapon_class": {
+            "name": "plwp_rkt_m21b_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_rkt_m21b"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_rkt",
+            "MaxLoadedCount": 10,
+            "bFireAllInOneShot": true,
+            "LoadTime": 6.5
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su25_m21b_SWP3",
+            "package": "/Game/Vehicles/Aircraft/su25/su25_m21b_SWP3"
+          },
+          "socket_count": 8,
+          "socket_names": [
+            "sp1",
+            "sp2",
+            "sp3",
+            "sp4",
+            "sp5",
+            "sp6",
+            "sp7",
+            "sp8"
+          ],
+          "weapon_class": {
+            "name": "plwp_sffs_C",
+            "package": "/Game/Blueprint/Weapons/Player/su25/plwp_sffs"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_sffs",
+            "LoadTime": 15.0,
+            "MaxLoadedCount": 2,
+            "bFireAllInOneShot": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "su34k",
+      "label": "Su-34K Fullhouse",
+      "archive": "Su-34K 2879.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2879",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0.2",
+      "page_body_version": "1.0.2",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su34k\\manifest.json",
+      "manifest_sha256": "4ea0488e95bab311db5930b6b6736a3bbfb40045e7dab07f930fd73f3638c454",
+      "inspection_sha256": "826728b83b6d1975eb3906254dfdcf8727dddda6761d5c6b80e74302ccd95745",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su34k",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 19,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su34k_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/su34k/su34k_SWP1_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "SP01",
+            "SP03",
+            "SP05",
+            "SP02",
+            "SP04",
+            "SP06"
+          ],
+          "weapon_class": {
+            "name": "plwp_sffs_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_sffs_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_sffs",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su34k_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/su34k/su34k_SWP2_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "SP11",
+            "SP13",
+            "SP15",
+            "SP12",
+            "SP14",
+            "SP16"
+          ],
+          "weapon_class": {
+            "name": "plwp_hcaa_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hcaa_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hcaa",
+            "LoadTime": 3.5,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su34k_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/su34k/su34k_SWP3_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "SP21",
+            "SP23",
+            "SP25",
+            "SP22",
+            "SP24",
+            "SP26"
+          ],
+          "weapon_class": {
+            "name": "plwp_lasm_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_lasm_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_lasm",
+            "LoadTime": 10.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "su30mkm",
+      "label": "Su-30MKM",
+      "archive": "Su-30MKM 3585.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3585",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1",
+      "page_body_version": "1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su30mkm\\manifest.json",
+      "manifest_sha256": "22a7d86fee307f9e8e9bb57376df2148786f67338e686c1c27a2700d688c9427",
+      "inspection_sha256": "0492566d92ea6fde62c6d112d6db22e60bfdab34a3dfe839a3c3a58a0c2d5bdf",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su30mkm",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 19,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su30mkm_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP1_SM"
+          },
+          "socket_count": 10,
+          "socket_names": [
+            "SP11",
+            "SP12",
+            "SP13",
+            "SP14",
+            "SP15",
+            "SP16",
+            "SP17",
+            "SP18",
+            "SP19",
+            "SP20"
+          ],
+          "weapon_class": {
+            "name": "plwp_8aam_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_8aam_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_8aam",
+            "LoadTime": 18.0,
+            "MaxLoadedCount": 8,
+            "bFireAllInOneShot": true
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su30mkm_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP2_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP11",
+            "SP12"
+          ],
+          "weapon_class": {
+            "name": "plwp_hpaa_r27et_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hpaa_r27et"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hpaa",
+            "LoadTime": 15.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su30mkm_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/su30mkm/su30mkm_SWP3_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP21",
+            "SP22",
+            "SP23",
+            "SP24"
+          ],
+          "weapon_class": {
+            "name": "plwp_gpb_a12_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_gpb_a12"
+          },
+          "defaults": {
+            "MaxLoadedCount": 4,
+            "LoadTime": 8.0,
+            "WeaponID": "EWeaponID::WID_gpb"
+          }
+        }
+      ]
+    },
+    {
+      "code": "su37u",
+      "label": "Su-37U",
+      "archive": "Su-37U 3380.zip",
+      "category": "炮舱专项",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3380",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0.2",
+      "page_body_version": "1.0.2",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su37u\\manifest.json",
+      "manifest_sha256": "5bb33d9c951a7735b6b68ea9dc89bf29d2148416bbe4c98dbd3be233585a8808",
+      "inspection_sha256": "20edf9f167d661f7f7c92213414410489fa85c9c2d84c8bdd2d1635bca084f52",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su37u",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 17,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su37u_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/su37u/su37u_SWP1_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP01",
+            "SP02",
+            "SP03",
+            "SP04"
+          ],
+          "weapon_class": {
+            "name": "plwp_hvaa_r1_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hvaa_r1"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hvaa",
+            "MaxLoadedCount": 2,
+            "LoadTime": 6.5
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su37u_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/su37u/su37u_SWP2_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP21",
+            "SP22",
+            "SP23",
+            "SP24"
+          ],
+          "weapon_class": {
+            "name": "plwp_hgp_x0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_hgp_x0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mgp",
+            "LoadTime": 0.125,
+            "MaxLoadedCount": 1
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su37u_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/su37u/su37u_SWP3_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "SP31",
+            "SP32",
+            "SP33",
+            "SP34",
+            "SP35",
+            "SP36"
+          ],
+          "weapon_class": {
+            "name": "plwp_npb_mk77_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_npb_mk77"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mpbm",
+            "LoadTime": 16.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "y141",
+      "label": "Yak-141",
+      "archive": "Yak-141 2724.zip",
+      "category": "挂位条件候选",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2724",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0.1",
+      "page_body_version": "1.0.1，另有1.0r重封装",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\y141\\manifest.json",
+      "manifest_sha256": "a103c7e43a0624710fc720bf4bc930e2265d68a96fbcbe031f4e8086d9363d13",
+      "inspection_sha256": "64f0c30c07a03ecb97d9e1aeee595d867dd7676d107edca27de7f1ce1c08bae5",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_y141",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 18,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "y141_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/y141/y141_SWP1_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP01",
+            "SP02"
+          ],
+          "weapon_class": {
+            "name": "plwp_saam_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_saam_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_saam",
+            "LoadTime": 8.5,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "y141_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/y141/y141_SWP2_SM"
+          },
+          "socket_count": 4,
+          "socket_names": [
+            "SP11",
+            "SP13",
+            "SP12",
+            "SP14"
+          ],
+          "weapon_class": {
+            "name": "plwp_hgp_x0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_hgp_x0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_mgp",
+            "LoadTime": 0.25,
+            "MaxLoadedCount": 1
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "y141_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/y141/y141_SWP3_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP21",
+            "SP22"
+          ],
+          "weapon_class": {
+            "name": "plwp_hpaa_r0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/plwp_hpaa_r0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_hpaa",
+            "LoadTime": 15.0,
+            "MaxLoadedCount": 2
+          }
+        }
+      ]
+    },
+    {
+      "code": "ea18g",
+      "label": "EA-18G Type A",
+      "archive": "EA-18G 2172.zip",
+      "category": "选件待明确",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2172",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.5",
+      "page_body_version": "1.5",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "blocked",
+      "reason": "该原包内存在同名不同内容，需明确选件：/Game/Blueprint/Player/Pawn/AcePlayerPawn_f18x"
+    },
+    {
+      "code": "ea18g1",
+      "label": "EA-18G Type B",
+      "archive": "EA-18G 2172.zip",
+      "category": "选件待明确",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2172",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.5",
+      "page_body_version": "1.5",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "blocked",
+      "reason": "该原包内存在同名不同内容，需明确选件：/Game/Blueprint/Player/Pawn/AcePlayerPawn_f18x"
+    },
+    {
+      "code": "f16f",
+      "label": "F-16F Desert Falcon",
+      "archive": "F-16F 3720.zip",
+      "category": "作者已有切换，后备",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3720",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1",
+      "page_body_version": "1",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\f16f\\manifest.json",
+      "manifest_sha256": "c1041cf54a714f494edf5ce6cc3be4e4b03d97d206dcbaefde592eb717989f25",
+      "inspection_sha256": "10eee322cde41d20002b2d9f31d6fa3b5b50c7338d4c50fb3cd12f6746062d78",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_f16f",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 15,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f16f_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/f16f/f16f_SWP1_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP01",
+            "SP02"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_qaam_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 9.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f16f_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/f16f/f16f_SWP2_SM"
+          },
+          "socket_count": 2,
+          "socket_names": [
+            "SP21",
+            "SP22"
+          ],
+          "weapon_class": {
+            "name": "plwp_gpb_a0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_gpb_a0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_gpb",
+            "LoadTime": 11.0,
+            "MaxLoadedCount": 2
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "f16f_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/f16f/f16f_SWP3_SM"
+          },
+          "socket_count": 1,
+          "socket_names": [
+            "SP31"
+          ],
+          "weapon_class": {
+            "name": "plwp_esm_x0_C",
+            "package": "/Game/Blueprint/Weapons/Player/Base/plwp_esm_x0"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_ecm",
+            "LoadTime": 42.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "su33ubm",
+      "label": "Su-33UBM",
+      "archive": "Su-33UBM 2737.zip",
+      "category": "优先",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/2737",
+      "page_checked": "2026-11-05",
+      "page_header_version": "SR.1",
+      "page_body_version": "SR.1为皮肤修订；主文件版本待对照",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "inspected",
+      "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-batch\\su33ubm\\manifest.json",
+      "manifest_sha256": "d945aed77dd9c05dbef9e532c0631aacc8a845efd9116922191e6a26be151894",
+      "inspection_sha256": "98c65f718994974ea878091a091a248bb8b16000de530a097dff5cd29198f80b",
+      "pawn_chain": [
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn_su33ubm",
+        "/Game/Blueprint/Player/Pawn/AcePlayerPawn"
+      ],
+      "resource_count": 17,
+      "groups": [
+        {
+          "pool": 0,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su33ubm_SWP1_SM",
+            "package": "/Game/Vehicles/Aircraft/su33ubm/su33ubm_SWP1_SM"
+          },
+          "socket_count": 8,
+          "socket_names": [
+            "sp11",
+            "sp12",
+            "sp13",
+            "sp14",
+            "sp15",
+            "sp16",
+            "sp17",
+            "sp18"
+          ],
+          "weapon_class": {
+            "name": "plwp_qaam_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/su33ubm/plwp_qaam"
+          },
+          "defaults": {
+            "MaxLoadedCount": 8,
+            "bFireAllInOneShot": true,
+            "WeaponID": "EWeaponID::WID_qaam",
+            "LoadTime": 9.0
+          }
+        },
+        {
+          "pool": 1,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su33ubm_SWP2_SM",
+            "package": "/Game/Vehicles/Aircraft/su33ubm/su33ubm_SWP2_SM"
+          },
+          "socket_count": 6,
+          "socket_names": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24",
+            "sp25",
+            "sp26"
+          ],
+          "weapon_class": {
+            "name": "plwp_lasm_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/su33ubm/plwp_lasm"
+          },
+          "defaults": {
+            "MaxLoadedCount": 6,
+            "bFireAllInOneShot": true,
+            "WeaponID": "EWeaponID::WID_lasm",
+            "LoadTime": 10.0
+          }
+        },
+        {
+          "pool": 2,
+          "component_class": "StaticMeshComponent",
+          "rack": {
+            "name": "su33ubm_SWP3_SM",
+            "package": "/Game/Vehicles/Aircraft/su33ubm/su33ubm_SWP3_SM"
+          },
+          "socket_count": 1,
+          "socket_names": [
+            "sp31"
+          ],
+          "weapon_class": {
+            "name": "plwp_tls_C",
+            "package": "/Game/Blueprint/Weapons/Player/Variation/su33ubm/plwp_tls"
+          },
+          "defaults": {
+            "WeaponID": "EWeaponID::WID_tls",
+            "LoadTime": 9.0
+          }
+        }
+      ]
+    },
+    {
+      "code": "su30mki",
+      "label": "Su-30MKI",
+      "archive": "Su-30MKI 3626.zip",
+      "category": "选件待明确",
+      "author_page": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3626",
+      "page_checked": "2026-11-05",
+      "page_header_version": "1.0a",
+      "page_body_version": "1.0a",
+      "local_package_matches_latest_page_version": "未核对，不能仅凭包名认定",
+      "status": "blocked",
+      "reason": "该原包内存在同名不同内容，需明确选件：/Game/Blueprint/Player/Pawn/AcePlayerPawn_su30mki"
+    }
+  ],
+  "limits": [
+    "只核原包基础入口；未逐皮肤或可选配装建立完整白名单",
+    "Socket数量与类默认MaxLoadedCount分别记录，不代表现场逻辑槽数",
+    "未生成七组合、分区挂架或最终挂载数量，未做全机三角面接触分析",
+    "作者没说明的长按效果或皮肤变化保留未知；选装/HUD/F6名称尚未逐项实测",
+    "未读取游戏进程、下载新包、修改安装或接入运行代码"
+  ],
+  "compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "installed": false,
+  "game_memory_read": false,
+  "runtime_layouts_changed": false
+}

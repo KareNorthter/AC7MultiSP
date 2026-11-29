@@ -1,0 +1,65 @@
+{
+  "version": "2.28.0",
+  "date": "2026-11-29",
+  "status": "本地交付，待上传及实机验证",
+  "source_commit": "df49768d90982ee67c07b059849dad7614421925",
+  "source_baseline_main": "36558b1397bee29fa17e6818a61a0acb8cd6c6a9",
+  "checkpoint_source": "3a652ca8013e24b2234e5141844e74e315133d45",
+  "release_directory": "E:\\AC7_MultiSP\\Release\\2.28.0",
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261129-2.28.0-build\\delivery-receipt.json",
+  "build_receipt_sha256": "db477b38448e5746c29421b554d213ab16d0e03fdc58f68ae8c6c8aa2bb1d394",
+  "release_plan_sha256": "d8ff18698640a4a08239110d26f6e8187592ff4657355829cee9af38d37b83b3",
+  "files": {
+    "AC7MultiSP_Installer.exe": {
+      "size": 289055232,
+      "sha256": "c1ab592e81daf5dc3c63afecd33ba8ab4c8f3538c6a82552ed5feac967a19cd5"
+    },
+    "AC7MultiSP-2.28.0-Universal.zip": {
+      "size": 134330905,
+      "sha256": "c82135317786c370d86d221848d511ba624dc9c5cc33da7ea25897ba19a64a39"
+    },
+    "AC7MultiSP-Pages-homepage.zip": {
+      "size": 96611,
+      "sha256": "dfddc127e52ee6340500bd4f89608c82b102b26870aa05cce8ff3e7ea3663222"
+    },
+    "AC7MultiSP-release.json": {
+      "size": 552,
+      "sha256": "59ba933e19ce188cd74d392db46643ab1774652e9f04d604179bb76b54d0f2df"
+    },
+    "AC7MultiSP-release.sig.json": {
+      "size": 662,
+      "sha256": "6515e2a2747870a57bbf50440351f777a5eddbc56f0391fe40b9dc0e2276da75"
+    }
+  },
+  "documents": {
+    "功能说明.txt": "a5d9b6710546ab3f84e8f3ae07b0c3110cc1c16bd583888374b9a39704f7b394",
+    "Features.txt": "72da0874ba6cb0cd468e2e9613bcea04af6d02bc359f62a7a8751a8b6db5b41a",
+    "安装说明.txt": "64f421976a83ff5c52054489fd12a7ea620e22352f96b676ca0b9bc4cd8e39ac",
+    "Installation.txt": "3f15af2e0a90d41eb3518a814263b774e1c92ae76a9e0cc1b856ee6ec3eca922",
+    "更新日志.txt": "2ae4e2d52193ef2c88453e3d202fd67c8d8f5f1308a946b0655873ddfcc7e802",
+    "Changelog.txt": "5cabf3f3216dedfe4fcc81d34174ff5a034bf4bca603fef70ad27daab423a49e",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "release_id": "ef23b5bac82a4cb095be42a9a6255fa2",
+  "checks": {
+    "full_build": true,
+    "release_signature_verified": true,
+    "exe_embedded_resources_verified": 58,
+    "zip_and_pages_player_documents_match": true,
+    "author_chinese_bytes_unchanged": true,
+    "pages_copy_and_zip_verified": true,
+    "previous_signed_releases": [
+      "26799497f2a846668dcc0e251d784a93",
+      "2f35cfa13faa4c93841da77e8fbed037",
+      "6758d0157e8d4bed9008171cadc51023",
+      "78b97c323d0d422ba657a01135f44dd7"
+    ],
+    "remote_download_verified": false,
+    "installed": false,
+    "game_operated": false,
+    "tests_run": false,
+    "uploaded": false
+  },
+  "limits": "检查点重开事件覆盖、对象换代及原生时序尚未实机验证；R2、Nexus及Pages未上传，网页包先由作者核对现有线上独有文件。"
+}

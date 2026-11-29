@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-04",
+  "baseline": "7a78c7cb95537a9d49751da2913059e6c8d7e2fe",
+  "source_thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+  "source_branch": "codex/research-mod-external-layouts",
+  "source_worktree": "C:/Users/83717/.codex/worktrees/mod-external-multi-sp/AC7_MultiSP",
+  "source_head": "1273f2f0627c20cb1da0f76cefc250620d6279b4",
+  "new_commits": [
+    "45d0fd4402453806a216458790d45a2134cb0d0f",
+    "1273f2f0627c20cb1da0f76cefc250620d6279b4"
+  ],
+  "changes": [
+    "Su-27M单/双/三挂的LGPB为双枚机腹，混挂导弹按偶数分配；限定借HCAA后腹原生挂点并同步单LGPB预加载。",
+    "Su-27MKS SAAM优先机腹或内侧，三挂SAAM2/ODMM4/XLMM2，双挂4/4、4/2、4/4分别优化。",
+    "J-15T两套精确皮肤各七组合；第一套双EML固定展开，第二套核对LASM骨挂点，同机体两套资源预加载取并集。"
+  ],
+  "conflict_resolution": [
+    "保留main的F-22源码和两项附加几何资格，生成表从合并后的唯一数据源重建，不手工改表。",
+    "J-15T来源旧44套摘要比较，仅规范化与F-22证据逐项相等的两项新增几何资格；其余真实布局、编号及资源仍严格比较，旧回执不改。",
+    "正文索引按当前136资源更新，同时保留beta2的121资源历史构建事实与F-22修复专节。"
+  ],
+  "source_files_preserved": {
+    "dist/DualSP/Scripts/main.lua": "1438c2782c91efa83e1fe204356a706041147d5d7c935e4bc775a02543863f5d",
+    "dist/DualSP/Scripts/mount_assets.lua": "7b93cfa615e05b98250198afd3d5dcc8de37c1230e3ce25fc842d3d9a3552113",
+    "src/build_mount_assets.py": "ebc83a1c1379a5431abd6eb701a62ddd977df7f4c4de026e8748ddee29be6c3e",
+    "src/mod_mount_pose.hpp": "e783d8f6a9cf72ed619a8033cb3d678d555bbf37df3d7d82f23dc3817ec48353",
+    "src/mount_expansion.hpp": "62197fb79e6cfd333f81bd7014055d8974640cee9a36039862b2a93a7e6b397c",
+    "src/mount_preview.hpp": "0cb8e6cdd82d6608673987cf6c4c9e4a397b42cb43e3067ded15750cbb6a66b5",
+    "src/research/build_runtime_mount_data.py": "ec9bd5ae3750769efe5fbcf30aa762a5c9d678b8dc580f653bb83ce257e5e97c",
+    "src/research/inspect_mod_external_mounts.py": "38714876fa1421ee7bbf185e2c302541966629233406fff5c81eccd08f4e18f9",
+    "src/research/j15t_layouts.py": "32ea449db1e49e2f8a828567fe2a7fba43ee989925a3c11c28ec495d70313383",
+    "src/research/mod_external_runtime_data.py": "ee779dec064d57a25565ef5a812cd6409ca2a983384a1b54240cfb0ced4b79e2",
+    "src/research/prepare_j15t_mounts.py": "acc6bcc81251d3c6c1f4f93bd8347f65666a4269d68d7d90e0cf7bf8625d46bd",
+    "src/research/rebalance_mod_sukhoi_pairs.py": "83189ab0209c4f134962243f3f39edec94cd7c83845b3d4d86d7402a863d88f7",
+    "src/research/refine_mod_sukhoi_layouts.py": "d2292221eaa748c6b5797ccdaf6c109583d48708b44ce12f3a6a44fb1ba10712",
+    "src/research/review_mod_external_geometry.py": "b6011b02f6a8acb1588bb78d978578f95ea628068b9d3e0385cf43f146248bc3",
+    "src/su30sm_fixed_mount.hpp": "86e9ba934fb5577fc93b2e4b7406215b51fde850b1f510c645bcb6d93501be9f",
+    "src/x02_mount_pose.hpp": "d641cd08cb324851d93f6200e92f3d44e6524f63a0a7f7615c055a4a0fcc925a"
+  },
+  "integration_adjusted_files": {
+    "src/research/j15t_runtime_data.py": "7b9cc27d775f3259acdc696aeb96e9c608881d4b6e533f68a2972beae7c968d6",
+    "src/release_tools.py": "8593b26af1977a3bfb728c1130cbb05e780dedd02f470804b918b38ee84cc6f1",
+    "src/mount_expansion_data.hpp": "45a098b01745681394d0334401f2e898470da3940623c78f0149875589a123b9"
+  },
+  "static_checks": {
+    "generated_data_matches_source_except_verified_f22_metadata": true,
+    "first35_profiles_unchanged": true,
+    "modified_old_mod_profiles": [
+      "su27m",
+      "su27mks"
+    ],
+    "aircraft": 45,
+    "layout_profiles": 46,
+    "combination_decisions": 322,
+    "assets": 136,
+    "input_members": 272,
+    "all_input_member_hashes_verified": true,
+    "old121_member_bytes_preserved": true,
+    "lua_asset_table_matches_source": true,
+    "f22_runtime_preserved": true,
+    "protected_core_sha256": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\input-manifest.json",
+    "manifest_sha256": "311d6278c300c391b5a7385539d2363e3a4073493238cde4f3ae790785b0c97a",
+    "all_members_qualified": true,
+    "members_sha256": "5386bfeccc2bf55479e741d15ff72b079aa2f36e6d00c0003a4b0fc115afc315"
+  },
+  "documents_unchanged": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "version": "2.27.1 beta2",
+  "version_changed": false,
+  "built": false,
+  "tests_run": false,
+  "installed": false,
+  "game_started": false,
+  "pushed": false,
+  "uploaded": false,
+  "authorization": "作者要求合并筛选首批Mod机体聊天的新增改动，暂不编译。",
+  "limits": "仅静态差异、生成数据及输入摘要核对；未调用编译器或Lua语法编译，不编写/运行测试模块，不安装、操作游戏或推送。现有beta2 EXE不含本轮增量，新源码效果未实机验证。"
+}

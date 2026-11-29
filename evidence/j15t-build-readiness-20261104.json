@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "status": "source_and_inputs_prepared_not_compiled",
+  "task_date": "2026-11-04",
+  "branch": "codex/research-mod-external-layouts",
+  "pre_change_head": "45d0fd4402453806a216458790d45a2134cb0d0f",
+  "main_observed": "7a78c7cb95537a9d49751da2913059e6c8d7e2fe",
+  "product_version": "2.27.1 beta1",
+  "current": {
+    "aircraft_in_expansion_table": 45,
+    "layout_profiles": 46,
+    "combination_decisions": 322,
+    "assets": 136,
+    "members": 272,
+    "new_profiles": 2,
+    "new_combinations": 14,
+    "new_assets": 4
+  },
+  "baseline_preserved": {
+    "all44_profiles": true,
+    "all132_asset_ids_and_bytes": true,
+    "old_collision_entries": true,
+    "old_lua_aircraft_lines": true
+  },
+  "j15t": {
+    "source_receipt": "j15t-runtime-source-20261104.json",
+    "source_sha256": "817f6415d0bad9e6cf326e9bfbb77f2326ac5d90f24dab69b40b11f3c77e56d9",
+    "pawn_classes": {
+      "j15t": [
+        "AcePlayerPawn_j15t_C",
+        "AcePlayerPawn_j15t_s00_C",
+        "AcePlayerPawn_j15t_s01_C",
+        "AcePlayerPawn_j15t_s02_C",
+        "AcePlayerPawn_j15t_s03_C",
+        "AcePlayerPawn_j15t_s04_C",
+        "AcePlayerPawn_j15t_s05_C",
+        "AcePlayerPawn_j15t_s08_C",
+        "AcePlayerPawn_j15t_s10_C",
+        "AcePlayerPawn_j15t_s11_C",
+        "AcePlayerPawn_j15t_s12_C"
+      ],
+      "j15t_type2": [
+        "AcePlayerPawn_j15t_s06_C",
+        "AcePlayerPawn_j15t_s07_C",
+        "AcePlayerPawn_j15t_s09_C"
+      ]
+    },
+    "native_asset_key": "j15t",
+    "preload_union_checked": true,
+    "first_loadout_fixed_eml": {
+      "user_requested": true,
+      "bones": 8,
+      "frames": 101,
+      "sample_index": 100,
+      "native_emitter_bones": [
+        "sp31",
+        "sp32"
+      ],
+      "animation_rate": 0
+    },
+    "second_loadout_lasm": {
+      "bones": 7,
+      "native_bone_sockets": [
+        "sp21",
+        "sp22",
+        "sp23",
+        "sp24"
+      ],
+      "carrier_bridge": {
+        "from_pool": 1,
+        "to_pool": 2,
+        "triangle_sha256": "c1722f0aa67804d134bfbb6c06ee5aa194e98c5423f4b1facf50571774b0ed6c",
+        "triangle_count": 1088,
+        "quantization": 0.001,
+        "meaning": "仅复用几何一致的可见载体；LASM弹体和真实发射仍用自身骨挂点"
+      },
+      "bind_pose_tolerance": {
+        "distance": 0.01,
+        "angle_radians": 0.001,
+        "scale_difference": 0.001
+      },
+      "animation_written": false
+    },
+    "optional_alienwar_trigger": {
+      "review": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\alt-trigger\\review.json",
+      "sha256": "62885c79cfd5bcea35cd619b53e24bc6b8bd9fbe68de7e5573b6ef03b5863b3a",
+      "weapon_and_mount_exports_equal": true
+    },
+    "other_optional_erusea": "不在本机原包中，未核对"
+  },
+  "source_material": {
+    "inspection_manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\inspection\\manifest.json",
+    "manifest_sha256": "81b6c407a115a348e10c7bc49bd8170ee685b998c10719796f58646dcdf28141",
+    "inspection_sha256": "4137118f6c29a9a5e89414bbcb4fe7d3414a94718e15b7a598fa0408c54e9028",
+    "base_pak": "E:\\AC7_MultiSP\\Temp\\ace7-aircraft-static-20261020\\paks\\052\\~~~J-15T_BASE-ADDON_P.pak",
+    "base_pak_sha256": "ba362caceb855ddc20f42fa22601469d6203a2cdc00a84b98633de83e37c3337"
+  },
+  "static_geometry": {
+    "receipt": "j15t-geometry-review-20261104.json",
+    "sha256": "884eeb6dba09c9aeb272985108ef7b42e9ba95839e1dfea287bf6bef0cbc217f",
+    "combinations": 14,
+    "contacts": 0,
+    "boundary": "包含第一套固定双EML完整蒙皮；只核参考姿态跨兵装接触，未证明动态投放、挂架贴合、皮肤切换和性能"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\input-manifest.json",
+    "manifest_sha256": "311d6278c300c391b5a7385539d2363e3a4073493238cde4f3ae790785b0c97a",
+    "all_members_qualified": true,
+    "members_sha256": "5386bfeccc2bf55479e741d15ff72b079aa2f36e6d00c0003a4b0fc115afc315"
+  },
+  "generated_sources": {
+    "cpp_matches": true,
+    "lua_matches": true
+  },
+  "frozen_source_inventory": {
+    "file_count": 557,
+    "sha256": "a82571fc2f08ce5ee8f1402a35f3aee4e250152815d1e69eaeb195cdd94c6ce2",
+    "algorithm": "source_snapshot()结果按键排序、UTF-8紧凑JSON后SHA256"
+  },
+  "source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "7b93cfa615e05b98250198afd3d5dcc8de37c1230e3ce25fc842d3d9a3552113",
+    "src/build_mount_assets.py": "ebc83a1c1379a5431abd6eb701a62ddd977df7f4c4de026e8748ddee29be6c3e",
+    "src/mod_mount_pose.hpp": "e783d8f6a9cf72ed619a8033cb3d678d555bbf37df3d7d82f23dc3817ec48353",
+    "src/mount_expansion.hpp": "62197fb79e6cfd333f81bd7014055d8974640cee9a36039862b2a93a7e6b397c",
+    "src/mount_expansion_data.hpp": "034265e7e36032414f7ea2b0317367acff3eda7ff2ff513577261f8a2955c9ee",
+    "src/mount_preview.hpp": "0cb8e6cdd82d6608673987cf6c4c9e4a397b42cb43e3067ded15750cbb6a66b5",
+    "src/release_tools.py": "99cdc9cd1312ff761a9ffd93ac4a9a09b3d1fa22110f32ade6b8b7b6fda7b2da",
+    "src/research/build_runtime_mount_data.py": "ec9bd5ae3750769efe5fbcf30aa762a5c9d678b8dc580f653bb83ce257e5e97c",
+    "src/research/inspect_mod_external_mounts.py": "38714876fa1421ee7bbf185e2c302541966629233406fff5c81eccd08f4e18f9",
+    "src/research/refine_mod_sukhoi_layouts.py": "d2292221eaa748c6b5797ccdaf6c109583d48708b44ce12f3a6a44fb1ba10712",
+    "src/research/review_mod_external_geometry.py": "b6011b02f6a8acb1588bb78d978578f95ea628068b9d3e0385cf43f146248bc3",
+    "src/su30sm_fixed_mount.hpp": "86e9ba934fb5577fc93b2e4b7406215b51fde850b1f510c645bcb6d93501be9f",
+    "src/x02_mount_pose.hpp": "d641cd08cb324851d93f6200e92f3d44e6524f63a0a7f7615c055a4a0fcc925a",
+    "evidence/j15t-geometry-review-20261104.json": "884eeb6dba09c9aeb272985108ef7b42e9ba95839e1dfea287bf6bef0cbc217f",
+    "evidence/j15t-runtime-source-20261104.json": "817f6415d0bad9e6cf326e9bfbb77f2326ac5d90f24dab69b40b11f3c77e56d9",
+    "src/research/j15t_layouts.py": "32ea449db1e49e2f8a828567fe2a7fba43ee989925a3c11c28ec495d70313383",
+    "src/research/j15t_runtime_data.py": "d1c47aca2877e43c4084478722c3c8b2ae5d11ed20dab39a72b3cd2454f71a42",
+    "src/research/prepare_j15t_mounts.py": "acc6bcc81251d3c6c1f4f93bd8347f65666a4269d68d7d90e0cf7bf8625d46bd"
+  },
+  "python_ast_parsed": [
+    "src/build_mount_assets.py",
+    "src/release_tools.py",
+    "src/research/build_runtime_mount_data.py",
+    "src/research/inspect_mod_external_mounts.py",
+    "src/research/refine_mod_sukhoi_layouts.py",
+    "src/research/review_mod_external_geometry.py",
+    "src/research/j15t_layouts.py",
+    "src/research/j15t_runtime_data.py",
+    "src/research/prepare_j15t_mounts.py"
+  ],
+  "dependency_files": {
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang++.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\test-python\\lupa\\lua54.cp313-win_amd64.pyd": "2dff1bb749845297321e8fe1693853040b8a5daa2992ddae728b50e4bbc32323",
+    "E:\\AC7_MultiSP\\tools\\pefile.py": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345",
+    "E:\\AC7_MultiSP\\tools\\test-python\\cryptography\\__init__.py": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a"
+  },
+  "protected_files": {
+    "dist/DualSP/bin/DualSP.dll": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "dist/DualSP/cores/1.0.1/DualSP.dll": "ea3c9c17456eae89289621e40225f7d4cc2f192ae051e97725febfddb9ba27af",
+    "dist/DualSP/cores/1.1.0/DualSP.dll": "da449197f3c2ee7a375589ab9475d454d6da72d4419b652c1464d3ce388fa597",
+    "dist/DualSP/cores/2.0/DualSP.dll": "ff21e6818b74446ccc93a2303ccf13d0fd1ef0b9be68df301aecd49fbcaad678"
+  },
+  "reserved_output": {
+    "directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp-build",
+    "not_created": true
+  },
+  "cpp_manual_review": [
+    "枚举末尾追加两个布局入口，旧编号保持",
+    "基础及十三种皮肤以最派生准确类/包区分，第二套不会落入第一套",
+    "单2EML例外与既有任务/预览共享租约、重建许可和归还路径接线",
+    "J-15T序列包仅新增SPW路径，X-02S/Su-35SX默认路径保持",
+    "第二套LASM仍用原骨挂点，LAAM载体只承担几何一致的可见支撑",
+    "第二套载体只读核对，无动画或骨数组写入"
+  ],
+  "compiler_invoked": false,
+  "compiled": false,
+  "lua_syntax_compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "pak_built": false,
+  "installed": false,
+  "game_process_access": false,
+  "pushed_or_uploaded": false,
+  "limitations": [
+    "未实际编译，不能保证编译器零诊断",
+    "名称、皮肤切换、动态行为、恢复和性能未实机验证"
+  ]
+}

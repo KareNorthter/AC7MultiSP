@@ -19,6 +19,11 @@ struct F22AnimatedBone {
     std::array<LocalPoseKey,5> keys{};
     bool hasKeys{};
 };
+struct F22PodScaleBuffer {
+    Addr data{};
+    std::array<std::array<float,3>,15> native{};
+    bool owned{};
+};
 struct LocalMountOwnership {
     MountIdentity plane,base,component,componentClass,mesh,skeleton,anim;
     size_t rackOffset{},meshOffset{},skeletonOffset{},animOffset{};
@@ -40,9 +45,19 @@ struct LocalMountOwnership {
     std::array<F22AnimatedBone,9> f22BodyAnimation{};
     std::array<F22AnimatedBone,10> pkfaRackAnimation{};
     bool pkfaRackQualified{},pkfaRackFault{};
+    const char* poseFailureStage{};
+    std::array<char,384> poseFailure{}; // 引擎发布栈只保存首个原因，由维护阶段投递日志。
     double f22LastTime{};
     float f22SideProgress{},f22BellyProgress{};
     bool f22ClockReady{};
+    std::vector<MountAnimationReflection::SocketName> componentBoneNames;
+    std::array<int,15> f22PodBones{};
+    std::array<MountAnimationReflection::SocketName,15> f22PodNames{};
+    std::array<F22PodScaleBuffer,2> f22PodScales{};
+    MountAnimationReflection::Function f22PodHidden;
+    MountAnimationReflection::Field f22PodHiddenName;
+    MountAnimationReflection::BoolField f22PodHiddenResult;
+    bool f22PodsQualified{};
 };
 bool mountLocalWriting=false; // 本模块的写入不记作新的原生请求。
 struct LocalMountWriteScope {
@@ -68,6 +83,7 @@ void mountLocalCurrent(const LocalMountOwnership& lease) {
         ids.read<int>(lease.refresh.identity.address+0x44)==lease.refresh.offset &&
         ids.read<int>(lease.refresh.identity.address+0x34)==1,"局部机构：骨刷新元数据改变");
 }
+#include "f22_pod_geometry.hpp"
 
 // 骨名与父链只在绑定时核对一次，不逐帧遍历骨骼。
 void mountLocalQualifyBones(LocalMountOwnership& lease,const Json& group,MountIdentity object={}) {
@@ -97,6 +113,7 @@ void mountLocalQualifyBones(LocalMountOwnership& lease,const Json& group,MountId
         require(p>=-1 && p<i && (p<0?LightMountBones::label(found)=="None":LightMountBones::same(found,names.at(p))),
             "局部机构：原生骨父链改变");
     }
+    if(object.address==lease.component.address)lease.componentBoneNames=std::move(names);
 }
 
 template<size_t N>
@@ -244,8 +261,13 @@ void mountLocalBind(FixedMountState& state,Addr plane) {
             const auto found=prior->local->nativeSockets.find(point.first);
             same=same && found!=prior->local->nativeSockets.end() && LightMountBones::same(found->second,point.second);
         }
-        if(same) { state.local=prior->local;return; }
+        if(same) {
+            if(state.aircraft==MountAircraft::F22a && state.kindsMask==3 && !prior->local->f22PodsQualified)
+                mountF22PodPrepare(*prior->local,definition);
+            state.local=prior->local;return;
+        }
     }
+    if(state.aircraft==MountAircraft::F22a && state.kindsMask==3)mountF22PodPrepare(*lease,definition);
     state.local=std::move(lease);
 }
 
@@ -255,8 +277,17 @@ void mountLocalMaintain(FixedMountState& state) {
         if(&state==&mountPreview.layout && mountPreviewOwnsTask())mountLocalBeforeRebuild(fixedMount);
         return;
     }
-    auto& lease=*state.local;mountLocalCurrent(lease);
+    auto& lease=*state.local;
+    if(lease.f22SideFault || lease.pkfaRackFault)
+        nativeLog(Json{{"event","LOCAL_MOUNT_POSE_FAULT"},{"aircraft",mountSpecification(state.aircraft).code},
+            {"stage",lease.poseFailureStage?lease.poseFailureStage:"unknown"},{"reason",lease.poseFailure.data()},
+            {"plane_index",lease.plane.index},{"plane_serial",lease.plane.serial}}.dump());
     require(!lease.f22SideFault && !lease.pkfaRackFault,"内舱：姿态发布校验失败，已退回原生外观");
+    mountLocalCurrent(lease);
+    if(state.aircraft==MountAircraft::F22a && state.kindsMask!=3 &&
+       (&state==&mountPreview.layout || !mountPreviewOwnsTask()))mountF22PodRestore(lease);
+    if(state.aircraft==MountAircraft::Pkfa || state.aircraft==MountAircraft::F22a)
+        mountLocalBayQualified(state,read<Addr>(state.plane.address+0x1410)); // 已故障不能当作正常等待，避免仅固定吊舱可见。
     mountAnimationInstallHooks(); // 复用按实例过滤的Tick/停用观察入口，不启动旧完整共舱控制器。
     const auto flags=read<unsigned char>(lease.component.address+0x9b0);
     const bool no=(flags&2)!=0,tick=read<unsigned char>(lease.component.address+0x3f)!=0;
@@ -277,6 +308,7 @@ void mountLocalMaintain(FixedMountState& state) {
 }
 
 void mountLocalReturn(LocalMountOwnership& lease) {
+    mountF22PodRestore(lease); // 不推进动画，包含暂停时已发布/待发布两个缓冲的归还。
     if(lease.owned && mountAlive(lease.component)) {
         mountLocalCurrent(lease);LocalMountWriteScope writing;
         const auto no=(read<unsigned char>(lease.component.address+0x9b0)&2)!=0;
@@ -416,7 +448,7 @@ void mountLocalUpdateF22(FixedMountState& state,double time) {
 }
 
 // 原生双缓冲发布前同步F-22两舱及Su-57供位架，不改武器队列与原生发布。
-void mountLocalBeforePublish(void* component) noexcept {
+void mountLocalTaskPoseBeforePublish(void* component) noexcept {
     if(GetCurrentThreadId()!=mountGameThread.load() || !runtimeEnabled || !fixedMountEnabled || fixedMountFailed ||
        controlledWeaponSwitch || !fixedMount.bound || fixedMount.rebuilding ||
        (fixedMount.aircraft!=MountAircraft::F22a && fixedMount.aircraft!=MountAircraft::Pkfa) ||
@@ -427,10 +459,20 @@ void mountLocalBeforePublish(void* component) noexcept {
     if(!lease.owned || (!side && !belly))return;
     if(pkfa ? (!lease.pkfaRackQualified || lease.pkfaRackFault) :
        (!lease.f22SideQualified || lease.f22SideFault || !lease.f22ClockReady))return;
+    const char* stage="identity";
+    const auto remember=[&](const char* reason) noexcept {
+        lease.poseFailureStage=stage;
+        size_t length=0;
+        while(length+1<lease.poseFailure.size() && reason[length])++length;
+        if(reason[length])while(length && (static_cast<unsigned char>(reason[length])&0xc0)==0x80)--length;
+        std::memcpy(lease.poseFailure.data(),reason,length);lease.poseFailure[length]=0;
+        if(pkfa)lease.pkfaRackFault=true;else lease.f22SideFault=true;
+    };
     try {
         const MountIdentityBatch ids;
         require(ids.alive(lease.plane) && ids.alive(lease.component) && ids.alive(lease.mesh) && ids.alive(lease.anim) &&
             ids.alive(fixedMount.animationActivator),"内舱：实例身份失效");
+        stage="session_and_resources";
         require(session.plane==lease.plane.address && session.activator==fixedMount.animationActivator.address &&
             ids.read<Addr>(lease.plane.address+lease.rackOffset)==lease.component.address &&
             ids.read<Addr>(lease.component.address+lease.meshOffset)==lease.mesh.address &&
@@ -440,11 +482,14 @@ void mountLocalBeforePublish(void* component) noexcept {
             ids.read<Addr>(lease.f22Body.address+lease.f22BodyMeshOffset)==lease.f22BodyMesh.address &&
             ids.read<Addr>(lease.f22Body.address+lease.f22BodyAnimOffset)==lease.f22BodyAnim.address,
             "F22舱门：机身资源改变");
+        stage="engine";
         const Addr engine=ids.read<Addr>(lease.plane.address+0x1410),parts=engine+0xf90;
         const Addr base=reinterpret_cast<Addr>(GetModuleHandleW(nullptr));
         require(engine && ids.read<Addr>(engine+0x1268)==lease.plane.address+0xb40 &&
             ids.read<Addr>(parts)==base+0x2fff178,"F22舱门：引擎身份改变");
+        stage="bay_qualification";
         if(!mountLocalBayQualified(fixedMount,engine))return; // 舱门会话未就绪时保留原生姿态。
+        stage="selection_and_progress";
         const int config=ids.read<int>(parts+0x178);const auto armed=ids.read<unsigned char>(session.activator+0x2a1);
         require(config>=0 && config<3 && armed<=1,"F22舱门：选择状态无效");
         const float native=ids.read<float>(parts+0x17c);
@@ -462,21 +507,31 @@ void mountLocalBeforePublish(void* component) noexcept {
         if(ids.read<unsigned char>(object+0x828)!=1)return;
         const auto frame=ids.read<std::uint64_t>(base+0x3ac5520);
         if(ids.read<unsigned>(object+0xd24)!=static_cast<unsigned>(frame))return;
+        stage="publication_layout";
         const auto doubleBuffered=ids.read<unsigned char>(object+0x750);
         const int index=ids.read<int>(object+0x748),published=ids.read<int>(object+0x74c);
         require(doubleBuffered==1 && index>=0 && index<=1 && published>=0 && published<=1 && index!=published &&
             ids.read<int>(object+0x724)==0 && (ids.read<int>(object+0x720)==0 || ids.read<int>(object+0x720)==-1),
             "F22舱门：要求独立双缓冲及未共享的待发布姿态");
+        stage="publication_buffer";
         const Addr array=object+0x728+static_cast<Addr>(index)*16;
         const Addr data=ids.read<Addr>(array);const int count=ids.read<int>(array+8),capacity=ids.read<int>(array+12);
         require(count==(pkfa?11:side?30:50) && capacity>=count && capacity<=1000 && data &&
             MountAnimationReflection::writable(data,static_cast<size_t>(count)*48),"F22舱门：待发布姿态不可写");
+        stage="publication_recheck";
         require(ids.read<unsigned char>(object+0x828)==1 && ids.read<int>(object+0x748)==index &&
             ids.read<int>(object+0x74c)==published && ids.read<Addr>(array)==data,"F22舱门：写入前发布状态改变");
+        stage="pose_write";
         if(pkfa)mountLocalApplyPose(data,lease.pkfaRackAnimation,bellyAlpha);
         else if(side) {
             if(fixSide)mountLocalApplyPose(data,lease.f22SideAnimation,sideAlpha);
             if(fixBelly)mountLocalApplyPose(data,lease.f22RackBellyAnimation,bellyAlpha);
         } else mountLocalApplyPose(data,lease.f22BodyAnimation,bellyAlpha);
-    }catch(...) {if(pkfa)lease.pkfaRackFault=true;else lease.f22SideFault=true;} // 下次维护统一退回原生，不在引擎发布栈中归还资源。
+    }catch(const std::exception& error) {remember(error.what());}
+    catch(...) {remember("unknown_exception");} // 下次维护统一退回原生，不在引擎发布栈中归还资源或记录日志。
+}
+
+void mountLocalBeforePublish(void* component) noexcept {
+    mountLocalTaskPoseBeforePublish(component);
+    mountF22PodBeforePublish(component); // 最终组件空间骨已求值后处理，不递归隐藏Body根骨。
 }

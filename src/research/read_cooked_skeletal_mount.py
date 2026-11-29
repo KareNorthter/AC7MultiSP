@@ -6,7 +6,7 @@
 import base64
 import math
 import struct
-from summarize_mount_assets import resolve
+from summarize_mount_assets import properties, resolve
 from survey_aircraft_mounts import multiply, rotate
 
 FORMAT_SOURCE = 'https://github.com/gildor2/UEViewer/blob/master/Unreal/UnrealMesh/UnMesh4.cpp'
@@ -46,7 +46,7 @@ class Reader:
         return self.take(stride*expected)
 
 
-def read_skeletal_mesh(document, name):
+def read_skeletal_mesh(document, name, allow_reference_scale=False):
     export = next(e for e in document['Exports'] if e['ObjectName'].casefold() == name.casefold())
     if resolve(document, export['ClassIndex']) != 'SkeletalMesh':
         raise ValueError('要求原生SkeletalMesh导出')
@@ -76,9 +76,12 @@ def read_skeletal_mesh(document, name):
         raise ValueError('网格参考姿态数量不符')
     for bone in bones:
         transform = r.unpack('10f')
-        if not all(math.isfinite(v) for v in transform) or any(abs(v-1)>1e-5 for v in transform[7:]) or abs(sum(v*v for v in transform[:4])-1)>.001:
+        scaled=any(abs(v-1)>1e-5 for v in transform[7:])
+        if (not all(math.isfinite(v) for v in transform) or (scaled and not allow_reference_scale) or
+                any(abs(v)<1e-8 or abs(v)>10000 for v in transform[7:]) or abs(sum(v*v for v in transform[:4])-1)>.001):
             raise ValueError('网格参考变换不支持')
         bone.update(quaternion=transform[:4],position=transform[4:7])
+        if scaled:bone['scale']=transform[7:] # 仅供静态机身几何；不静默用于动画蒙皮。
     if r.integer() != bone_count:
         raise ValueError('网格骨骼名称映射数量不符')
     seen = set()
@@ -133,6 +136,13 @@ def read_skeletal_mesh(document, name):
         width = 8 if extra else 4
         weights_raw = r.bulk(width*2,vertex_count)
         weights = [tuple(zip(weights_raw[i*width*2:i*width*2+width],weights_raw[i*width*2+width:(i+1)*width*2])) for i in range(vertex_count)]
+        # UE4.18的共享颜色缓冲位于权重后、邻接索引前；按显式属性读取，不扫描猜偏移。
+        color_bytes = 0
+        if properties(export).get('bHasVertexColors', False):
+            r.strip()
+            if r.integer() != 4 or r.integer() != vertex_count:
+                raise ValueError('本体顶点颜色数量或步长不符')
+            color_bytes = len(r.bulk(4, vertex_count))
         adjacency = read_indices(r)
         if len(indices) != sum(s['triangles'] for s in sections)*3 or any(i >= vertex_count for i in indices+adjacency):
             raise ValueError('三角面范围/计数不符')
@@ -152,7 +162,8 @@ def read_skeletal_mesh(document, name):
                 if sum(w for _,w in weights[i]) != 255 or any(b >= len(section['bone_map']) for b,w in weights[i] if w):
                     raise ValueError('蒙皮权重/section局部骨号无效')
             vertex_cursor, index_cursor = vertex_end, index_end
-        lods.append(dict(sections=sections,points=points,indices=indices,weights=weights,adjacency_count=len(adjacency)))
+        lods.append(dict(sections=sections,points=points,indices=indices,weights=weights,
+                         adjacency_count=len(adjacency), color_bytes=color_bytes))
     tail = r.take(len(raw)-r.offset)
     if tail != b'\0'*4:
         raise ValueError('未识别骨架网格尾部，不交付部分解析')
@@ -160,6 +171,7 @@ def read_skeletal_mesh(document, name):
 
 
 def reference_component(bones):
+    if any('scale' in b for b in bones):raise ValueError('带缩放参考骨架不能套无缩放动画复合')
     """明确单位缩放下，由局部参考姿态计算组件空间绑定变换。"""
     result = []
     for bone in bones:

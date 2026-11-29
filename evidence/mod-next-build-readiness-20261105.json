@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "status": "source_and_inputs_prepared_not_compiled",
+  "date": "2026-11-05",
+  "branch": "codex/research-mod-external-layouts",
+  "pre_change_head": "c1221895668dc128171ef31498e5d6fd0340f7e8",
+  "main_observed": "8df022849f6ae03ca36331c2b4bb75c30a2037fd",
+  "source_version": "2.27.1 beta1",
+  "current": {
+    "layout_profiles": 93,
+    "combination_decisions": 651,
+    "assets": 200,
+    "members": 400,
+    "new_profiles": 47,
+    "exact_classes": 195,
+    "new_assets": 61
+  },
+  "baseline_preserved": {
+    "all46_profiles": true,
+    "all139_asset_ids_and_bytes": true,
+    "old_collision_entries": true
+  },
+  "active_symmetric": {
+    "mgp_positions": 2,
+    "qaam_positions": 4,
+    "lagm_positions": 2,
+    "lagm_y": [
+      -21,
+      21
+    ],
+    "complete_support_and_socket_translation": true
+  },
+  "limited_native_three_sp": [
+    {
+      "code": "y141",
+      "mask": 7
+    },
+    {
+      "code": "y141_s01",
+      "mask": 7
+    },
+    {
+      "code": "f08e",
+      "mask": 7
+    },
+    {
+      "code": "f08e_s01",
+      "mask": 7
+    }
+  ],
+  "geometry": {
+    "receipt": "mod-next-geometry-review-20261105.json",
+    "sha256": "a36504d785c7f5bc448ff75a5479f912b022cb3a5fa31e7b4dd324cea158a43a",
+    "combinations": 329,
+    "contacts": 0,
+    "scope": "LOD0弹体及实际分区炮舱；图含承载架，未证明动态效果"
+  },
+  "runtime_source": {
+    "receipt": "mod-next-runtime-source-20261105.json",
+    "sha256": "d668c68a6f8bda40d5ed8dd3d2358af4ebb5e6433e1fabbda80195443e070c66"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build\\r3\\input-manifest.json",
+    "manifest_sha256": "16feb2e55c32a630ed9c8dd9e27e2cbf50c05e9db8cddfb689eb9a54b9f75ede",
+    "all400_members_qualified": true
+  },
+  "generated_sources": {
+    "cpp_matches": true,
+    "lua_matches": true
+  },
+  "frozen_source_inventory": {
+    "file_count": 572,
+    "sha256": "71b2cf3d2d892e2b1ab0ff97bd6f26b302364835fc8b8a543f0f895cc828c812"
+  },
+  "source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "cb7bb54e8af1a33802a4860f74907cdf001ad9229c00565615de996b95d90627",
+    "src/build_mount_assets.py": "4529feb2e9f3bc957d77572e0f64c8a173760c461ad57dae231b30c863086ec3",
+    "src/cfa_muzzle_visual.hpp": "c981602e3f9cb3b3bf4406482aff6100d18ecdec03627e67e37dcd21301f0829",
+    "src/mod_mount_pose.hpp": "acc89d4d36c4766d2cf1d8936abfa0d9823752bea0edecaeda7c467ef8d90530",
+    "src/mount_expansion.hpp": "c2fdaee3ae37bdb41ba1190da40831b7573f91572532924d38705960dec4ddb6",
+    "src/mount_expansion_data.hpp": "ee1a59604cc11df8895454418bc5c9a4b77d29a9f0c304b5f5ec1c3cd3f3106f",
+    "src/mount_mesh_override.hpp": "de09b725613a119a5050b212e9f7002c3f34c3afe8f0e0f99a079e9bc4fc01cb",
+    "src/mount_preview.hpp": "03a1b1abe07ec8ed40b4746d7ba9a00236fb67b78b3a1a633178e74fd02f311f",
+    "src/mount_rack_collision.hpp": "592a59eee87ad2472cba960a4e8594e4a314013edb2912310d05124a95cd1022",
+    "src/release_tools.py": "87f84a78895546e0dee1d320616a523755d1a91419621fe1f3835bd950cbf2b2",
+    "src/research/build_runtime_mount_data.py": "826ccd10cd87dcb8dd996fc79e39a16c3489204c47a26d9e50892ad6b9638e73",
+    "src/research/inspect_mod_external_mounts.py": "c11694ef0f78be66a610485655aea20156f0d22291b746331c614f8e9442f34c",
+    "src/research/read_cooked_skeletal_mount.py": "0f1390cafa6572f70fe1e6e61698c23ba93b420568bf8c44ebabddc894bbd10c",
+    "src/research/split_static_mount_asset.py": "7bd927d85400d80c001a7e384baac901ed4fed1f1c74a533e22d1427b9ebbb5c",
+    "src/su30sm_fixed_mount.hpp": "90442cf8bee27e7dffd81583d63e0d54646ca7c87bbc2c04431345acc835cb8b",
+    "src/x02_mount_pose.hpp": "cdbdf7731bfba5347dd290bf34c334b801d4c8002a58d00338682808ab14cf3b",
+    "evidence/mod-next-geometry-review-20261105.json": "a36504d785c7f5bc448ff75a5479f912b022cb3a5fa31e7b4dd324cea158a43a",
+    "evidence/mod-next-runtime-source-20261105.json": "d668c68a6f8bda40d5ed8dd3d2358af4ebb5e6433e1fabbda80195443e070c66",
+    "src/research/mod_next_catalog.py": "ffee56a577b4fd1d550415702c9fdb3a0307cd51d3348ba35aa6e718a09ce2de",
+    "src/research/mod_next_geometry.py": "b911b06bbcbaf11a1050d9d5eb02febc860c2cdb80fc25877b79c749ff3dcbf4",
+    "src/research/mod_next_layouts.py": "f67ea85bec9ed44ceab90e7a55ad4810b8aa0358796a86c3578c9b8bf23d52ea",
+    "src/research/mod_next_runtime_data.py": "b122b0906aba839cb14f538b7576a2d56a5f1920a94af99c87969a7f85190495",
+    "src/research/mod_next_source.py": "0fe0cdad1768e632df176c1f203c99f095fee710d326b73d4610936e352ceb75",
+    "src/research/mod_next_symmetry.py": "82300da671c8450caef35ffd067134548dbe034678df5b6b7a466835a6686729",
+    "src/research/prepare_mod_next_mounts.py": "95364c261b031760f9db8b8dbabbe9089bc6f79845fb2aa060d97051fd0d8d70",
+    "src/research/review_mod_next_mounts.py": "66b79e1dc078a8e03250eeb8d3350db1c394d4fb278d0c502ca67e833f6d42d3"
+  },
+  "python_ast_parsed": [
+    "src/build_mount_assets.py",
+    "src/release_tools.py",
+    "src/research/build_runtime_mount_data.py",
+    "src/research/inspect_mod_external_mounts.py",
+    "src/research/read_cooked_skeletal_mount.py",
+    "src/research/split_static_mount_asset.py",
+    "src/research/mod_next_catalog.py",
+    "src/research/mod_next_geometry.py",
+    "src/research/mod_next_layouts.py",
+    "src/research/mod_next_runtime_data.py",
+    "src/research/mod_next_source.py",
+    "src/research/mod_next_symmetry.py",
+    "src/research/prepare_mod_next_mounts.py",
+    "src/research/review_mod_next_mounts.py"
+  ],
+  "cpp_delimiters_reviewed": [
+    "src/cfa_muzzle_visual.hpp",
+    "src/mod_mount_pose.hpp",
+    "src/mount_expansion.hpp",
+    "src/mount_mesh_override.hpp",
+    "src/mount_preview.hpp",
+    "src/mount_rack_collision.hpp",
+    "src/su30sm_fixed_mount.hpp",
+    "src/x02_mount_pose.hpp"
+  ],
+  "dependency_files": {
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\llvm-mingw-20261006-ucrt-x86_64\\bin\\clang++.exe": "ee85bef2c733e24a26c22be3df94bd631cf9528a048fce91241c182a936737fe",
+    "E:\\AC7_MultiSP\\tools\\test-python\\lupa\\lua54.cp313-win_amd64.pyd": "2dff1bb749845297321e8fe1693853040b8a5daa2992ddae728b50e4bbc32323",
+    "E:\\AC7_MultiSP\\tools\\pefile.py": "0d0eb68f0f169182613dc64b3ab50b20855508c1c1d2faafe8fccf23edb6a345",
+    "E:\\AC7_MultiSP\\tools\\test-python\\cryptography\\__init__.py": "9ad86e52b4dde0544e0a9518ad322a863cfab3a4fd763019ad5ee7675a0c9b6a"
+  },
+  "protected_files": {
+    "dist/DualSP/bin/DualSP.dll": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "dist/DualSP/cores/1.0.1/DualSP.dll": "ea3c9c17456eae89289621e40225f7d4cc2f192ae051e97725febfddb9ba27af",
+    "dist/DualSP/cores/1.1.0/DualSP.dll": "da449197f3c2ee7a375589ab9475d454d6da72d4419b652c1464d3ce388fa597",
+    "dist/DualSP/cores/2.0/DualSP.dll": "ff21e6818b74446ccc93a2303ccf13d0fd1ef0b9be68df301aecd49fbcaad678"
+  },
+  "reserved_output": {
+    "directory": "E:\\AC7_MultiSP\\Temp\\tasks\\20261105-mod-next-build",
+    "not_created": true
+  },
+  "manual_cpp_review": [
+    "第二批索引从46号追加，准确最派生类及包准入；旧枚举和旧数据保持",
+    "MGP/HGP仅限定固定发射源取位和废弃炮口显隐，不改原生弹药或攻击数值",
+    "ACTIVE双炮舱保留；完整LAGM承载架/Socket同量内移，原碰撞及父链不变",
+    "内移换入与归还只在真实网格变化或未完成刷新时刷新世界缓存；保存准确相对基线，失败保留责任",
+    "局部姿态按池共享实例租约，错误骨架序列不播放；重建、关闭及故障逐项归还",
+    "非整除压缩的实际取位、显隐及补装空位共用相位映射"
+  ],
+  "compiler_invoked": false,
+  "compiled": false,
+  "lua_syntax_compiled": false,
+  "tests_written": false,
+  "tests_run": false,
+  "installed": false,
+  "pak_built": false,
+  "game_memory_read": false,
+  "game_functions_called": false,
+  "game_input_injected": false,
+  "pushed_or_uploaded": false,
+  "limitations": [
+    "仅静态源码/输入核对，未运行编译器，不能声称实际编译通过",
+    "炮口粒子模板、动态发射/补装、局部姿态及ACTIVE世界缓存刷新仍须实机验证",
+    "Yak涉及HGP的双挂因原站位不足可单侧；其三挂及F-8三挂原生退让",
+    "共用横梁按来源保整架，不声称已完成全部LOD、动态或性能验收",
+    "版本、作者长按未知项及选装/HUD/F6名称比较仍按测试前规则核对"
+  ]
+}

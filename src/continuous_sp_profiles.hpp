@@ -50,11 +50,14 @@ struct ContinuousStandaloneEndProfile {
     const char* weaponPackage;
     std::array<ContinuousNativeContract::Callback,6> callbacks;
 };
-const std::array<ContinuousStandaloneEndProfile,1>& continuousStandaloneEndProfiles() {
-    static const std::array<ContinuousStandaloneEndProfile,1> profiles={{
-        {"plwp_osl_fa36_C","/Game/Blueprint/Weapons/Player/Base/plwp_osl_fa36",
-            {{{0x618,0x8980e0},{0x628,0x895fd0},{0x648,0x894850},
-              {0x668,0x897010},{0x670,0x85d940},{0x680,0x897740}}}}
+const std::array<ContinuousStandaloneEndProfile,2>& continuousStandaloneEndProfiles() {
+    // 两种OSL的活动源对象使用同一组已核对原生回调；不因此放宽其他资源的准入。
+    static const std::array<ContinuousNativeContract::Callback,6> oslCallbacks={{
+        {0x618,0x8980e0},{0x628,0x895fd0},{0x648,0x894850},
+        {0x668,0x897010},{0x670,0x85d940},{0x680,0x897740}}};
+    static const std::array<ContinuousStandaloneEndProfile,2> profiles={{
+        {"plwp_osl_fa36_C","/Game/Blueprint/Weapons/Player/Base/plwp_osl_fa36",oslCallbacks},
+        {"plwp_osl_x0_C","/Game/Blueprint/Weapons/Player/Base/plwp_osl_x0",oslCallbacks}
     }};
     return profiles;
 }

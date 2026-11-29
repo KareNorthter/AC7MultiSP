@@ -1,0 +1,115 @@
+{
+  "version": "2.27.1 beta7",
+  "date": "2026-11-06",
+  "baseline": "c75fc0e92c90a7c091b9d4b12086564320d6046c",
+  "sources": {
+    "models": {
+      "thread": "01a1a0b1-493f-72d1-b79e-016a87c7bcfd",
+      "commit": "630c54b9455981d5d441499726775761fef79390",
+      "new_commits": [
+        "3e2388b375989f3b28d1ab3a7314c77bc4b876bd",
+        "630c54b9455981d5d441499726775761fef79390"
+      ]
+    },
+    "skin_numbering": {
+      "thread": "01a1aeb1-a367-7440-a536-8348b7464baf",
+      "commit": "f125e08450a0308d843cfe3504ae41f0840e4ff2",
+      "exact_files": {
+        "src/quick_mission_panel.hpp": "06fae5644ff45af8ddd57f6f6c43c40814a81e6cdd074a15512dce988aa270ac",
+        "docs/user/interface/game.zh-CN.json": "b18bfb4f2e425594b104d947f0bd8ea5f3fd650862f9e956eed115a22df832ed",
+        "docs/user/interface/game.en.json": "8fef2712f44a4f370f7e3808358ed4f9ebd8026dec73aaf1a1ccbbe4a1c5ea4a",
+        "dist/DualSP/Scripts/user_texts.lua": "e132821682447bfc64bbb0b3049e363d990ad57cb712e1e4d5e27c968289a4b3",
+        "src/generated/user_texts.hpp": "31edbf74eb67d3e9500d62aa835eff6ff67c42d90ae61732bed5b3370f7ad65a"
+      }
+    }
+  },
+  "exact_source_files": {
+    "dist/DualSP/Scripts/mount_assets.lua": "6b54ab843d664eb70796c9353c02850819755435f4cbb5b647d13f006156cfd7",
+    "src/build_mount_assets.py": "479a25796d94a4e2919b32cf0bb6f2009bea883a9cf98b903f8af456b066263f",
+    "src/mount_expansion.hpp": "8d7a94c6d0bae4c105dfb007848f4816ba757b530dbf99f4b9c04d9767ac9431",
+    "src/mount_rack_collision.hpp": "4be1136bfb3141283eb3e4d321a477a7b293caf0f23e688404fe83ade0ae2634",
+    "src/research/mod_flight_feedback_layouts.py": "3c2565aeb6cfe510b8264719e54057c6a8bac463a0d012afe0ec06f60df76e5d",
+    "src/research/prepare_j15t_static_lasm.py": "6f85e779f4f2a839dc25f57ea82abf6b3450e0b59398314aeb67a3566db1117d",
+    "src/research/prepare_mod_flight_feedback.py": "d095741500f3b7c93a2d3edbdf49088669c464fa8ee1d81bbc50184d2f73c23e",
+    "src/research/review_mod_flight_feedback.py": "2423ef1b67c666c12d1a57394fc797af5ab965e7d9510105a4b0aab57e4d1509"
+  },
+  "retained_main_files": {
+    "dist/DualSP/Scripts/debug_aircraft.lua": "afeed7d9d0831d19a291c1c5c259de5915ee6e176f33af3e4659e7eed243d387",
+    "dist/DualSP/Scripts/main.lua": "f8473e8c221465caebabc3bef97ec1827f10d1c62bfe40e533124efce86b8ad2",
+    "dist/DualSP/Scripts/quick_mission.lua": "d3cbc1b7c5ec35275ebed437c0dc89b6e3709d9e8e2fdcaee73c48d4549a751e",
+    "src/overlay.cpp": "61b0ea43dae5ffd0a4fefd3fe73aa968732e9059c02fc948eb1b72ffe1643ade",
+    "src/local_mount.hpp": "706fa4b298ae774478cffdb41ebd4e6604ab5f1f551fea503f6811ca919c878b",
+    "src/f22_pod_geometry.hpp": "151045c95024edd0edff0bb261d037a5b5cec5902ad565c5361be725d26c7b66",
+    "src/mod_mount_pose.hpp": "c15db7f057e796fcaf88c20d8bd84a3c76ff9b524682f37e9a9e125b558ce1ed",
+    "src/external_sp_input.hpp": "272679fdae26d815d2a770bfe92fb603265e9bf05b037819b48d6c184bcc5844",
+    "src/weapon_bridge.cpp": "53d870e486feeacdba98d07e0a3ec7f79a88eef4c27e6c7fb243273cc0237a9b",
+    "src/delivery/setup/Bundle.cs": "d0012c40f53307c7802a2d9d4e4b8c5b0d6d081d50dbb0e111d0f9a84479d9ac"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "chinese_approval": {
+    "thread": "01a1aeb1-a367-7440-a536-8348b7464baf",
+    "author_reply": "仅同意①",
+    "accepted": "quick.skin_default中文改为默认皮肤（1），英文同步；中文资源与来源原字节相同，quick.skin_help及其他词条保持。"
+  },
+  "merge_resolution": [
+    "合并数据除严格核证的F-22两项几何资格外，与模型来源全量一致。",
+    "新J-15T与飞行反馈模块沿用F-22历史基线严格规范化；支持脚本/包导入，旧回执不改。",
+    "保留换机协议3与beta6换肤源码，界面仅接收已批准编号显示及对应生成文字。"
+  ],
+  "changes": [
+    "J-15T第二套第7/8/10号皮肤，含LASM的混挂改借等位LAAM静态组件。",
+    "清除F-CK-1C挂架内嵌固定QAAM，保留独立弹体库存显隐。",
+    "Su-25TM1 UGB恢复原生位置并避开自带机炮；三SP的4AGM减为两枚。",
+    "Su-25TM2含SFFS的混挂统一两枚，调整完整炮舱/火箭巢分区。",
+    "ACTIVE含MGP+LAGM时左原生MGP、右原生LAGM，取消移点和额外姿态刷新。",
+    "F/A-18C第8/12号调整空空弹离架净空，第9至11号SAAM改外翼；第12号LASM+UGB双挂保四枚UGB。",
+    "F-5E含QAAM的混挂采用外侧一对；F/A-18E Block III模型方案封存。",
+    "任务内换机与快速任务皮肤显示为内部SkinNo+1，请求和配置仍用原编号；具体名称未接入。"
+  ],
+  "combined_table": {
+    "records": 93,
+    "active_layouts": 85,
+    "combination_decisions": 595,
+    "native_fallback_decisions": 4,
+    "assets": 233,
+    "members": 466,
+    "sha256": "f8a2b603e4c72d3c6543a7746735be628be1c6a6a7407d8d7d001459005fd677"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261106-mod-feedback\\resources-r5\\input-manifest.json",
+    "manifest_sha256": "54fe3432980a25344ffe6fcf18985609b81b05a42e88052b01dd55e3affde5e5",
+    "all466_members_verified": true,
+    "old217_resources_unchanged": true
+  },
+  "boundaries": {
+    "player_documents_unchanged": true,
+    "changelog_unchanged": true,
+    "manual_checklist_file_added": false,
+    "tests_run": false,
+    "installed": false,
+    "game_operated": false,
+    "pushed": false
+  },
+  "unresolved": "J-15T显示停留根因未完全确证，新静态承载及所有飞行反馈修订仍待游戏复核；TM2 SFFS实际投放偏移未确证修复，皮肤具体名称尚无可靠映射。",
+  "delivery_limit_fix": {
+    "failure_receipt": "evidence/2.27.1-beta7-build-failure.json",
+    "files": [
+      "src/author_signing.py",
+      "src/delivery/setup/AuthorSignature.cs"
+    ],
+    "release_member_limit": 536870912,
+    "content_bundle_member_limit": 268435456,
+    "total_limit": 1073741824,
+    "fresh_output": "E:/AC7_MultiSP/Temp/tasks/20261106-2.27.1-beta7-build-r2"
+  }
+}

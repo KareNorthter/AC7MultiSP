@@ -1,0 +1,820 @@
+{
+  "schema": 1,
+  "status": "source_candidate_not_compiled",
+  "baseline_assets": [
+    "MSP_f02a_lasm_inner",
+    "MSP_f02a_hvaa_outer",
+    "MSP_f02a_rocket_outer",
+    "MSP_f02a_hvaa_inner",
+    "MSP_f02a_lasm_inner_neg",
+    "MSP_f02a_hvaa_inner_pos",
+    "MSP_f16c_missile_outer",
+    "MSP_f16c_sasm_outer",
+    "MSP_mr2k_aam_rear",
+    "MSP_mr2k_gpb_neg_aux",
+    "MSP_mr2k_lasm_pos",
+    "MSP_rflm_hcaa_belly",
+    "MSP_rflm_hcaa_outer",
+    "MSP_rflm_laam_belly",
+    "MSP_rflm_hcaa_belly_neg",
+    "MSP_rflm_laam_belly_pos",
+    "MSP_su35_lasm_belly",
+    "MSP_su37_4aam_inner",
+    "MSP_f04e_ugb_neg",
+    "MSP_f04e_lagm_pos",
+    "MSP_f14atg_laam_belly",
+    "MSP_f14atg_saam_neg",
+    "MSP_f14atg_hpaa_pos",
+    "MSP_j39e_missile_outer",
+    "MSP_j39e_aam_outer",
+    "MSP_j39e_sasm_outer_neg",
+    "MSP_j39e_6aam_outer_pos",
+    "MSP_su30_hpaa_tips",
+    "MSP_su30_4agm_outer",
+    "MSP_su30_4aam_inner_belly",
+    "MSP_su34_sffs_outer",
+    "MSP_su34_hcaa_inner",
+    "MSP_su34_4agm_belly",
+    "MSP_m29a_hpaa_outer_neg",
+    "MSP_m29a_lagm_outer_pos",
+    "MSP_m29a_4aam_inner",
+    "MSP_f16x_4agm_outer",
+    "MSP_m35d_6aam_outer_neg",
+    "MSP_m35d_4agm_middle_pos",
+    "MSP_su37_hpaa_tips",
+    "MSP_su30_4agm_wings",
+    "MSP_su34_4agm_inner_belly",
+    "MSP_su34_hcaa_outer",
+    "MSP_m29a_hpaa_outer",
+    "MSP_m29a_lagm_inner",
+    "MSP_m29a_lagm_outer",
+    "MSP_su30_4agm_belly",
+    "MSP_su30_4aam_wings",
+    "MSP_m29a_4aam_outer",
+    "MSP_m29a_4aam_outer_pos",
+    "MSP_m35d_6aam_outer_pair",
+    "MSP_m35d_4agm_middle_pair",
+    "MSP_m35d_4agm_inner_pair",
+    "MSP_fa27_mstm_neg",
+    "MSP_f14a_laam_belly",
+    "MSP_f14a_laam_wings",
+    "MSP_f14a_laam_front",
+    "MSP_f14a_sffs_belly",
+    "MSP_f14a_sffs_rear",
+    "MSP_f18e_hcaa_tips",
+    "MSP_f18e_agm_inner",
+    "MSP_f18e_lagm_outer",
+    "MSP_f18etg_hcaa_tips",
+    "MSP_f18etg_hvaa_neg",
+    "MSP_f18etg_gpb_pos_sensor",
+    "MSP_f14d_laam_wing_rear",
+    "MSP_f14d_laam_belly",
+    "MSP_f14d_laam_rear",
+    "MSP_f14d_gpb_front",
+    "MSP_f18f_lasm_inner",
+    "MSP_su33_hvaa_outer",
+    "MSP_f18x_lacm_outer",
+    "MSP_f18x_agm_inner_tips_sensor",
+    "MSP_m31b_saam_rear_lower_r3",
+    "MSP_f18e_agm_outer_r1",
+    "MSP_f18e_lagm_inner_r1",
+    "MSP_f18etg_gpb_inner_whole_r2",
+    "MSP_a10a_ugb_inner_r1",
+    "MSP_a10a_rkt_outer_mid_r1",
+    "MSP_a10a_rkt_outer_r1",
+    "MSP_a10a_agm_mid_r1",
+    "MSP_f02x_lasm_inner_r1",
+    "MSP_f02x_aam_outer_inner_r1",
+    "MSP_f02x_ecm_center_r1",
+    "MSP_f104_saam_left_r1",
+    "MSP_f104_grkt_right_r1",
+    "MSP_f104_grkt_left_r1",
+    "MSP_f104_hpaa_right_r1",
+    "MSP_m21b_rkt_left_r1",
+    "MSP_m21b_saam_right_r1",
+    "MSP_m21b_mgp_left_r1",
+    "MSP_m21b_rkt_right_r1",
+    "MSP_mod_f14b_laam_wing_rear_r1",
+    "MSP_mod_f14b_laam_belly_r1",
+    "MSP_mod_f14b_laam_rear_r1",
+    "MSP_mod_f14b_gpb_front_r1",
+    "MSP_mod_f14b_gpb_belly_r1",
+    "MSP_mod_rflc_qaam_outer_belly_r1",
+    "MSP_mod_su27m_xlaa_wing_rear_r1",
+    "MSP_mod_su27m_lgpb_front_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_r1",
+    "MSP_mod_su27m_hcaa_outer_inner_rear_r1",
+    "MSP_mod_su27mks_saam_outer_r1",
+    "MSP_mod_su27mks_odmm_inner_mid_center_r1",
+    "MSP_mod_su27mks_saam_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_outer_mid_center_r1",
+    "MSP_mod_su27mks_odmm_mid_center_r1",
+    "MSP_mod_su27mks_xlmm_inner_r1",
+    "MSP_mod_f15cx_aam_outer_r1",
+    "MSP_mod_f15d_ugb_belly_r1",
+    "MSP_mod_su27ub_ugb_inner_r1",
+    "MSP_mod_su27ub_qaam_outer_r1",
+    "MSP_mod_su27ub_saam_inner_r1",
+    "MSP_mod_su27ub_saam_outer_r1",
+    "MSP_mod_su27ub_qaam_outer_left_r1",
+    "MSP_mod_su27ub_saam_outer_right_r1",
+    "MSP_mod_su35sx_aam_outer_r1",
+    "MSP_mod_su35sx_aam_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_center_r1",
+    "MSP_mod_su35sx_lasm_outer_inner_r1",
+    "MSP_mod_su35sx_lasm_inner_r1",
+    "MSP_mod_su27m_xlaa_wing_r4",
+    "MSP_mod_su27m_hcaa_rear_r4",
+    "MSP_mod_su27m_hcaa_no_front_r4",
+    "MSP_mod_su27mks_saam_inner_mid_center_r4",
+    "MSP_mod_su27mks_odmm_outer_r4",
+    "MSP_mod_su27mks_saam_mid_center_r4",
+    "MSP_mod_su27mks_saam_center_r5",
+    "MSP_mod_su27mks_odmm_outer_mid_r5",
+    "MSP_mod_su27mks_saam_inner_center_r5",
+    "MSP_mod_su27mks_xlmm_inner_mid_r5",
+    "MSP_mod_su27mks_odmm_outer_center_r5",
+    "MSP_mod_j15t_aam_outer_belly_r1",
+    "MSP_mod_j15t_aam_belly_r1",
+    "MSP_mod_j15t_lasm_inner_r1",
+    "MSP_mod_j15t_type2_laam_inner_r1",
+    "MSP_mod_su27m_hcaa_mid_rear_feedback_r1",
+    "MSP_mod_j15t_aam_wings_feedback_r1",
+    "MSP_mod_j15t_aam_outer_feedback_r1",
+    "MSP_mod_su34k_p0_08c4e631_n2",
+    "MSP_mod_su34k_p1_50091cba_n2",
+    "MSP_mod_su34k_p2_4330c2bb_n2",
+    "MSP_mod_su34k_p1_cd320c87_n2",
+    "MSP_mod_su34k_p0_210409e6_n2",
+    "MSP_mod_su34k_p1_96f746cd_n2",
+    "MSP_mod_su30mkm_p0_3a78bf04_n2",
+    "MSP_mod_su30mkm_p0_73fa2622_n2",
+    "MSP_mod_su33ubm_p0_35d3bd86_n2",
+    "MSP_mod_su33ubm_p1_379d621b_n2",
+    "MSP_mod_su33ubm_p1_d38072de_n2",
+    "MSP_mod_su33ubm_p1_139f1458_n2",
+    "MSP_mod_f15n2_p1_86a72e72_n2",
+    "MSP_mod_f15n2_s08_p1_8c2d2a37_n2",
+    "MSP_mod_f18c_p2_7249c941_n2",
+    "MSP_mod_f18c_s07_p1_c1418586_n2",
+    "MSP_mod_f18c_s08_p2_720eccac_n2",
+    "MSP_mod_a4nk_p0_7ca2f0fe_n2",
+    "MSP_mod_active_p0_0d32cc17_n2",
+    "MSP_mod_active_p2_59054a28_n2",
+    "MSP_mod_su37u_p0_8b0a0679_n2",
+    "MSP_mod_su37u_p1_b2ecab42_n2",
+    "MSP_mod_su37u_p2_83c7f528_n2",
+    "MSP_mod_su37u_p1_5e553aff_n2",
+    "MSP_mod_su37u_p2_3341dd70_n2",
+    "MSP_mod_su25b_p0_21e770a5_n2",
+    "MSP_mod_su25b_p1_05a6ba84_n2",
+    "MSP_mod_su25b_p1_7723b970_n2",
+    "MSP_mod_m31m_p1_34ba59b7_n2",
+    "MSP_mod_m31m_p2_a15435db_n2",
+    "MSP_mod_m31m_p2_14649bca_n2",
+    "MSP_mod_m31m_s08_p1_309b539f_n2",
+    "MSP_mod_m31m_s08_p2_46cfe0bc_n2",
+    "MSP_mod_m31m_s08_p2_621ab919_n2",
+    "MSP_mod_f18b3_s10_p1_266ef228_n2",
+    "MSP_mod_y141_p0_3f6e8d3d_n2",
+    "MSP_mod_y141_p1_4ce49e65_n2",
+    "MSP_mod_y141_p2_1d5d7fd2_n2",
+    "MSP_mod_y141_p1_ccf24472_n2",
+    "MSP_mod_f05e_p0_54aa7818_n2",
+    "MSP_mod_f05e_p1_74f4534d_n2",
+    "MSP_mod_f05e_p2_64367935_n2",
+    "MSP_mod_f05e_p1_b3c2ae99_n2",
+    "MSP_mod_f05e_p1_7a3d395b_n2",
+    "MSP_mod_f05e_p2_49d89079_n2",
+    "MSP_mod_f05e_s02_p1_54e7e8a6_n2",
+    "MSP_mod_f05e_s02_p2_9e495b45_n2",
+    "MSP_mod_f05e_s02_p1_ebe14013_n2",
+    "MSP_mod_f05e_s02_p1_b2d1e503_n2",
+    "MSP_mod_f05e_s02_p2_75669686_n2",
+    "MSP_mod_f20a_p1_eb952acf_n2",
+    "MSP_mod_f20a_p2_4f8803b0_n2",
+    "MSP_mod_f20a_p1_1f2256e8_n2",
+    "MSP_mod_f20a_p1_9477f099_n2",
+    "MSP_mod_f20a_p2_c7ed91dc_n2",
+    "MSP_mod_f20a_s01_p1_cb7bf903_n2",
+    "MSP_mod_f20a_s01_p2_3856e9a8_n2",
+    "MSP_mod_f20a_s01_p1_5c1193e2_n2",
+    "MSP_mod_f20a_s01_p1_ebaefd63_n2",
+    "MSP_mod_f20a_s01_p2_cf6b486f_n2",
+    "MSP_mod_active_lagm_inboard_pair_n3",
+    "MSP_mod_su30mkm_aam_wing_with_gpb_gpb1",
+    "MSP_mod_su30mkm_aam_tips_with_gpb_gpb1",
+    "MSP_mod_fck1_no_tank_p0_feedback1",
+    "MSP_mod_fck1_no_tank_p1_feedback1",
+    "MSP_mod_fck1_no_tank_p2_feedback1",
+    "MSP_mod_f15n2_agm_front_feedback1",
+    "MSP_mod_f15n2_s08_hvaa_no_wing_feedback1",
+    "MSP_mod_f15n2_s08_hcaa_wing_no_belly_feedback1",
+    "MSP_mod_f15n2_s08_agm_wing_front_feedback1",
+    "MSP_mod_f15n2_s08_agm_body_feedback1",
+    "MSP_mod_f15n2_s08_agm_front_feedback1",
+    "MSP_mod_su25a_rkt_inner_review1",
+    "MSP_mod_su25a_rkt_mid_review1",
+    "MSP_mod_su25b_mgp_inner_four_review1",
+    "MSP_mod_su25b_mgp_outer_four_review1",
+    "MSP_mod_su25b_rkt_outer_four_review1",
+    "MSP_mod_su25a_ugb_inner_pair_review1"
+  ],
+  "baseline_sha256": "f44972e914a7895ff6e7f11742f15539365c996c3c559ef77a55c2cd400997da",
+  "planes": [
+    {
+      "code": "j15t_type2",
+      "source_code": "j15t_s06",
+      "native_code": "j15t",
+      "asset_code": "j15t",
+      "pawn_classes": [
+        {
+          "name": "AcePlayerPawn_j15t_s06_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s06"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s07_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s07"
+        },
+        {
+          "name": "AcePlayerPawn_j15t_s09_C",
+          "package": "/Game/Blueprint/Player/Pawn/Skin/AcePlayerPawn_j15t_s09"
+        }
+      ],
+      "groups": [
+        {
+          "class": "plwp_hcaa_c0_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_hcaa_c0",
+          "rack": "j15t_SWP1_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP1_SM",
+          "mesh": "w_laam_c0_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_laam_c0/w_laam_c0_SM",
+          "sockets": [
+            "sp11",
+            "sp13",
+            "sp12",
+            "sp14",
+            "sp15",
+            "sp16"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_laam_c2_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_laam_c2",
+          "rack": "j15t_SWP_LAAM_SM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LAAM_SM",
+          "mesh": "w_laam_c2_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_laam_c2/w_laam_c2_SM",
+          "sockets": [
+            "sp41",
+            "sp42",
+            "sp43",
+            "sp44"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": false,
+          "static_emitter": false,
+          "skeletal_mount": false
+        },
+        {
+          "class": "plwp_lasm_yj91_C",
+          "class_package": "/Game/Blueprint/Weapons/Player/Base/plwp_lasm_yj91",
+          "rack": "j15t_SWP_LASM",
+          "rack_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LASM",
+          "mesh": "w_lasm_yj91_SM",
+          "mesh_package": "/Game/Vehicles/Weapons/w_lasm_yj91/w_lasm_yj91_SM",
+          "sockets": [
+            "sp21",
+            "sp22",
+            "sp23",
+            "sp24"
+          ],
+          "window": 2,
+          "fixed": false,
+          "launcher": false,
+          "skeletal": true,
+          "static_emitter": false,
+          "skeletal_mount": true,
+          "bones": [
+            {
+              "name": "j15t_SWP_LASM_Armature",
+              "parent": -1
+            },
+            {
+              "name": "j15t_SWP_LASM",
+              "parent": 0
+            },
+            {
+              "name": "Body",
+              "parent": 0
+            },
+            {
+              "name": "sp21",
+              "parent": 2
+            },
+            {
+              "name": "sp22",
+              "parent": 2
+            },
+            {
+              "name": "sp23",
+              "parent": 2
+            },
+            {
+              "name": "sp24",
+              "parent": 2
+            }
+          ],
+          "skeleton_package": "/Game/Vehicles/Aircraft/j15t/SPW/j15t_SWP_LASM_Skeleton",
+          "skeleton": "j15t_SWP_LASM_Skeleton",
+          "socket_transforms": [
+            {
+              "SocketName": "sp21",
+              "RelativeLocation": {
+                "X": 9.257156372070343,
+                "Y": -45.306037399742564,
+                "Z": -3.7781422862207346
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp22",
+              "RelativeLocation": {
+                "X": 9.257156372070364,
+                "Y": 45.306000258948444,
+                "Z": -3.778130220498179
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp23",
+              "RelativeLocation": {
+                "X": 17.913259506225657,
+                "Y": -32.78750181286417,
+                "Z": -3.5743585376728966
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            },
+            {
+              "SocketName": "sp24",
+              "RelativeLocation": {
+                "X": 17.91325950622567,
+                "Y": 32.787502764772256,
+                "Z": -3.574349805832931
+              },
+              "Quaternion": [
+                6.657720523262668e-08,
+                0.007400134578347206,
+                4.926936469242536e-10,
+                0.9999726414680481
+              ]
+            }
+          ]
+        }
+      ],
+      "plans": [
+        null,
+        {
+          "selected": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            [],
+            []
+          ],
+          "racks": 1,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              3
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            132,
+            135,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [],
+            [],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "racks": 4,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selected": [
+            [
+              0,
+              2,
+              4,
+              5
+            ],
+            [],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            132,
+            135,
+            -1
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 2
+            },
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 3
+            }
+          ],
+          "full_borrowed_kinds": 4
+        },
+        {
+          "selected": [
+            [],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 2,
+          "variants": [
+            -1,
+            -1,
+            -1
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 2
+            },
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 3
+            }
+          ],
+          "full_borrowed_kinds": 4
+        },
+        {
+          "selected": [
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              1
+            ],
+            []
+          ],
+          "racks": 3,
+          "variants": [
+            133,
+            -1,
+            -1
+          ],
+          "borrowed_positions": [
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 2
+            },
+            {
+              "kind": 2,
+              "pool": 1,
+              "socket": 3
+            }
+          ],
+          "full_borrowed_kinds": 4
+        }
+      ],
+      "mod_external": true,
+      "requires_no_collision": true,
+      "body_geometry": {
+        "complete": true,
+        "lods": 1,
+        "vertex_count": 127720
+      },
+      "carrier_bridge": {
+        "from_pool": 1,
+        "to_pool": 2,
+        "triangle_sha256": "c1722f0aa67804d134bfbb6c06ee5aa194e98c5423f4b1facf50571774b0ed6c",
+        "triangle_count": 1088,
+        "quantization": 0.001,
+        "meaning": "完整支撑几何一致；混挂LASM借LAAM的sp43/sp44静态组件展示并取发射姿态，弹体仍用自身LASM网格，原生配弹/队列保持"
+      }
+    }
+  ],
+  "plan_overrides": [
+    {
+      "mask": 5,
+      "expected": {
+        "selected": [
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 3,
+        "variants": [
+          132,
+          135,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          132,
+          135,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 2
+          },
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 3
+          }
+        ],
+        "full_borrowed_kinds": 4
+      }
+    },
+    {
+      "mask": 6,
+      "expected": {
+        "selected": [
+          [],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 2,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [],
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "racks": 2,
+        "variants": [
+          -1,
+          -1,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 2
+          },
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 3
+          }
+        ],
+        "full_borrowed_kinds": 4
+      }
+    },
+    {
+      "mask": 7,
+      "expected": {
+        "selected": [
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "racks": 3,
+        "variants": [
+          133,
+          -1,
+          -1
+        ]
+      },
+      "replacement": {
+        "selected": [
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "racks": 3,
+        "variants": [
+          133,
+          -1,
+          -1
+        ],
+        "borrowed_positions": [
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 2
+          },
+          {
+            "kind": 2,
+            "pool": 1,
+            "socket": 3
+          }
+        ],
+        "full_borrowed_kinds": 4
+      }
+    }
+  ],
+  "original_carrier_bridge": {
+    "from_pool": 1,
+    "to_pool": 2,
+    "triangle_sha256": "c1722f0aa67804d134bfbb6c06ee5aa194e98c5423f4b1facf50571774b0ed6c",
+    "triangle_count": 1088,
+    "quantization": 0.001,
+    "meaning": "仅复用几何一致的可见载体；LASM弹体和真实发射仍用自身骨挂点"
+  },
+  "socket_bridge": [
+    {
+      "socket": "sp43",
+      "original_bone": "sp23",
+      "position_error": 9.998405553231236e-07,
+      "angle_radians": 0.0,
+      "scale_error": 1.1920928955078125e-07
+    },
+    {
+      "socket": "sp44",
+      "original_bone": "sp24",
+      "position_error": 9.998403885256332e-07,
+      "angle_radians": 0.0,
+      "scale_error": 1.1920928955078125e-07
+    }
+  ],
+  "specialized_geometry": [
+    {
+      "mask": 5,
+      "lasm_models": 2,
+      "body_contacts": [],
+      "same_weapon_contacts": [],
+      "provider_sockets": [
+        "sp43",
+        "sp44"
+      ],
+      "lasm_native_pool_hidden": true,
+      "source_skeletal_update_lease": false
+    },
+    {
+      "mask": 6,
+      "lasm_models": 2,
+      "body_contacts": [],
+      "same_weapon_contacts": [],
+      "provider_sockets": [
+        "sp43",
+        "sp44"
+      ],
+      "lasm_native_pool_hidden": true,
+      "source_skeletal_update_lease": false
+    },
+    {
+      "mask": 7,
+      "lasm_models": 2,
+      "body_contacts": [],
+      "same_weapon_contacts": [],
+      "provider_sockets": [
+        "sp43",
+        "sp44"
+      ],
+      "lasm_native_pool_hidden": true,
+      "source_skeletal_update_lease": false
+    }
+  ],
+  "source_manifest_sha256": "81b6c407a115a348e10c7bc49bd8170ee685b998c10719796f58646dcdf28141",
+  "new_assets": 0,
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "game_verified": false
+}

@@ -42,8 +42,8 @@
 alpha2开发故障包使用`src/release_workflow.py build --development-fault-tests`；此标志传入完整构建并写入构建和封装回执。常规包不带该标志；正式版candidate=false时构建拒绝该标志。入口、恢复和执行边界统一见[故障测试指导](aircraft-fault-testing.md)，不将开发配置加入普通玩家设置。
 
 - 本机工具根为`E:/AC7_MultiSP/tools`，产品清单指定`llvm-mingw-20261006-ucrt-x86_64`；构建使用其中lupa/pefile及仓库vendor。使用前核对实际文件，不把旧版本记录当现场检查。
-- `src/build.py`的`--mount-assets-dir`为必填。main基线为77资源/154成员；本分支外挂机体候选需92资源/184成员，已准备于`C:/Users/83717/.codex/worktrees/base-dlc-multi-sp/AC7_MultiSP/Temp/tasks/20261028-base-dlc-multi-sp/mount-assets-92/source`，同级上层`input-manifest.json`记录摘要。后续构建只能使用与分支白名单一致的整套输入，不沿用旧54/77资源目录。位置和保留条件见[本机资产索引](../archive/local-assets.md)，数量相同不能替代摘要。本轮未编译或打包。
-- 本批离线资源可由`src/research/prepare_remaining_external_mounts.py`重现：显式传`--source-manifest`、`--tools-root`、任务Temp内新目录`--output-root`，以及新文件`--receipt`、`--audit`；资源与来源记录均拒绝覆盖。生成器`build_runtime_mount_data.py`再输出运行表和Lua资源清单；该过程不编译核心、不运行测试或游戏。旧77资源保持原字节，先新增13资源，再由`mgp-single-pod-20261028.json`追加2份单MGP挂架，均经编码/解码、cooked引用和碰撞载荷静态核对。单MGP配方保存在该记录的`resource_reports[].recipe`及任务Temp的`mgp-single-pod-resources/recipes.json`，使用同一`split_static_mount_asset.py`和原`native-source`输入重现，不改旧回执。
+- `src/build.py`的`--mount-assets-dir`为必填。本分支含2026-11-06飞行反馈修订的候选需236资源/472成员，来源与参数见下方[编译准备](#mod机体候选的构建输入)。原92资源/184成员仍保存在`C:/Users/83717/.codex/worktrees/base-dlc-multi-sp/AC7_MultiSP/Temp/tasks/20261028-base-dlc-multi-sp/mount-assets-92/source`，仅作旧35机基线和本批追加的原字节来源；不能用于当前85套生效布局及保留记录的资源白名单。旧54/77及92资源目录均保留，不覆盖或清理；数量相同不能替代摘要。
+- 旧35机批次的离线资源可由`src/research/prepare_remaining_external_mounts.py`重现：显式传`--source-manifest`、`--tools-root`、任务Temp内新目录`--output-root`，以及新文件`--receipt`、`--audit`；资源与来源记录均拒绝覆盖。生成器`build_runtime_mount_data.py`再输出运行表和Lua资源清单；该过程不编译核心、不运行测试或游戏。旧77资源保持原字节，先新增13资源，再由`mgp-single-pod-20261028.json`追加2份单MGP挂架，均经编码/解码、cooked引用和碰撞载荷静态核对。单MGP配方保存在该记录的`resource_reports[].recipe`及任务Temp的`mgp-single-pod-resources/recipes.json`，使用同一`split_static_mount_asset.py`和原`native-source`输入重现，不改旧回执。
 - 独立工作树可用`--temp-root E:/AC7_MultiSP/Temp`，同时把`--output-dir`指定到该根内全新的任务子目录。构建拒绝覆盖旧输出，编译中间文件也留在本次目录；失败后保留现场，修正后使用新目录。
 - 封装显式提供`--build-dir`、全新`--output-dir`、`--icon-source 本机游戏ICO`及`--audio-source E:/AC7_MultiSP/dist/DualSP/Audio/SP2.wav`。ICO原料及冻结规则见[交付方案](../project/delivery.md#安装器游戏图标)，不将游戏资源提交Git。提示音核对原验收摘要，不使用个人替换音频分发；新封装不依赖旧手装ZIP。
 - EXE使用系统64位.NET Framework编译器。`build_setup.ps1`先核对冻结C#/manifest、资源、响应文件及独立ZIP摘要，编译后再复核输入，单独写`EXE编译回执.json`；编译成功不代表安装器已运行。
@@ -51,6 +51,18 @@ alpha2开发故障包使用`src/release_workflow.py build --development-fault-te
 表、Lua清单和PAK必须成套。`src/build_mount_assets.py`继续核对Socket引用、七机碰撞保真、F/A-18E反馈和TGM r2；当前TGM资源为`MSP_f18etg_gpb_inner_whole_r2`。依据见[Socket资格](../../evidence/mount-socket-reference-audit-20261021.json)和[TGM r2](../../evidence/f18etg-whole-rack-socket-r2.json)，不能混用54/65/74/77资源阶段的整表、编号或旧资源。
 
 Git不含ignored原料、音频、工具、原版PAK或冻结产物。接收时分别核对源码差异、证据、生成结果和本机输入；不能只恢复Git文本就称完整恢复，也不能修改旧摘要让冻结通过。
+
+## Mod机体候选的构建输入
+
+X-49 OSL 收尾与 F/A-18C 挂架去重已纳入 2.27.1 beta8。该构建使用 236 份资源，已核对作者签名和封装内容。当前范围见[第二批及反馈修订](multi-sp-mount-design.md#第二批mod机体源码候选2026-11-05未编译)，最新F/A-18C挂架去重资源/几何资格见[准确来源](../../evidence/f18c-rack-review-runtime-20261106.json)和[专项](../../evidence/f18c-rack-review-geometry-20261106.json)。[第二批编译前记录](../../evidence/mod-next-build-readiness-20261105.json)及首批、J-15T回执保留原阶段，不能覆盖后续源码或当前236资源输入。
+
+完整输入位于来源工作树`C:/Users/83717/.codex/worktrees/mod-external-multi-sp/AC7_MultiSP/Temp/tasks/20261106-f18c-rack-review/resources-r2/source/`，同级`input-manifest.json`登记236资源/472成员。原233资源在`Temp/tasks/20261106-mod-feedback/resources-r5/source/`逐字节保留，再追加三份F/A-18C原生挂架索引分区；不改挂点和弹体数量，第12号三挂UGB仍为两枚。原217资源/434成员在`Temp/tasks/20261105-su25tm-review/resources-r1/source/`逐字节保留，追加16份原生索引分区架；ACTIVE按作者后续指示采用原生左右分侧，不加高或移点。三机反馈阶段的211资源/422成员在`Temp/tasks/20261105-mod-visual-feedback/resources-r2/source/`逐字节保留，Su-25TM阶段追加五份整舱分区及一份UGB挂点副本。原MKM阶段`Temp/tasks/20261105-su30mkm-gpb-clearance/resources-r1/source/`的202资源逐字节保留，再追加6份F-15M导轨分区和3份F-CK-1C无油箱架；第二批原200资源仍在`Temp/tasks/20261105-mod-next-build/r3/source/`。F-8E只停用模型准入及预加载，旧槽和资源不删除。当前同源表保留93个稳定记录槽，85套生效/595项决策，C++、Lua和PAK须成套。源码冻结及资源资格登记新增准备器、专项几何、准入模块和来源记录，避免漏掉实现依赖。2026-11-06的J-15T第二套LASM续修只改变三项静态借位，不追加资源；该阶段沿用217资源，后经飞行反馈及挂架去重追加至236资源；机制与验证边界见[续修说明](multi-sp-mount-design.md#j-15t第二套lasm静态承载续修2026-11-06未编译)。
+
+旧完整输入分别保留于`Temp/tasks/20261104-j15t-su27m-live/resources-r1/source/`（139）、`Temp/tasks/20261104-j15t-multi-sp/resources-r1/source/`（136）及`Temp/tasks/20261104-mod-sukhoi-refinement/resources-r5/source/`（132）。本轮`r1/`为ACTIVE资源名大小写差异导致中断的未完成目录，不作为构建输入；原料与继续条件见[本机资产索引](../archive/local-assets.md)。
+
+此前beta7完整构建位于`E:/AC7_MultiSP/Temp/tasks/20261106-2.27.1-beta7-build-r2/`，原[交付](../../evidence/2.27.1-beta7-exe-delivery.json)与包保持原样。beta8 的构建目录为 `E:/AC7_MultiSP/Temp/tasks/20261107-2.27.1-beta8-build/`。见[交付回执](../../evidence/2.27.1-beta8-exe-delivery.json)。F-22两项附加几何资格继续通过已有严格规范化核对，新增F/A-18C接续模块沿用同一函数；运行数据保留F-22资格，历史回执不改。
+
+编译输入和工具文件存在、静态核对完成，不能替代实际编译通过。后续编译后仍需按机体分别核对名称、预览与任务效果、原生恢复和性能，不把参考姿态的几何检查扩大为动态验收。
 
 ## 验证与安装保护
 
@@ -84,3 +96,5 @@ Git不含ignored原料、音频、工具、原版PAK或冻结产物。接收时�
 | 未采用成果 | 完整内舱、ASF-X/RKT、旧updater、FOV及未提交研究继续保留，见[研究索引](../research/README.md) |
 
 ADMM无限队列边界、停用Bomb误拦截、内存交接可靠性及暂停换机接续已接收；故障现场与适用限制留在工程经验，不扩大为全部机型、所有Mod或固定帧率保证。
+
+此前beta7首次输出因最终EXE超旧256MiB发布签名成员上限而停止，现场原位保留，见[失败记录](../../evidence/2.27.1-beta7-build-failure.json)。当前限定调整与验签边界只在[交付方案](../project/delivery.md#a阶段作者签名)维护；不重签旧输出，不以更改历史回执绕过校验。

@@ -1,0 +1,77 @@
+{
+  "version": "2.27.1 beta6",
+  "date": "2026-11-06",
+  "baseline": "9455a67dda73e6f933bc70556b7688416d008c38",
+  "source_thread": "01a1aeb1-a367-7440-a536-8348b7464baf",
+  "source_branch": "codex/feat-mission-aircraft-skin",
+  "source_commit": "80133154119bcbf72699df5a4db524a68b2ec56b",
+  "feature_commit": "fa4a4d8",
+  "exact_source_files": {
+    "dist/DualSP/Scripts/debug_aircraft.lua": "afeed7d9d0831d19a291c1c5c259de5915ee6e176f33af3e4659e7eed243d387",
+    "dist/DualSP/Scripts/main.lua": "f8473e8c221465caebabc3bef97ec1827f10d1c62bfe40e533124efce86b8ad2",
+    "dist/DualSP/Scripts/quick_mission.lua": "d3cbc1b7c5ec35275ebed437c0dc89b6e3709d9e8e2fdcaee73c48d4549a751e",
+    "src/overlay.cpp": "61b0ea43dae5ffd0a4fefd3fe73aa968732e9059c02fc948eb1b72ffe1643ade"
+  },
+  "retained_main_files": {
+    "src/mount_expansion_data.hpp": "fc77d6fc624109417a298d0c2d17925f6d8eabad81069ae611c03c07d7e4a89c",
+    "src/mod_mount_pose.hpp": "c15db7f057e796fcaf88c20d8bd84a3c76ff9b524682f37e9a9e125b558ce1ed",
+    "src/mount_expansion.hpp": "dd1bc2e5981724e4248e00379b70505cdddc0287900fed220d2856ebeb88d253",
+    "src/su30sm_fixed_mount.hpp": "fba55be71eff58c441d8f0a593f29eb5ee4b4f6779d49a0726f22afb8424a2a9",
+    "src/local_mount.hpp": "706fa4b298ae774478cffdb41ebd4e6604ab5f1f551fea503f6811ca919c878b",
+    "src/f22_pod_geometry.hpp": "151045c95024edd0edff0bb261d037a5b5cec5902ad565c5361be725d26c7b66",
+    "src/external_sp_input.hpp": "272679fdae26d815d2a770bfe92fb603265e9bf05b037819b48d6c184bcc5844",
+    "src/weapon_bridge.cpp": "53d870e486feeacdba98d07e0a3ec7f79a88eef4c27e6c7fb243273cc0237a9b",
+    "src/delivery/setup/Bundle.cs": "d0012c40f53307c7802a2d9d4e4b8c5b0d6d081d50dbb0e111d0f9a84479d9ac",
+    "src/generated/user_texts.hpp": "6b376f221cd72a5dd58ef23f1021e131a53f22da30651116be3c3916cdc262b7",
+    "dist/DualSP/Scripts/mount_assets.lua": "2d31c191b26a37bc098cfdb6dabe517301b3b343a259bfec957bc9a03be68464"
+  },
+  "documents": {
+    "docs/user/Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe",
+    "docs/user/Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "docs/user/Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "docs/user/Installation.txt": "8b8f85bf1ca6b2381abb63fb10d9e6ba73c0f158bd61cf6cf25b96535abc088b",
+    "docs/user/作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "docs/user/功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "docs/user/安装说明.txt": "24e309d1ee848e3cefbfbf2d4e04cc8bcc53ff5591a4a0dcbf1c73371ff7bb1f",
+    "docs/user/更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a"
+  },
+  "changes": [
+    "任务内换机增加真实皮肤编号选择，允许同机不同皮肤重开任务。",
+    "复用快速任务皮肤引用、冲突及DLC许可检查；禁用不可用皮肤。",
+    "换机子协议3及新UI能力标记成套；暂停交接和重开后核对目标皮肤。",
+    "清理同机换肤的旧临时配装，从新玩家实例读取实际SP；原世界允许时回滚原机体、SP、皮肤及徽章并回读。"
+  ],
+  "protocols": {
+    "management": 26,
+    "configuration": 19,
+    "debug_aircraft": 3,
+    "quick_mission": 3
+  },
+  "combined_table": {
+    "records": 93,
+    "active_layouts": 91,
+    "combination_decisions": 637,
+    "native_fallback_decisions": 4,
+    "assets": 217,
+    "members": 434,
+    "sha256": "04c4dd1bb42af99cd98acf7186348e1eefc9ae36870c591b633b6f12c8d8c91d"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261105-su25tm-review\\resources-r1\\input-manifest.json",
+    "manifest_sha256": "dd3ead4305dd5806ed962f4c2ec7897c8b2c162dd8e8775258e1b78829b1e5ad",
+    "all434_members_verified": true,
+    "old200_resources_unchanged": true
+  },
+  "boundaries": {
+    "source_static_review_only": true,
+    "player_documents_unchanged": true,
+    "new_ui_texts": false,
+    "manual_checklist_added": false,
+    "tests_run": false,
+    "installed": false,
+    "game_operated": false,
+    "pushed": false
+  },
+  "unresolved": "跨机/同机换肤、皮肤改变SP、原生暂停交接和失败恢复仍待作者游戏验收；此前Su-25TM2 SFFS投放偏移未因本轮合并确证修复。"
+}

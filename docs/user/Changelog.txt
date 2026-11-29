@@ -1,5 +1,16 @@
 AC7MultiSP Changelog
 
+2.28.0
+1. Added multi-SP weapon models for the following mod aircraft:
+Su-27, Su-27M, Su-27MKS, Su-27UB, Su-35SX, Su-34K, Su-30MKM, Su-33UBM, Su-37U and Su-25TM A/B;
+F-14B, F-15CX, F-15D, F-15N, F-15NJ, F-15M and F-15 ACTIVE;
+Rafale C, J-15T, F-CK-1C, F/A-18C+, A-4NK, MiG-31M2, Yak-141, F-5E and F-20A.
+2. Disabled the original SP switch controls on Arkbird and F-16F to prevent conflicts with this mod.
+3. Fixed an issue using the X-49 OSL.
+4. Fixed SP ammunition not being restored after restarting from a checkpoint.
+5. Added skin selection when changing aircraft during a mission.
+6. Improved model display, mod compatibility and other details.
+
 
 2.27.0
 1. Added or improved multi-SP weapon model layouts for A-10C, F-2A Super Kai, F-104C, MiG-21bis, F-22A, Su-57, Su-57 TGM and X-02S.

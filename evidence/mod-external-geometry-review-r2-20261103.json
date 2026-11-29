@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "dea2f43cbf413abb7cf43262c8d5d6ba922db54dec465967c154f66a63fb243f",
+  "rows": [
+    {
+      "code": "su27",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "f14b",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "rflc",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "su27m",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "su27mks",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "f15cx",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "f15d",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "su27ub",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    },
+    {
+      "code": "su35sx",
+      "combinations": [
+        {
+          "mask": 1,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 2,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 3,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 4,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 5,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 6,
+          "cross_weapon_contacts": []
+        },
+        {
+          "mask": 7,
+          "cross_weapon_contacts": []
+        }
+      ],
+      "native_body_relation_preserved": true,
+      "boundary": "消耗弹沿用自身原生网格、Socket与姿态；本项只核静态跨兵装接触，不证明动态离架净空"
+    }
+  ],
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

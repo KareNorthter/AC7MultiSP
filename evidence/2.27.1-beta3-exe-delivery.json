@@ -1,0 +1,56 @@
+{
+  "version": "2.27.1 beta3",
+  "channel": "candidate",
+  "date": "2026-11-04",
+  "source_commit": "52064970ed09897bf230be399ccb8c8ae48082d4",
+  "source_intake": "evidence/2.27.1-beta3-source-integration.json",
+  "uncommitted_source_snapshot": "C:\\Users\\83717\\.codex\\worktrees\\integrate-2271-beta3\\AC7_MultiSP\\Temp\\tasks\\20261104-arkbird-source-intake",
+  "exe": "E:\\AC7_MultiSP\\Release\\2.27.1-beta3\\AC7MultiSP_Installer_2.27.1_beta3.exe",
+  "sha256": "07c9caac8c9a67bc50ba3db877dc9e192767b408649306d340b5795fe8aaec9d",
+  "size": 97620992,
+  "build_receipt": "E:\\AC7_MultiSP\\Temp\\tasks\\20261104-2.27.1-beta3-build\\delivery-receipt.json",
+  "build_receipt_sha256": "8b1ac812007f5254ae04efa85546b8736a29d2a5cb47b0381a1eaee6fcae4541",
+  "author_signing": {
+    "release_id": "a2de9bf52fb049e2ad877fad2b04cbca",
+    "release_verified": true,
+    "actual_embedded_bundle_verified": true
+  },
+  "checks": {
+    "full_core_and_ui_build": true,
+    "input_module_and_core_match_frozen_snapshot": true,
+    "retained_f22_and_mod_layout_sources_frozen": true,
+    "candidate_version_verified": true,
+    "exe_embedded_resources_verified": 58,
+    "all_scripts_match_source": true,
+    "eight_documents_unchanged": true,
+    "changelog_unchanged": true,
+    "changelog_members": [
+      "ReadMe_zhCN请读我/更新日志.txt",
+      "ue4ss/Mods/DualSP/docs/更新日志.txt",
+      "ReadMe_EN/Changelog.txt",
+      "ue4ss/Mods/DualSP/docs/Changelog.txt"
+    ],
+    "mount_asset_count": 136,
+    "mount_member_count": 272,
+    "mount_pak_independently_read_back": true,
+    "packaged_pak_matches_build": true,
+    "protected_core_sha256": "d7d7055ca7909021eeaca15e63ff5ff253d2eb7e60a3fe3b79dceeab231de339",
+    "copied_exe_matches": true
+  },
+  "documents": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "changes": [
+    "建立多SP会话时仅隔离Arkbird及F-16F已核对的作者SP换装事件；以当前飞机/输入组件/动作和脚本身份限定。",
+    "停用、错误和换世界时按原绑定归还，组件换代后重新核对；活动租约250毫秒及切换/检查点保存前复核。",
+    "保留当前main已接收的F-22、苏霍伊布局及J-15T双配装；本轮完整构建将首次包含这些未编译增量。"
+  ],
+  "limits": "未运行测试模块、安装、操作游戏、推送或上传。仅Arkbird及F-16F登记作者换装输入；Arsenal Bird和Gleipnir共享事件尚未处理，锁定音引用失配未修复。输入传播及其他特效保持、换世界/组件恢复、新模型发射/预览和性能仍待作者实机验证。"
+}

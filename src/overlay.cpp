@@ -115,11 +115,13 @@ int debugRequest=0,pendingDebug=0,debugSession=-1,debugRevision=-1; // 请求回
 int debugWeaponsRequest=0,pendingDebugWeapons=0;
 bool pendingInfiniteAmmo=false,pendingFastReload=false;
 std::string debugNotice; // 换装成功、拒绝或失败的独立反馈。
-struct DebugAircraftOption { int planeId{};std::string name,code;bool mod{}; };
+struct DebugAircraftSkinOption { int skinNo{};bool available{},licensed{}; };
+struct DebugAircraftOption { int planeId{};std::string name,code;bool mod{};std::vector<DebugAircraftSkinOption> skins; };
 std::vector<DebugAircraftOption> debugAircraftOptions; // 游戏线程从实际目录核准的官方及Mod机体。
 std::array<char,128> aircraftSearch{};
 int aircraftSourceFilter=0,aircraftInitialFilter=0; // 全部/官方/Mod；全部/A-Z/数字及其他。
 int aircraftRequest=0,pendingAircraft=0,aircraftSession=-1,aircraftRevision=-1,aircraftTarget=-1;
+int aircraftSkin=0; // 仅本页草稿，换机时连同皮肤编号提交，不写个人方案。
 bool aircraftAvailable=false,aircraftSupported=false;
 std::string aircraftMode="restart",aircraftStatus="idle",aircraftNotice,aircraftReason,aircraftDataError;
 int hotkeyRequest=0,hotkeyResponse=0;
@@ -635,13 +637,15 @@ void loadDebugDraft() {
 
 // 换机子协议独立于管理设置和SP换装；缺失或错误只禁用换机区域。
 bool debugAircraftBusy() {return pendingAircraft>0||(aircraftSupported&&aircraftStatus=="restarting");}
+std::string quickSkinLabel(int skin); // 与快速任务共用已有双语皮肤标签。
 void loadDebugAircraftDraft() noexcept {
+    static std::shared_ptr<const Json> parsedOptions;
     try {
         if(!state.contains("debug_aircraft")) {
-            aircraftSupported=aircraftAvailable=false;debugAircraftOptions.clear();aircraftDataError.clear();return;
+            aircraftSupported=aircraftAvailable=false;debugAircraftOptions.clear();parsedOptions.reset();aircraftDataError.clear();return;
         }
         const auto& data=state.at("debug_aircraft");
-        if(data.at("protocol").get<int>()!=2)throw std::runtime_error("换机协议不匹配");
+        if(data.at("protocol").get<int>()!=3)throw std::runtime_error("换机协议不匹配");
         const int session=data.at("session").get<int>(),revision=data.at("revision").get<int>();
         const int response=data.at("response").get<int>(),ack=data.at("ack").get<int>();
         const auto mode=data.value("mode",std::string("restart")),status=data.value("status",std::string("idle"));
@@ -649,7 +653,6 @@ void loadDebugAircraftDraft() noexcept {
         if(status!="idle"&&status!="restarting"&&status!="applied"&&status!="failed")throw std::runtime_error("换机状态无效");
         const auto& options=*managementLists[0];
         if(!options.is_array()||options.size()>4096)throw std::runtime_error("换机候选列表无效");
-        static std::shared_ptr<const Json> parsedOptions;
         if(parsedOptions!=managementLists[0]) {
         std::vector<DebugAircraftOption> next;
         std::unordered_set<int> seen;
@@ -659,7 +662,17 @@ void loadDebugAircraftDraft() noexcept {
             const auto code=option.at("code").get<std::string>();const bool mod=option.at("mod").get<bool>();
             if(id<0||name.empty()||name.size()>1024||code.empty()||code.size()>128||!seen.insert(id).second)
                 throw std::runtime_error("换机候选编号重复或名称为空");
-            next.push_back({id,name,code,mod});
+            DebugAircraftOption entry{id,name,code,mod,{}};
+            const auto& skins=option.at("skins");
+            if(!skins.is_array()||skins.empty()||skins.size()>100000)throw std::runtime_error(uiText("quick.skin_unavailable"));
+            std::unordered_set<int> seenSkins;
+            for(const auto& skin:skins) {
+                if(!skin.at("skin_no").is_number_integer())throw std::runtime_error(uiText("quick.skin_unavailable"));
+                const int number=skin.at("skin_no").get<int>();
+                if(number<0||number>=100000||!seenSkins.insert(number).second)throw std::runtime_error(uiText("quick.skin_unavailable"));
+                entry.skins.push_back({number,skin.at("available").get<bool>(),skin.at("licensed").get<bool>()});
+            }
+            next.push_back(std::move(entry));
         }
         debugAircraftOptions=std::move(next);parsedOptions=managementLists[0];
         }
@@ -673,6 +686,7 @@ void loadDebugAircraftDraft() noexcept {
         if(changedSession||!contains(aircraftTarget)) {
             const int current=state.value("plane_id",-1);
             aircraftTarget=contains(current)?current:debugAircraftOptions.empty()?-1:debugAircraftOptions.front().planeId;
+            aircraftSkin=aircraftTarget==current?data.at("current_skin_no").get<int>():0;
         }
         if(pendingAircraft>0&&response==pendingAircraft) {
             const bool accepted=ack==pendingAircraft&&status!="failed";
@@ -689,7 +703,7 @@ void loadDebugAircraftDraft() noexcept {
         } else if(data.contains("notice")&&!data.at("notice").get<std::string>().empty())aircraftNotice=data.at("notice").get<std::string>();
         else if(changedSession&&status=="idle"&&pendingAircraft==0)aircraftNotice.clear();
     }catch(const std::exception& error) {
-        aircraftSupported=aircraftAvailable=false;debugAircraftOptions.clear();
+        aircraftSupported=aircraftAvailable=false;debugAircraftOptions.clear();parsedOptions.reset();
         if(aircraftDataError!=error.what()) {
             showToast(std::string(uiText("aircraft.state.error.780cbde3"))+error.what(),ToastKind::Error);
             nativeLog(std::string("DEBUG_AIRCRAFT_DATA_ERROR ")+error.what());
@@ -720,7 +734,7 @@ void drawDebugAircraft() {
     panelHelp("includes.official.and.mod.aircraft.6ae8b80f");
     const bool busy=debugAircraftBusy();
     const bool available=aircraftSupported&&aircraftAvailable&&!busy&&pendingDebug==0;
-    const auto selected=std::find_if(debugAircraftOptions.begin(),debugAircraftOptions.end(),[](const auto& option){return option.planeId==aircraftTarget;});
+    auto selected=std::find_if(debugAircraftOptions.begin(),debugAircraftOptions.end(),[](const auto& option){return option.planeId==aircraftTarget;});
     const std::string preview=selected!=debugAircraftOptions.end()?uiMessage(selected->name)+"  ["+std::to_string(selected->planeId)+"]":uiText("no.available.aircraft.3b7a7e51");
     ImGui::BeginDisabled(!available);ImGui::TextUnformatted(uiText("target.aircraft.e872d0ff"));
     ImGui::SetNextItemWidth(std::min(520.f,ImGui::GetContentRegionAvail().x));
@@ -749,7 +763,10 @@ void drawDebugAircraft() {
             const auto& option=*matches[i];const bool chosen=option.planeId==aircraftTarget;
             const auto label=uiMessage(option.name)+"  ["+std::to_string(option.planeId)+"]"+(option.mod?"  Mod":"");
             ImGui::PushID(option.planeId);
-            if(ImGui::Selectable(label.c_str(),chosen)) {aircraftTarget=option.planeId;ImGui::CloseCurrentPopup();}
+            if(ImGui::Selectable(label.c_str(),chosen)) {
+                if(!chosen){aircraftTarget=option.planeId;aircraftSkin=0;}
+                ImGui::CloseCurrentPopup();
+            }
             ImGui::PopID();
         }
         if(matches.empty())ImGui::TextWrapped("%s",uiText("no.matching.aircraft.change.the.d1d5ac6f"));
@@ -757,19 +774,40 @@ void drawDebugAircraft() {
         ImGui::EndCombo();
     }
     ImGui::EndDisabled();
-    const bool same=aircraftTarget==state.value("plane_id",-1);
+    // 选机在同一帧即可变化，皮肤必须立即改用新目标目录，不能沿用旧迭代器。
+    selected=std::find_if(debugAircraftOptions.begin(),debugAircraftOptions.end(),[](const auto& option){return option.planeId==aircraftTarget;});
+    const DebugAircraftSkinOption* skin=nullptr;
+    if(selected!=debugAircraftOptions.end())for(const auto& row:selected->skins)if(row.skinNo==aircraftSkin)skin=&row;
+    const auto skinPreview=skin?quickSkinLabel(skin->skinNo):std::string("--");
+    ImGui::BeginDisabled(!available||selected==debugAircraftOptions.end());
+    ImGui::SetNextItemWidth(std::min(520.f,ImGui::GetContentRegionAvail().x));
+    if(ImGui::BeginCombo(uiText("quick.skin"),skinPreview.c_str())) {
+        if(selected!=debugAircraftOptions.end())for(const auto& row:selected->skins) {
+            const auto label=quickSkinLabel(row.skinNo);
+            ImGui::BeginDisabled(!row.available||!row.licensed);
+            if(ImGui::Selectable(label.c_str(),skin==&row)){aircraftSkin=row.skinNo;skin=&row;}
+            ImGui::EndDisabled();
+        }
+        ImGui::EndCombo();
+    }
+    ImGui::EndDisabled();
+    ImGui::TextWrapped("%s",uiText("quick.skin_help"));
+    const bool skinReady=skin&&skin->available&&skin->licensed;
+    if(selected!=debugAircraftOptions.end()&&!skinReady)ImGui::TextWrapped("%s",uiText("quick.skin_unavailable"));
+    const bool same=aircraftTarget==state.value("plane_id",-1)&&state.contains("debug_aircraft")
+        &&aircraftSkin==state.at("debug_aircraft").value("current_skin_no",-1);
     if(same&&selected!=debugAircraftOptions.end())ImGui::TextDisabled("%s",uiText("this.is.the.current.aircraft.991bd752"));
     if(!aircraftSupported)ImGui::TextWrapped("%s",aircraftDataError.empty()?uiText("the.controller.does.not.provide.7d885be5"):uiError(aircraftDataError,"aircraft.information.is.unavailable.see.00661263").c_str());
     else if(!aircraftAvailable&&!aircraftReason.empty())ImGui::TextWrapped("%s",uiError(aircraftReason,"aircraft.change.is.unavailable.see.588e221a").c_str());
     if(pendingDebug>0)ImGui::TextWrapped("%s",uiText("an.sp.loadout.is.being.3b941d11"));
-    ImGui::BeginDisabled(!available||same||selected==debugAircraftOptions.end());
+    ImGui::BeginDisabled(!available||same||!skinReady||selected==debugAircraftOptions.end());
     if(ImGui::Button(aircraftMode=="next_restart"?
         uiText("select.aircraft.for.next.restart.6ec2b993"):
         uiText("change.aircraft.and.restart.mission.cdc35890"),
         {std::min(ImGui::GetContentRegionAvail().x,520.f),36})) {
         pendingAircraft=++aircraftRequest;
-        enqueue({{"type","debug_aircraft"},{"debug_aircraft_protocol",2},{"request",pendingAircraft},
-            {"session",aircraftSession},{"revision",aircraftRevision},{"target_plane_id",aircraftTarget}});
+        enqueue({{"type","debug_aircraft"},{"debug_aircraft_protocol",3},{"request",pendingAircraft},
+            {"session",aircraftSession},{"revision",aircraftRevision},{"target_plane_id",aircraftTarget},{"target_skin_no",aircraftSkin}});
         aircraftNotice=uiText("aircraft.change.submitted.waiting.for.dfc92e72");
     }
     ImGui::EndDisabled();
@@ -1327,8 +1365,8 @@ extern "C" __declspec(dllexport) int dualsp_attitude_views_supported(void*) {ret
 extern "C" __declspec(dllexport) int dualsp_management_options_supported(void*) {return 0;}
 // 调试换装保留独立能力标记；Lua 要求此扩展存在。
 extern "C" __declspec(dllexport) int dualsp_debug_loadout_supported(void*) {return 0;}
-// 换机独立子协议1，不改变现有管理设置与SP换装协议。
-extern "C" __declspec(dllexport) int dualsp_debug_aircraft_supported(void*) {return 0;}
+// 换机皮肤独立子协议3，不改变现有管理设置与SP换装协议。
+extern "C" __declspec(dllexport) int dualsp_debug_aircraft_v3_supported(void*) {return 0;}
 extern "C" __declspec(dllexport) int dualsp_quick_mission_supported(void*) {return 0;}
 extern "C" __declspec(dllexport) int dualsp_quick_mission_v3_supported(void*) {return 0;}
 // 原生菜单会消费导航键，准备/补给页直接读真实按住状态；不发送或拦截键盘输入。

@@ -101,10 +101,12 @@ namespace AC7MultiSP.Setup {
             var files = Object(manifest["files"]); Require(files.Count > 0 && files.Count <= 256);
             var paths = new HashSet<string>(StringComparer.OrdinalIgnoreCase); var resources = new HashSet<string>(StringComparer.Ordinal);
             long total = 0;
+            // 仅最终EXE/ZIP允许512 MiB；包内资源仍限256 MiB，总量仍限1 GiB。
+            long memberLimit = purpose == "release" ? 536870912L : 268435456L;
             foreach (var pair in files) {
                 ValidPath(pair.Key); Require(paths.Add(pair.Key)); var record = Object(pair.Value);
                 Fields(record, purpose == "bundle" ? new[] { "size", "sha256", "resource", "kind" } : new[] { "size", "sha256" });
-                long size = Number(record, "size"); Require(size >= 0 && size <= 268435456); total += size;
+                long size = Number(record, "size"); Require(size >= 0 && size <= memberLimit); total += size;
                 Require(Regex.IsMatch(Text(record, "sha256"), @"\A[0-9a-f]{64}\z"));
                 if (purpose == "bundle") Require(Regex.IsMatch(Text(record, "resource"), @"\Apayload\.[0-9a-f]{64}\z") &&
                     resources.Add(Text(record, "resource")) && new[] { "mod", "loader", "document", "archive", "interface" }.Contains(Text(record, "kind")));

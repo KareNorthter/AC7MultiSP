@@ -26,7 +26,8 @@ std::string quickMissionLabel(const Json& task) {
 }
 std::string quickSkinLabel(int skin) {
     if(skin==0)return uiText("quick.skin_default");
-    char label[128]{};std::snprintf(label,sizeof(label),uiText("quick.skin_number"),skin);return label;
+    // 两处列表均从1显示；请求、预设及原生选择仍使用原始SkinNo。
+    char label[128]{};std::snprintf(label,sizeof(label),uiText("quick.skin_number"),skin+1);return label;
 }
 void drawQuickMission() {
     if(quickDraft.is_null()){ImGui::TextWrapped("%s",uiText("quick.unavailable"));return;}

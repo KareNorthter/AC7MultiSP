@@ -4,6 +4,13 @@
 size_t mountProperty(Addr object,const char* name,const char* kind,int size);
 void mountRequireNoCollision(Addr component);
 struct MountAssetReference { MountIdentity identity;bool rooted{}; };
+bool mountExpansionNameMatches(MountAircraft aircraft,std::string actual,std::string expected) {
+    if(mountNextBatch(aircraft)) {
+        for(char& c:actual)if(c>='A' && c<='Z')c+=32;
+        for(char& c:expected)if(c>='A' && c<='Z')c+=32;
+    }
+    return actual==expected; // 第二批按UE资源名规则兼容仅大小写差异，仍核准确包与对象身份。
+}
 std::map<int,MountAssetReference> mountAssets; // 只保有生成白名单内的纯网格，不引用世界或玩家。
 
 const Json& mountExpansionPlan(MountAircraft aircraft,unsigned mask) {
@@ -21,8 +28,14 @@ bool mountNeedsMappedTransform(const FixedMountState& state,int kind) {
     if(mountLight(state.aircraft))return mountLightMapped(state.aircraft,kind);
     if(mountExterior(state.aircraft))return false; // 机外外观保留不换原生发射点。
     if(mountExpanded(state.aircraft) && mountExpansionDefinition(state.aircraft).at("groups").at(kind).value("mapped_fixed",false)) {
-        require(state.aircraft==MountAircraft::M21b && kind==0,"固定发射源：未登记取位契约");
-        return true; // MGP空网格发射组件仍固定显示，两路逻辑槽共用单吊舱真实炮口。
+        const auto& definition=mountExpansionDefinition(state.aircraft);
+        const auto& emitter=definition.at("groups").at(kind);
+        const auto code=definition.at("code").get<std::string>();
+        const bool su25Launcher=mountNextBatch(state.aircraft) && (code=="su25a" || code=="su25b") && kind==1 &&
+            emitter.value("launcher",false) && emitter.value("fixed_launcher",false);
+        require((state.aircraft==MountAircraft::M21b && kind==0) || (mountNextBatch(state.aircraft) &&
+            emitter.value("gun_pod",false)) || su25Launcher,"固定发射源：未登记取位契约");
+        return true; // 炮舱/火箭巢保留完整载体，发射使用所选真实炮口。
     }
     return !mountFixedEmitter(state.aircraft,kind);
 }
@@ -45,12 +58,19 @@ void mountExpansionPositions(FixedMountState& state) {
         // 用户指定的MiG-31B观察方案：仅借后腹LAAM原点给SAAM；前腹仍可由LAAM使用。
         const bool m31Belly=state.aircraft==MountAircraft::M31b && (state.kindsMask==6 || state.kindsMask==7) &&
             kind==1 && pool==0 && (socket==2 || socket==3);
+        // Su-27M双枚LGPB：前腹用自身SP23，后腹只借HCAA的SP40，其余HCAA仍可共存。
+        const bool su27mBelly=state.aircraft==MountAircraft::ModSu27m && (state.kindsMask&2u) &&
+            kind==1 && pool==2 && socket==0 && selected.at(1).size()==1 && selected.at(1).at(0)==2;
+        // 带LGPB时四枚XLAA占自身翼下一对和HCAA中翼一对；HCAA让出对应两点。
+        const bool su27mWing=state.aircraft==MountAircraft::ModSu27m && (state.kindsMask==3 || state.kindsMask==7) &&
+            kind==0 && pool==2 && (socket==7 || socket==6) && selected.at(0).size()==2 &&
+            selected.at(0).at(0)==0 && selected.at(0).at(1)==1;
         require(kind>=0 && kind<3 && pool>=0 && pool<3 && kind!=pool && (state.kindsMask&(1u<<kind)),
             "扩展借位：逻辑兵装或供位池无效");
         const bool fullBorrow=(plan.value("full_borrowed_kinds",0u)&(1u<<kind))!=0;
         // 旧借位保持原门槛；整组迁位须显式登记，供位池可选中，但每个Socket只能分配一次。
         require(fullBorrow?selected.at(kind).empty():
-            (m31Belly || (!(state.kindsMask&(1u<<pool)) && !state.expansionPositions[kind].empty())),
+            (m31Belly || su27mBelly || su27mWing || (!(state.kindsMask&(1u<<pool)) && !state.expansionPositions[kind].empty())),
             "扩展借位：未登记整组迁位或原生来源位置缺失");
         const auto& provider=mountExpansionDefinition(state.aircraft).at("groups").at(pool);
         require(!provider.at("fixed").get<bool>() && !mountExpansionDefinition(state.aircraft).at("groups").at(kind).at("fixed").get<bool>() &&
@@ -76,14 +96,22 @@ void mountBindExpansionVisuals(FixedMountState& state,Addr plane) {
         state.rackOffsets[pool]=mountProperty(plane,("SWP"+std::to_string(pool+1)).c_str(),"ObjectProperty",8);
         const Addr rack=read<Addr>(plane+state.rackOffsets[pool]);
         const auto rackIdentity=mountIdentity(rack);
-        const bool skeletal=(mountLocal(state.aircraft) || state.aircraft==MountAircraft::Su57tg) && group.value("skeletal",false);
+        const bool skeletal=((mountLocal(state.aircraft) || state.aircraft==MountAircraft::Su57tg) && group.value("skeletal",false)) ||
+            group.value("static_emitter",false) || group.value("skeletal_mount",false);
         require(mountName(read<Addr>(rack+0x10))==(skeletal?"SkeletalMeshComponent":"StaticMeshComponent") &&
             read<Addr>(rack+0x100)==state.weaponBase.address,("扩展挂载：挂架类型或父链改变"+context).c_str());
         const Addr original=skeletal?read<Addr>(rack+mountProperty(rack,"SkeletalMesh","ObjectProperty",8)):
             mountBaselineMesh(rackIdentity,read<Addr>(rack+0x728));
-        require(mountName(mountIdentity(original).address)==group.at("rack").get<std::string>(),("扩展挂载：原生挂架资源不匹配"+context).c_str());
-        if(group.contains("rack_package"))require(mountName(read<Addr>(original+0x20))==group.at("rack_package").get<std::string>(),
+        require(mountExpansionNameMatches(state.aircraft,mountName(mountIdentity(original).address),group.at("rack").get<std::string>()),("扩展挂载：原生挂架资源不匹配"+context).c_str());
+        if(group.contains("rack_package"))require(mountExpansionNameMatches(state.aircraft,mountName(read<Addr>(original+0x20)),group.at("rack_package").get<std::string>()),
             ("扩展挂载：原生挂架包不匹配"+context).c_str());
+        if(group.value("skeletal_mount",false)) {
+            // 第二套LASM整组借等位静态组件后，原骨架只核资源/源网格，不再取得更新租约。
+            const bool staticLasm=state.aircraft==MountAircraft::ModJ15tType2 && pool==2 &&
+                plan.value("full_borrowed_kinds",0u)==4u;
+            if(!staticLasm)mountJ15tCarrierBind(state,pool,rackIdentity,original);
+        }
+        if(mountNextBatch(state.aircraft) && group.contains("static_pose"))mountNextPoseBind(state,pool,rackIdentity,original);
         const auto flags=read<unsigned char>(rack+0x1bc);
         state.visuals.push_back({rackIdentity,pool,-1,bool(flags&0x10),bool(flags&0x20)});
         const int variant=plan.at("variants").at(pool).get<int>();
@@ -93,7 +121,25 @@ void mountBindExpansionVisuals(FixedMountState& state,Addr plane) {
             require(asset!=mountAssets.end() && mountAlive(asset->second.identity),("扩展挂载：独立挂架未加载或已失效"+context+", variant="+std::to_string(variant)).c_str());
             const bool preserve=definition.value("requires_no_collision",false) &&
                 mountRequireRackCollision(rack,original,asset->second.identity.address);
-            state.meshOverrides.push_back({rackIdentity,mountIdentity(original),asset->second.identity,preserve});
+            const bool changed=mountNextBatch(state.aircraft) && plan.value("socket_transform_overrides",Json::object()).contains(std::to_string(pool));
+            MountMeshOverride item{rackIdentity,mountIdentity(original),asset->second.identity,preserve,changed};
+            if(changed) {
+                const auto key=std::to_string(pool);
+                const auto names=plan.value("changed_socket_names",Json::object());
+                item.changedSocketNames=(names.contains(key)?names.at(key):group.at("sockets")).get<std::vector<std::string>>();
+                require(!item.changedSocketNames.empty(),"调整挂架：缺少登记挂点");
+                for(size_t n=0;n<item.changedSocketNames.size();++n) {
+                    const auto& name=item.changedSocketNames[n];
+                    require(std::find(group.at("sockets").begin(),group.at("sockets").end(),Json(name))!=group.at("sockets").end() &&
+                        std::find(item.changedSocketNames.begin(),item.changedSocketNames.begin()+n,name)==item.changedSocketNames.begin()+n,
+                        "调整挂架：登记挂点重复或越界");
+                }
+                for(const auto& socket:group.at("sockets")) {
+                    const auto name=socket.get<std::string>();
+                    if(std::find(item.changedSocketNames.begin(),item.changedSocketNames.end(),name)==item.changedSocketNames.end())item.unchangedSocketNames.push_back(name);
+                }
+            }
+            state.meshOverrides.push_back(std::move(item));
         }
         const Addr array=state.meshManager.address+0x150+pool*16;
         const int count=read<int>(array+8),expected=static_cast<int>(group.at("sockets").size());
@@ -125,9 +171,27 @@ void mountBindExpansionVisuals(FixedMountState& state,Addr plane) {
             require(!socketSeen[ordinal],("扩展挂载：原生Socket重复"+componentContext+", actual="+socket).c_str());
             socketSeen[ordinal]=true;
             const Addr mesh=mountBaselineMesh(identity,read<Addr>(component+0x728));
-            if(!group.at("mesh").is_null())require(mesh && mountName(mesh)==group.at("mesh").get<std::string>(),("扩展挂载：原生弹体资源改变"+componentContext+", socket="+socket).c_str());
+            const auto actualMesh=mesh?mountName(mountIdentity(mesh).address):std::string{};
+            const auto actualPackage=mesh?mountName(read<Addr>(mesh+0x20)):std::string{};
+            bool persistentAlias=false;
+            if(group.contains("persistent_mesh_alternatives")) {
+                require(mountNextBatch(state.aircraft) && definition.at("native_code")=="su37u" && pool==1 &&
+                    group.value("gun_pod",false) && group.at("fixed").get<bool>(),"扩展挂载：持久模型别名超出已核炮舱范围");
+                for(const auto& alias:group.at("persistent_mesh_alternatives"))
+                    if(mesh && actualMesh==alias.at("mesh").get<std::string>() && actualPackage==alias.at("mesh_package").get<std::string>())persistentAlias=true;
+                if(persistentAlias)require(mountName(read<Addr>(mesh+0x10))=="StaticMesh","扩展挂载：持久模型别名类型改变");
+            }
+            const bool nameMatches=group.at("mesh").is_null() || actualMesh==group.at("mesh").get<std::string>();
+            const bool packageMatches=!group.contains("mesh_package") || group.at("mesh_package").is_null() || actualPackage==group.at("mesh_package").get<std::string>();
+            if(!persistentAlias && (!nameMatches || !packageMatches))nativeLog(Json{{"event","MOUNT_EXPANSION_MESH_MISMATCH"},
+                {"aircraft",code},{"pool",pool},{"native_index",index},{"socket",socket},
+                {"actual_mesh",actualMesh},{"actual_package",actualPackage},{"expected_mesh",group.at("mesh")},
+                {"expected_package",group.value("mesh_package",Json())},
+                {"persistent_alternatives",group.value("persistent_mesh_alternatives",Json::array())}}.dump());
+            // 炮舱的持久占位网格不等于投射物网格；别名也必须同时匹配准确名称和包。
+            if(!group.at("mesh").is_null())require(mesh && (nameMatches || persistentAlias),("扩展挂载：原生弹体资源改变"+componentContext+", socket="+socket).c_str());
             else require(!mesh || mountName(read<Addr>(mountIdentity(mesh).address+0x10))=="StaticMesh",("扩展挂载：固定效果源网格类型改变"+componentContext+", socket="+socket).c_str());
-            if(group.contains("mesh_package"))require(mesh && mountName(read<Addr>(mesh+0x20))==group.at("mesh_package").get<std::string>(),
+            if(group.contains("mesh_package") && !group.at("mesh_package").is_null())require(mesh && (packageMatches || persistentAlias),
                 ("扩展挂载：原生弹体包不匹配"+componentContext).c_str());
             const auto componentFlags=read<unsigned char>(component+0x1bc);
             // 生命周期校验仍使用原生池下标，不能改成登记Socket序号。
@@ -176,4 +240,5 @@ void mountBindExpansionVisuals(FixedMountState& state,Addr plane) {
         state.meshOverrides.push_back({identity,original,replacement}); // 与F-15E相同账本，关闭/换组/失败逐项归还。
     }
     if(mountLocal(state.aircraft))mountLocalBind(state,plane);
+    if(definition.contains("static_pose") && (state.kindsMask&4u))mountModPoseBind(state);
 }

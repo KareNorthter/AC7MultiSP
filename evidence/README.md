@@ -4,6 +4,10 @@
 
 ## 关键入口
 
+F-22未选8AAM的翼下吊舱：[原网格几何隔离资格](f22-unselected-pods-20261102.json)保存唯一LOD、刚性蒙皮、内外骨分区及腹舱Socket来源；[唯一机制与待验证范围](../docs/engineering/multi-sp-mount-design.md#f-22未选8aam的翼下吊舱修订源码候选)区分旧现场、静态解析和新源码候选，尚未编译或实机验证。
+
+Double Trigger 合作模型问题的[EX02普通Su-57观察](double-trigger-ex02-su57-observation-20261101.json)及[原生弱引用接口核对](native-weak-entry-source-20261101.json)保存本轮来源与边界；源码候选的机制只在[挂载设计](../docs/engineering/multi-sp-mount-design.md#合作会话的首次弱身份修订源码候选)维护，尚未编译或实机验证。
+
 三机候选作者实测及Su-47/YF-23撤除决定见[反馈与存档](three-bay-user-feedback-20261029.json)。
 
 三机原生几何研究：[Su-47单架](su47-one-rack-static-20261029.json)、[TGM双LACM](su57tg-two-lacm-static-20261029.json)、[YF-23原生站位](yf23-native-stations-static-20261029.json)。
@@ -12,6 +16,26 @@
 
 | 主题 | 入口 | 回答的问题 |
 |---|---|---|
+| 2.28.0本地交付 | [EXE、ZIP与网页材料](2.28.0-delivery-20261129.json)／[作者反馈](2.28.0-user-acceptance-20261129.json) | 构建源码、作者原文、签名与包内核对；作者反馈测试没问题，未提供逐项范围；未确认上传 |
+| 2.27.1 beta4模型与加载顺序 | [源码接收](2.27.1-beta4-source-integration.json)／[EXE与手工清单](2.27.1-beta4-exe-delivery.json) | 两批来源、完整构建、签名与58项资源/正文/PAK/安装器冻结核对；清单均待作者执行 |
+| 2.27.1 beta3作者换装输入整合 | [源码快照接收](2.27.1-beta3-source-integration.json)／[EXE交付](2.27.1-beta3-exe-delivery.json) | 输入模块及136资源布局首次成套构建，签名/58项资源/脚本正文PAK核对；共享事件及锁定音仍待研究 |
+| 苏霍伊布局与J-15T增量（20261104） | [源码接收](mod-layouts-j15t-source-intake-20261104.json) | 两项布局反馈及两套14组合，保留F-22附加资格；45机/46套/136资源静态核对，本轮不编译，原beta2包不含增量 |
+| 2.27.1 beta2双批源码整合 | [源码接收](2.27.1-beta2-source-integration.json)／[EXE交付](2.27.1-beta2-exe-delivery.json) | 两批来源、44机/121资源同源合表及完整构建；58项资源、签名、正文/脚本/PAK回读，待实机验证 |
+| Mod外挂机体首批离线草案（历史阶段） | [九机63项选位与Su-35SX固定EML](mod-external-layout-drafts-20261103.json) | 原包身份、真实Socket和炮体末键姿态；未完成挂架支撑/接触或运行接入，不是已安装模型 |
+| Mod九机源码与派生资源 | [当前r5来源](mod-external-runtime-source-r5-20261104.json)、[静态接触r5](mod-external-geometry-review-r5-20261104.json)、[编译准备](mod-external-build-readiness-r5-20261104.json) | 九机63项组合、40份新增挂架和完整132资源输入；源码已接入，未编译、测试或安装。r1/r2保留历史布局；[r4](mod-external-runtime-source-r4-20261104.json)保留前次MKS数量分配；[r3来源](mod-external-runtime-source-r3-20261104.json)和[接触记录](mod-external-geometry-review-r3-20261104.json)保留未采用后腹借位，原因及当前方案统一见挂载设计 |
+| J-15T双配装多SP模型 | [准确类/布局与资源](j15t-runtime-source-20261104.json)、[十四组合静态接触](j15t-geometry-review-20261104.json)、[编译准备](j15t-build-readiness-20261104.json) | 两套各七组合，第一套固定双EML，第二套按s06/s07/s09准确类区分；4份新静态架及完整136资源输入，未编译/测试/安装 |
+| beta3模型现场反馈修订 | [诊断](mount-feedback-diagnosis-20261104.json)、[布局/资源](mount-feedback-runtime-source-20261104.json)、[21组合静态接触](mount-feedback-geometry-review-20261104.json)、[编译准备](mount-feedback-build-readiness-20261104.json) | J-15T第二套任务准入、EML禁机腹、Su-27M四XLAA与双枚LGPB轮转；完整139资源输入，修订未编译/测试/安装 |
+| Mod下一批候选筛查 | [作者页与原包摘要](mod-next-batch-candidates-20261105.json) | 23入口中19个完整解析，十二组优先项目与条件/受限候选；只筛选，未生成最终七组合或改运行布局 |
+| Mod第二批源码与资源 | [运行/资源来源](mod-next-runtime-source-20261105.json)、[329项静态记录](mod-next-geometry-review-20261105.json)、[编译准备](mod-next-build-readiness-20261105.json) | 十七组、195准确类、47套布局；新增61资源，完整200资源/400成员输入。炮舱与局部固定姿态已接线，未编译、测试或安装 |
+| F-15 ACTIVE双SP回退 | [日志诊断](active-model-fallback-20261105.json) | beta4的MGP＋LAGM在内移架相对姿态回读检查失败；修订仅位置刷新、几何回读及失败补偿校验，未编译或实机验证 |
+| Su-37U三SP模型回退 | [原日志分析](su37u-model-fallback-20261105.json)、[只读现场与限定契约](su37u-hgp-persistent-mesh-20261105.json) | HGP四个持久组件实际均为w_bullet_SM，原表要求HGP弹丸网格而拒绝；限定Su-37U登记准确占位网格/包别名，源码未编译或实机验证 |
+| Su-30MKM带GPB避让吊舱 | [布局/资源](su30mkm-gpb-clearance-runtime-20261105.json)、[十四组合几何](su30mkm-gpb-clearance-geometry-20261105.json)、[Damocles专项](su30mkm-gpb-pod-clearance-20261105.json) | 复现旧SP18与吊舱接触；双挂8AAM4＋GPB2，三挂8AAM2＋HPAA2＋GPB2，完整保留吊舱并撤去机腹导弹架；该阶段202资源输入，未编译或实机验证 |
+| 2026-11-06多机飞行反馈与Block III封存 | [布局/资源](mod-flight-feedback-runtime-20261106.json)、[84项组合](mod-flight-feedback-geometry-20261106.json)、[吊舱/离架/贴翼专项](mod-flight-feedback-specialized-20261106.json) | 十二准确配装38项混挂，固定QAAM/吊舱容积/离架通道及QAAM外置；ACTIVE原生分侧；六个Block III槽/11类停用保留。233资源/466成员，未编译 |
+| F/A-18C特殊皮肤挂架去重 | [布局/资源](f18c-rack-review-runtime-20261106.json)、[十二项混挂专项](f18c-rack-review-geometry-20261106.json) | 三套特殊配装，八项变体调整；挂架面交及重复面分别核对，第12号三挂依作者选择保持UGB两枚。完整236资源/472成员，未编译 |
+| J-15T第二套LASM beta6停留续查 | [现场/边界](j15t-lasm-followup-20261106.json)、[等位静态承载](j15t-static-lasm-runtime-20261106.json)、[七组合几何](j15t-static-lasm-geometry-20261106.json) | 原更新修订已安装；组件坐标跟随仍有屏幕停留反馈，三种混挂改借LAAM静态内侧双点，217资源保持，候选未编译 |
+| 两套Su-25TM完整静态复核 | [布局/资源](su25tm-review-runtime-20261105.json)、[十四布局几何](su25tm-review-geometry-20261105.json)、[整舱/挂架/原生取位专项](su25tm-review-specialized-20261105.json) | TM1混挂四枚4AGM、完整火箭巢及最内侧UGB；TM2双挂八站，SFFS动态原因未确证。217资源/434成员，未编译 |
+| F-15M扩容、F-CK-1C去油箱及F-8E撤除 | [布局/资源](mod-visual-feedback-runtime-20261105.json)、[35项静态几何](mod-visual-feedback-geometry-20261105.json)、[导轨/油箱专项](mod-visual-feedback-specialized-20261105.json) | HVAA仅后腹两枚并增加8AGM；混挂使用三份无油箱副本；F-8E不再准入或预加载。原202资源保持，完整211资源/422成员，源码未编译 |
+| 2.27.1 beta1合作模型修订 | [源码接收](2.27.1-beta1-source-integration.json)／[EXE交付](2.27.1-beta1-exe-delivery.json) | 首次稳定身份、姿态原因与同实例故障保护；完整构建/签名、58项EXE资源、包内正文及头文件来源核对，待实机验收 |
 | 2.27.0作者发布确认（20261101） | [发布确认与同步范围](2.27.0-publication-confirmation-20261101.json) | 作者确认已发布并授权推送main；同步交付清单，不提交发布包或重编，不冒充独立在线核验 |
 | 2.27.0正式发布材料（20261031） | [作者正文及发布授权](2.27.0-release-preparation-20261031.json)／[EXE、ZIP与网页交付](2.27.0-release-delivery-20261031.json) | beta7转正式2.27.0、原字节接收两份中文并同步英文；完整构建、签名及包内同源核对，待作者上传后另核远端 |
 | 2.27.0 beta7姿态去线与X-02S优化 | [EXE交付回执](2.27.0-beta7-exe-delivery.json)／[优化源码快照](x02s-eml-performance-intake-20261031.json) | 最新姿态及同实例切换优化已成套构建；签名/包内字节核对，20ms目标未实测 |
@@ -162,3 +186,21 @@ F-22与普通Su-57支架回缩反馈：[20261029修订](internal-bay-retraction-
 - [2.27.0 beta3源码整合](2.27.0-beta3-source-integration.json)：姿态图SPEED查找修订及来源。
 
 - [2.27.0 beta3 EXE交付](2.27.0-beta3-exe-delivery.json)：SPEED查找修订安装包摘要及验证边界。
+
+- [2.27.1 beta5源码接收](2.27.1-beta5-source-integration.json)：七项模型反馈提交、F-22基线衔接、217资源与未决SFFS偏移。
+
+- [2.27.1 beta5 EXE交付](2.27.1-beta5-exe-delivery.json)：完整编译与作者签名、58项实际EXE资源回读、217资源/434成员及同源正文核对；未安装或游戏验收，不新增测试清单。
+
+- [2.27.1 beta6源码接收](2.27.1-beta6-source-integration.json)：任务内换机皮肤选择、同机换肤与换机子协议3；保留beta5模型、217资源及既有玩家正文。
+
+- [2.27.1 beta6 EXE交付](2.27.1-beta6-exe-delivery.json)：换机皮肤子协议3完整构建、作者签名及58项实际内嵌资源核对；217资源保持beta5字节，动态行为待作者验收。
+
+- [2.27.1 beta7源码接收](2.27.1-beta7-source-integration.json)：J-15T与多机飞行反馈、Block III封存、皮肤显示编号及来源中文批准；233资源/466成员，旧217资源原字节保持。
+
+- [2.27.1 beta7首次构建停止](2.27.1-beta7-build-failure.json)：EXE超过旧发布签名单文件上限，首次产物不可交付并原位保留；仅release上限同步两端后在新目录重建。
+
+- [2.27.1 beta7 EXE交付](2.27.1-beta7-exe-delivery.json)：r2完整构建、作者签名、Python及实际C#发布验签、58项EXE资源与466成员核对；原失败包保留，测试清单仅在聊天提供，未安装或游戏验收。
+
+- [X-49 OSL与F/A-18C挂架去重接收](mod-f18c-x49-source-integration-20261106.json)：139d771及41ca991，236资源/472成员、八项挂架变体及主线保留项静态核对；未编译，版本及现有beta7包保持。
+
+- [2.27.1 beta8 EXE 交付](2.27.1-beta8-exe-delivery.json)记录构建来源、作者签名及包内资源核对结果。

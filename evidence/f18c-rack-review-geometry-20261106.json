@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "1a6e6d2aba701152328b6a0e0298543ce8a40476616758edffc9d53dce376f5c",
+  "baseline_rows": [
+    {
+      "code": "f18c_s07",
+      "mask": 3,
+      "rack_contacts": [
+        [
+          0,
+          1
+        ]
+      ],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 5,
+      "rack_contacts": [
+        [
+          0,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 6,
+      "rack_contacts": [
+        [
+          1,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": [
+        [
+          1,
+          2,
+          1586
+        ]
+      ]
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 7,
+      "rack_contacts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 3,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 5,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 6,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 7,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 3,
+      "rack_contacts": [
+        [
+          0,
+          1
+        ]
+      ],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 5,
+      "rack_contacts": [
+        [
+          0,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": []
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 6,
+      "rack_contacts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": [
+        [
+          1,
+          2,
+          1472
+        ]
+      ]
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 7,
+      "rack_contacts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "duplicate_rack_triangles": [
+        [
+          1,
+          2,
+          1472
+        ]
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "code": "f18c_s07",
+      "mask": 3,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 5,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 6,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s07",
+      "mask": 7,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          7,
+          0
+        ]
+      ],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 3,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 5,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 6,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s08",
+      "mask": 7,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 3,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 5,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        0,
+        4
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 6,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        0,
+        2,
+        4
+      ],
+      "native_socket_transforms_unchanged": true
+    },
+    {
+      "code": "f18c_s11",
+      "mask": 7,
+      "rack_contacts": [],
+      "duplicate_rack_triangles": [],
+      "weapon_contacts": [],
+      "borrowed_body_contacts": [],
+      "provider_mount_contacts": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "cross_rack_weapon_contacts": [],
+      "launch_envelope_overlaps": [],
+      "sampled_launch_contacts": [],
+      "counts": [
+        2,
+        2,
+        2
+      ],
+      "native_socket_transforms_unchanged": true
+    }
+  ],
+  "boundary": "原包LOD0参考姿态；挂架相交及重复三角面分别核对；完整LOD索引分区资格另见资源回执。只允许借位弹体与其供位架的连接接触。有限离架包络/48组位移采样沿用上一轮边界，不等于游戏实际轨迹。",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

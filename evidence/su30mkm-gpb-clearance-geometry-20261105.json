@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "runtime_source_sha256": "80c505c0ef0f6e1cad0e51058fb413bbe760488ba97344fa2b3206f884f1ca25",
+  "rows": [
+    {
+      "code": "su30mkm",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    },
+    {
+      "code": "su30mkm_s01",
+      "combinations": [
+        {
+          "mask": 1,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 2,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 3,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 4,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 5,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 6,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        },
+        {
+          "mask": 7,
+          "native_only": false,
+          "cross_weapon_contacts": [],
+          "borrowed_weapon_contacts": [],
+          "borrowed_body_contacts": [],
+          "relocated_body_contacts": []
+        }
+      ]
+    }
+  ],
+  "boundary": "原包参考姿态及局部机构原序列末键；实际分区炮舱、跨兵装及借位接触；未证明动态离架、补装或性能",
+  "compiled": false,
+  "tests_run": false,
+  "game_verified": false
+}

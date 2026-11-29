@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-01",
+  "scope": "只读日志及当前进程采集",
+  "source_baseline": "64a552f9674fae90af581dd37e910aa906e5233e",
+  "pid": 11072,
+  "versions": {
+    "AC7MultiSP": "2.27.0",
+    "DoubleTrigger": "0.4.0+eef8254b",
+    "protocol": 56
+  },
+  "mission": "EX02/2102/Hard",
+  "plane_class": "AcePlayerPawn_pkfa_s05_C",
+  "configs": [
+    0,
+    1,
+    2
+  ],
+  "initial_ammo": [
+    44,
+    28,
+    650
+  ],
+  "fault": {
+    "model": "内舱：姿态发布校验失败，已退回原生外观",
+    "bay": "舱门：玩家会话或资源实例失效",
+    "bay_stage": "parts_update",
+    "occurred_before_first_sp_switch": true
+  },
+  "activator_comparison": {
+    "saved_serial": 0,
+    "current_serial": 34381,
+    "index": 49447,
+    "same_address": true,
+    "same_index": true,
+    "current_class": "PlayerWeaponActivator",
+    "current_item_flags": "0x0",
+    "outer_matches_player": true
+  },
+  "player_and_world_unchanged": true,
+  "symbol_provenance": {
+    "E:\\AC7_MultiSP\\Temp\\tasks\\20261031-2.27.0-final-build\\game-build\\private-debug\\DualSP.dll": {
+      "text_sha256": "c43323bacad62a45355bd43d4ce64d55a6057432bd1558374aff37109042bb2c",
+      "image_base": "0x180000000",
+      "file_sha256": "a220ff3c46c5eb2595a0ab9a0d15a6e2562a0fad1e67e7ba51e8df09bb4efd09"
+    },
+    "E:\\AC7_MultiSP\\Temp\\tasks\\20261031-2.27.0-final-build\\game-build\\DualSP.dll": {
+      "text_sha256": "c43323bacad62a45355bd43d4ce64d55a6057432bd1558374aff37109042bb2c",
+      "image_base": "0x180000000",
+      "file_sha256": "59a3b903bc786f59aaf9cd90cac340c0c01f4b99a1a0ec3059fcda33918ef696"
+    },
+    "E:\\SteamLibrary\\steamapps\\common\\ACE COMBAT 7\\ue4ss\\Mods\\DualSP\\bin\\DualSP.dll": {
+      "text_sha256": "c43323bacad62a45355bd43d4ce64d55a6057432bd1558374aff37109042bb2c",
+      "image_base": "0x180000000",
+      "file_sha256": "59a3b903bc786f59aaf9cd90cac340c0c01f4b99a1a0ec3059fcda33918ef696"
+    },
+    "text_equal": true,
+    "image_base_equal": true
+  },
+  "limits": [
+    "首次故障账本直接证明激活器身份序列号失配，零到正值符合惰性分配解释；未连续跟踪对象整个生命周期，不能绝对排除地址/索引复用",
+    "模型姿态回调只留下汇总错误，不能声称已确认其内部具体检查与舱门同因",
+    "before-switch文件名是原计划标签，实际采样已晚于模型失败和多次切换",
+    "未读取选装/HUD/F6实际名称，不宣称该专项通过"
+  ],
+  "raw_files": {
+    "130835-657284-before-switch.json": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\130835-657284-before-switch.json",
+      "sha256": "7a775477913a5806c3d5be422aa9bb416e730ba118777ffecfa8aea890e2b922"
+    },
+    "131107-600983-fault-context.json": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\131107-600983-fault-context.json",
+      "sha256": "e03cbb2e503c367d87bbdf1f1332f28acaf23bff81b5b6583c348ad5a3e1b06a"
+    },
+    "ac7mp.log": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\ac7mp.log",
+      "sha256": "563ff3b8dd6d3383988ad14227f010704a9130bc5282561593dc72c3fd29e940"
+    },
+    "mod.log": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\mod.log",
+      "sha256": "6097c840c5eee3a2be07b9cca690aa657f3abe656fd823b3e0920ef2a9af7ced"
+    },
+    "native.log": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\native.log",
+      "sha256": "c2078d33ea20e99ec179ebdd5afede8dd9240cac9fe5d2b3c56be73f3cac0720"
+    },
+    "symbol-provenance.json": {
+      "path": "E:\\AC7_MultiSP\\Temp\\tasks\\20261101-double-trigger-m15\\11072\\symbol-provenance.json",
+      "sha256": "733d4d8f044649a32a1a2041bbe0440a8ac8551ea16d243c5c387ec75ca8965d"
+    }
+  },
+  "game_functions_called": false,
+  "process_write": false,
+  "runtime_source_modified": false,
+  "compiled": false,
+  "tests_run": false,
+  "installed": false,
+  "uploaded": false
+}

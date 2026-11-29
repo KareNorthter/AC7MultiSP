@@ -44,6 +44,8 @@
 
 ## 技术与研究
 
+- [Double Trigger 合作兼容排查](research/double-trigger-compatibility.md)：M15 加入方 F/A-18F 任务模型先绑定后退让的日志、源码定位及继续条件。
+
 | 文档 | 内容与维护边界 |
 |---|---|
 | [架构](engineering/architecture.md) | 当前模块、跨语言接口、生命周期与保护机制；含未发布的通用兼容适配流程及扩展边界，不写逐轮交付 |
@@ -52,6 +54,8 @@
 | [快速进入测试任务设计](engineering/quick-mission-launch.md) | 快速任务多SP/皮肤、预设迁移及片头跳过设计，原生依据、PART待续条件与验证边界 |
 | [开发与恢复](engineering/development.md) | 源码/原料路径、工具依赖、接收恢复和未解决事项 |
 | [挂载设计](engineering/multi-sp-mount-design.md) | 挂点、净空、布局、配弹、显隐及当前取舍 |
+| [Mod外挂机体首批方案](engineering/multi-sp-mount-design.md#mod外挂机体首批源码候选2026-11-03) | 九机及J-15T源码、现场反馈与恢复边界；当前完整输入见开发说明 |
+| [Mod第二批源码](engineering/multi-sp-mount-design.md#第二批mod机体源码候选2026-11-05未编译) | 十七组初版及后续反馈；beta8 有 85 套启用布局和 236 份资源，含 F/A-18C 挂架去重 |
 | [任务内与原生选装性能](research/runtime-performance.md) | 性能基线、优化优先级、alpha2范围及人工对照方法 |
 | [视角平滑与连续环绕研究](research/camera-orbit-smoothing.md) | 基线限位实测及连续环绕源码候选；含右杆交接、普通座舱输出和待验证范围 |
 | [工程经验](engineering/engineering-lessons.md) | 重要故障与性能经验，含证据和适用边界 |

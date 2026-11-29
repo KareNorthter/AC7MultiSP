@@ -1,0 +1,66 @@
+{
+  "version": "2.27.1 beta3",
+  "date": "2026-11-04",
+  "baseline": "a8b3ce79db329c90e857293cfbd29d48afd7b455",
+  "source_thread": "01a171a1-28f2-7202-b724-8f05cb28bed5",
+  "source_branch": "codex/fix-arkbird-switch-conflict",
+  "source_base_commit": "7a78c7cb95537a9d49751da2913059e6c8d7e2fe",
+  "source_worktree": "C:/Users/83717/.codex/worktrees/fix-arkbird-sp-switch/AC7_MultiSP",
+  "source_uncommitted": true,
+  "source_snapshot": "C:\\Users\\83717\\.codex\\worktrees\\integrate-2271-beta3\\AC7_MultiSP\\Temp\\tasks\\20261104-arkbird-source-intake",
+  "source_snapshot_files": {
+    "docs/archive/local-assets.md": "a5a9a0f73ad1a4d965411a55903cfffeca8fd45d3ba26fb618561b8279457e3a",
+    "docs/engineering/architecture.md": "0cb058c326cecb4d529f2f0b43ff927bbf2031b1cacbbabef7ce8dfbdde5946d",
+    "docs/project/workspaces.md": "25c0d7ca28edb5b38c34f145a49a39752f023bf3b66b7c22575b051aec52ef18",
+    "docs/research/README.md": "7d0be8a323a6ff43eb323f688cb6ba5bcf4e39d6456908187bf75714ffa2b3f1",
+    "docs/research/mod-aircraft-compatibility.md": "65dc1cc34d2756a64af2a089f998ff97342ad20e137ed71d72486b0f4af65130",
+    "src/weapon_bridge.cpp": "53d870e486feeacdba98d07e0a3ec7f79a88eef4c27e6c7fb243273cc0237a9b",
+    "src/external_sp_input.hpp": "272679fdae26d815d2a770bfe92fb603265e9bf05b037819b48d6c184bcc5844"
+  },
+  "source_patch_sha256": "482918939aa79b178fb36a9cc2010f81da9b0c7c979e70bcb24b3dc238b83748",
+  "untracked_header_received": "src/external_sp_input.hpp",
+  "scope": "仅接收6项已跟踪差异及新增换装输入头；工作区登记合并双方行，运行源码与冻结快照原字节一致。",
+  "changes": [
+    "建立多SP会话时仅隔离Arkbird及F-16F已核对的作者SP换装事件；以当前飞机/输入组件/动作和脚本身份限定。",
+    "停用、错误和换世界时按原绑定归还，组件换代后重新核对；活动租约250毫秒及切换/检查点保存前复核。",
+    "保留当前main已接收的F-22、苏霍伊布局及J-15T双配装；本轮完整构建将首次包含这些未编译增量。"
+  ],
+  "retained_runtime_files": {
+    "src/f22_pod_geometry.hpp": "151045c95024edd0edff0bb261d037a5b5cec5902ad565c5361be725d26c7b66",
+    "src/local_mount.hpp": "706fa4b298ae774478cffdb41ebd4e6604ab5f1f551fea503f6811ca919c878b",
+    "src/mod_mount_pose.hpp": "e783d8f6a9cf72ed619a8033cb3d678d555bbf37df3d7d82f23dc3817ec48353",
+    "src/mount_expansion_data.hpp": "45a098b01745681394d0334401f2e898470da3940623c78f0149875589a123b9",
+    "src/research/j15t_runtime_data.py": "7b9cc27d775f3259acdc696aeb96e9c608881d4b6e533f68a2972beae7c968d6",
+    "dist/DualSP/Scripts/main.lua": "1438c2782c91efa83e1fe204356a706041147d5d7c935e4bc775a02543863f5d",
+    "dist/DualSP/Scripts/mount_assets.lua": "7b93cfa615e05b98250198afd3d5dcc8de37c1230e3ce25fc842d3d9a3552113"
+  },
+  "source_runtime_files": {
+    "src/weapon_bridge.cpp": "53d870e486feeacdba98d07e0a3ec7f79a88eef4c27e6c7fb243273cc0237a9b",
+    "src/external_sp_input.hpp": "272679fdae26d815d2a770bfe92fb603265e9bf05b037819b48d6c184bcc5844"
+  },
+  "mount_input": {
+    "directory": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\source",
+    "manifest": "C:\\Users\\83717\\.codex\\worktrees\\mod-external-multi-sp\\AC7_MultiSP\\Temp\\tasks\\20261104-j15t-multi-sp\\resources-r1\\input-manifest.json",
+    "manifest_sha256": "311d6278c300c391b5a7385539d2363e3a4073493238cde4f3ae790785b0c97a",
+    "all_members_qualified": true,
+    "members_sha256": "5386bfeccc2bf55479e741d15ff72b079aa2f36e6d00c0003a4b0fc115afc315"
+  },
+  "layout_profiles": 46,
+  "aircraft": 45,
+  "combination_decisions": 322,
+  "assets": 136,
+  "members": 272,
+  "documents_unchanged": {
+    "功能说明.txt": "fd2475a253c6c6b6a3560372ccdbe57122f490799f28bb75d9f992d32d5fb1f5",
+    "Features.txt": "0b6b7951c11362107fe6b40266d973bc7f0da12c710e18a1f82d5e03aafc67c5",
+    "更新日志.txt": "80fcfa5747548fb93b3b4a7a88b0b30711116e6b4f5d7a921a60349120af013a",
+    "Changelog.txt": "56cbe5f121eab205914be605935707396519dc18c5f8517de66de97443ce69b9",
+    "安装说明.txt": "0dc47828d882bb639d2fa650952cdb49b7f6a6bf7ebde52d4533e15920519bad",
+    "Installation.txt": "998e7ede8ce372e43afd92247fc70c99509b0cd718643182244e8f4471fc0608",
+    "作者与授权.txt": "864bfcb3709b77569d669e689e5fbd9aad7b8b41ecf90d4056345f6806b642aa",
+    "Author-and-License.txt": "cac5da900464b02fea0a3daeb2cc3bcf034c16858f33047c34c5bcbe41fdabbe"
+  },
+  "player_changelog_policy": "沿用作者保留现有更新日志的选择，八份正文不改。",
+  "limits": "仅登记Arkbird和F-16F；Arsenal Bird、Gleipnir的共享/延迟事件未纳入，锁定音引用失配仍未修复。实际输入传播、ECM/UAV等特效、恢复及新模型效果待实机验证；完整构建不等同于全面兼容。",
+  "authorization": "作者要求合并mod飞机兼容性最新成果，完整编译并提供2.27.1 beta3 EXE；不安装、运行测试模块、操作游戏、推送或上传。"
+}
